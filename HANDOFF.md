@@ -1,21 +1,35 @@
 # Panu Intelligence handoff
 
-**Stage 1 Semantic Translation Study COMPLETE, 2026-12-29.** All 2,244 held-out decisions (`evidence/semantic/analysis.json`) and all 1,268 physical calls / 108,264 generated tokens across 5 GPU sessions (`evidence/semantic/hardware.json`, peak 3,054 MiB, 84 °C) are frozen, replay-verified, and documented in [Stage 1 report](docs/SEMANTIC_RESULTS.md) and [research log](RESEARCH_LOG.md). **Stage 2 (Cross-Modal Neuro-Symbolic Verification `CM-NSV` & Contest-Math PoT-CM-NSV) starting next on brand-new unseen splits.**
+**Stage 1 & Stage 2 Research Complete, Verified & Committed — 2026-12-29.** Across four frozen, independently replay- and hardware-verified local RTX 3050 campaigns (`5,409` physical calls, `445,870` generated tokens, `8,482.9 s`, peak `3,054 MiB` / 4,096 MiB, `37/37` CUDA layers), we developed and validated **Dual-Paradigm Neuro-Symbolic Verification (`DP-NSV`)** and **Zero-Judge Cross-Modal Neuro-Symbolic Verification (`CM-NSV` / `PoT-CM-NSV` with AST-Sandboxed SymPy CAS)**. Start with the [Stage 2 Comprehensive Report](docs/STAGE2_REPORT.md), [Stage 1 Report](docs/SEMANTIC_RESULTS.md), [RTX Report](docs/LOCAL_RESULTS.md), [Research Log](RESEARCH_LOG.md), and [Progress Log](PROGRESS.md).
 
-## Frozen evidence — keep intact
+## Keep all frozen evidence intact
 
-- **RTX campaign (`evidence/rtx/`)**: 2,699 physical calls, 46,325 output tokens, peak 2,956 MiB. Verify with `python -m panu.audit`, `python -m panu.transfer replay`, `python -m panu.telemetry`.
-- **Semantic Stage 1 (`evidence/semantic/`)**: Frozen by `base-freeze.json` and `translate-freeze.json` (do NOT modify `semantics/data.py`, `field.py`, `run.py`, `gpu.py`, `solver.py`, `translator.py`, `docs/SEMANTIC_PROTOCOL.md`, `docs/TRANSLATION.md`!). Verify with `python -m semantics.measure` and `python -m semantics.account`.
-- **Validated hardware config**: Windows 11, Python 3.13.14, llama.cpp `b13758` (`df263f8d2`), Qwen3-4B Q4_K_M (`../Panu-Algorithm-Lab/runs/llama/Qwen3-4B-Q4_K_M.gguf`, SHA-256 `7485fe6f...`), 37/37 CUDA layers, `-c 2048` (or higher only after preflight VRAM check), `-np 1 -b 256 -ub 128 -t 8 -tb 8 --fit off --no-context-shift`.
+All four campaigns are cryptographically hash-bound and pass offline verification with zero model calls:
+1. **RTX baseline (`evidence/rtx/`)**: `python -m panu.audit`, `python -m panu.transfer replay`, `python -m panu.telemetry` (2,699 calls, 46,325 out tok, peak 2,956 MiB).
+2. **Stage 1 Semantic Translation (`evidence/semantic/`)**: `python -m semantics.measure`, `python -m semantics.account` (1,268 calls, 108,264 out tok, 2,244 verified decisions, peak 3,054 MiB). Do NOT modify files hashed in `base-freeze.json` or `translate-freeze.json`.
+3. **Stage 2A Cross-Modal vs SC@3 (`evidence/stage2a/`)**: `python -m stage2.audit --only 2a` (1,070 calls, 91,351 out tok, peak 3,044 MiB). Do NOT modify files hashed in `evidence/stage2a/freeze.json`.
+4. **Stage 2B Contest Math MATH-500 L4–5 (`evidence/stage2b/`)**: `python -m stage2.audit --only 2b` (372 calls, 199,930 out tok, peak 3,044 MiB). Do NOT modify files hashed in `evidence/stage2b/freeze.json`.
+5. **Unit tests**: `python -m unittest discover -s tests` (38/38 passing in ~3s).
+6. **Hardware config**: Windows 11, Python 3.13.14, llama.cpp `b13758` (`df263f8d2`), Qwen3-4B Q4_K_M (`../Panu-Algorithm-Lab/runs/llama/Qwen3-4B-Q4_K_M.gguf`, SHA-256 `7485fe6f...`), `37/37` CUDA layers, `-c 2048 -np 1 -b 256 -ub 128 -t 8 -tb 8 --fit off --no-context-shift`. Zero servers left running.
 
-## Key Stage 1 findings carrying into Stage 2
+## Headline validated findings
 
-1. **DP-NSV (`adaptive`) passed its pre-registered confirmatory GSM8K test**: **74.2% (89/120)** vs **56.7% (68/120)** for the prior equation calculator (**+17.50 pp**, 95% CI `[+8.33, +26.67]`, $p = 0.000753$), beating single-call `program` (+12.50 pp, $p = 0.000275$) and 1-step `diag_adaptive` (+10.00 pp, $p = 0.00183$).
-2. **DP-NSV crushed natural-language CoT on Fresh structured constraints/inequalities**: **91.7% (44/48)** vs **68.8% (33/48)** for `direct256` (**+22.92 pp**, $p = 0.00342$, 29 fewer output tokens; `fresh2` `maxint` rides **8/8 vs 1/8**).
-3. **Translation vs. Execution Bottleneck Dichotomy**: Concise `/no_think` CoT (`direct256`) beat pure-DSL DP-NSV on GSM8K (**88.3% vs 74.2%**) and MATH-500 (**27.8% vs 5.6%**, where 25/36 truncated and **10/10 = 100%** of untruncated answers were right!), and beat native `/think` `native1536` on the 24-item audit (**70.8% in 2.8s** vs **62.5% in 17.4s**).
-4. **Cross-modal consensus precision**: `direct256 == adaptive` achieved **96.6% (84/87)** precision on GSM8K and **100.0% (32/32)** on Fresh, with oracle unions of **92.5%** (GSM8K) and **93.8%** (Fresh).
+- **Universal Cross-Modal Consensus Precision:** Whenever `/no_think` CoT and independent exact symbolic/SymPy execution agreed on Pass 1, precision was **224/230 (97.4%)** across all held-out suites — including **86/86 (100.0%)** on Fresh constraints and MATH-500 Level 4–5!
+- **Fresh 6-Family Constraint & Integer-Optimization Suites:**
+  - Stage 1 (n=48): `dp_nsv` **91.7%** vs `direct256` 68.8% (**+22.92 pp**, $p = 0.00342$, 29 fewer tok) and `equation` 20.8% (**+70.83 pp**, $p = 1.08 \times 10^{-9}$).
+  - Stage 2A (n=48 new): `dp_nsv` **93.8% (45/48, 141.7 tok)** beat **3-sample CoT `SC@3` (75.0%, 485.5 tok)** by **+18.75 pp** ($p = 0.0225$, **3.4× fewer tokens**).
+- **GSM8K Word Problems:**
+  - Stage 1 (n=120): `dp_nsv` **74.2%** beat prior calculator `equation` 56.7% (**+17.50 pp**, $p = 0.000753$); concise `/no_think` CoT `direct256` reached **88.3%**.
+  - Stage 2A (n=168 combined = 120 new GSM8K + 48 new Fresh): **Zero-Judge Cross-Modal Voting (`cm_nsv_no_judge`)** achieved the highest combined score **86.9% (146/168)** — beating `direct256` (83.3%) and `sc3` (84.5%) with **−28.2% fewer tokens than `sc3`**. Adding a 4B DSL judge (`cm_judge`) hurt GSM8K by **−11.67 pp** ($p = 0.000519$) by overriding 2/2 agreeing CoTs (**rejected**).
+- **Hard Contest Math — MATH-500 Level 4–5 (`evidence/stage2b/`, n=80 new: 40 L4 + 40 L5):**
+  - Execution-feedback repair on AST-sandboxed SymPy/Python (`pot_repair` vs `pot1`): **+8.75 pp (7W/0L, $p = 0.0156$)** overall; **+15.0 pp (6W/0L, $p = 0.0312$)** on Level 4 (3.46 s/item).
+  - **`pot_cm_nsv` (Zero-Judge SymPy-PoT + CoT-1024 Cross-Modal Verification)**: **68.8% (55/80)** overall — **87.5% on Level 4**, **50.0% on Level 5 (+10.0 pp over `cot_sc3`'s 40.0%)**, cutting invalid outputs to 5 while saving **14.1% tokens (−274 tok/item)** vs `cot_sc3`. Prealgebra **11/11 (100%)**, Precalculus **2/2 (100%)**, Algebra **20/22 (90.9%)**.
+  - **20-item Native `/think` Audit (`s2b_audit`)**: Qwen3-4B's native `/think` (`native1536`) collapsed to **10.0% (2/20, 18/20 truncated, 1,500 tok, 27.8 s)** under 2,048-token edge context, whereas **`pot_cm_nsv` scored 70.0% (+60.0 pp, 12W/0L, $p = 0.000488$)** at matched compute, `cot_direct` scored **65.0% (+55.0 pp, 2.3× faster)**, and `pot_repair` scored **45.0% (+35.0 pp, 9.7× faster)**.
 
-## Stage 2 plan (new module `stage2/`, brand-new unseen splits)
+## Exact continuation plan (Stage 3 — new module `stage3/`, brand-new unseen splits)
 
-1. **Study 2A — Cross-Modal Neuro-Symbolic Verification (`CM-NSV`)**: Combine concise `/no_think` CoT with fast exact symbolic verification + targeted cross-modal adjudication on disagreements, compared fairly against **compute-matched CoT Self-Consistency (`SC@3`)** on fresh unseen GSM8K (excluding all 320 previously evaluated items) + fresh unseen constraint/algebra instances.
-2. **Study 2B — Contest Math (MATH-500 Level 4–5)**: Unlock the 256-token truncation wall on brand-new unseen MATH-500 L4–5 items (excluding the 36 from Stage 1), comparing concise `/no_think` CoT (640–768 tok) vs `SC@3` vs native `/think` vs **Sandboxed Exact Python Program-of-Thought + Cross-Modal Verification (`PoT-CM-NSV`)**.
+Do NOT reuse any of the 440 seen GSM8K items (559 untouched remain in `data/public/gsm8k.jsonl`) or the 136 seen MATH-500 items (364 untouched remain in `data/public/math500.jsonl`).
+
+1. **Interactive Step-Level REPL-in-the-Loop (`<<sympy>>` interleaved CoT) for Intermediate Algebra & AIME-level problems:** Study 2B's main remaining bottleneck was Intermediate Algebra (**2/14 = 14.3%**, where long algebraic derivations truncated at 1,024 tokens). Letting concise `/no_think` CoT call our sandboxed SymPy executor inline mid-derivation (stopping at `</exec>`, injecting exact output, continuing) should eliminate algebraic prose bloat and unlock AIME-class problems.
+2. **4 GB VRAM KV-Cache Quantization Preflight (`-c 4096 -ctk q8_0 -ctv q8_0`):** Test whether quantized KV cache fits 4,096 context with 37/37 GPU offload under 4 GB VRAM, enabling fair comparison of longer `/think` (`native3072`) vs interleaved REPL CoT.
+3. **Constraint-Complexity Adaptive Router:** Route explicitly constrained inequality/multi-equation tasks directly to `dp_nsv` priority while keeping `cm_nsv_no_judge` CoT-majority priority for open linguistic word problems, targeting >90% GSM8K and >95% Fresh simultaneously at ~180 mean tokens.

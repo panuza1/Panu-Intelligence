@@ -1,0 +1,923 @@
+{
+  "all": {
+    "metrics": {
+      "cot_direct": {
+        "n": 80,
+        "correct": 51,
+        "accuracy": 0.6375,
+        "invalid": 20,
+        "length": 19,
+        "calls": 1,
+        "input": 129.975,
+        "output": 636.1,
+        "mean_s": 11.65078364625224,
+        "cpu_ms": 0.0,
+        "solves_per_1k_output": 1.0022009118063198,
+        "routes": {
+          "boxed": 38,
+          "answer_line": 1,
+          "invalid": 20,
+          "final": 21
+        }
+      },
+      "cot_sc3": {
+        "n": 80,
+        "correct": 53,
+        "accuracy": 0.6625,
+        "invalid": 14,
+        "length": 28,
+        "calls": 3,
+        "input": 389.925,
+        "output": 1943.325,
+        "mean_s": 35.48533230500398,
+        "cpu_ms": 0.0,
+        "solves_per_1k_output": 0.34091055278967747,
+        "routes": {}
+      },
+      "pot1": {
+        "n": 80,
+        "correct": 24,
+        "accuracy": 0.3,
+        "invalid": 32,
+        "length": 0,
+        "calls": 1,
+        "input": 229.975,
+        "output": 132.025,
+        "mean_s": 2.509938821248943,
+        "cpu_ms": 520.4005362524185,
+        "solves_per_1k_output": 2.272296913463359,
+        "routes": {
+          "NotImplementedError: multiple generators": 1,
+          "NotImplementedError: could not solve Mod": 1,
+          "ok": 48,
+          "ImportError: cannot import name 'ceil' f": 1,
+          "TypeError: cannot determine truth value ": 1,
+          "AttributeError: 'Add' object has no attr": 1,
+          "TypeError: cannot unpack non-iterable Po": 1,
+          "RecursionError: maximum recursion depth ": 1,
+          "KeyError: 0": 2,
+          "TypeError: unsupported operand type(s) f": 2,
+          "ValueError: 2*a*b is not an integer": 1,
+          "ImportError: cannot import name 'phi' fr": 1,
+          "ValueError: missing end range": 1,
+          "SympifyError: SympifyError: \"cannot symp": 1,
+          "AttributeError: module 'sympy' has no at": 4,
+          "AttributeError: Attribute 'ComplexNumber": 1,
+          "non-numeric output: 'Sum(2**a/(3**b*5**c": 1,
+          "AST: disallowed import from: scipy.optim": 1,
+          "NotImplementedError: solving Abs(x**2 + ": 1,
+          "AttributeError: 'int' object has no attr": 2,
+          "ImportError: cannot import name 'repeat'": 1,
+          "TypeError: invalid input: a - b": 1,
+          "IndexError: list index out of range": 1,
+          "AST: invalid syntax (<unknown>, line 7)": 1,
+          "ImportError: cannot import name 'stirlin": 1,
+          "TimeoutExpired: execution exceeded 4.0s": 1,
+          "TypeError: invalid input: n": 1
+        }
+      },
+      "pot_repair": {
+        "n": 80,
+        "correct": 31,
+        "accuracy": 0.3875,
+        "invalid": 19,
+        "length": 0,
+        "calls": 1.4,
+        "input": 350.9125,
+        "output": 180.825,
+        "mean_s": 3.4551433574983093,
+        "cpu_ms": 762.7450275009323,
+        "solves_per_1k_output": 2.142955896585096,
+        "routes": {
+          "NotImplementedError: multiple generators": 1,
+          "ok": 61,
+          "ImportError: cannot import name 'ceil' f": 1,
+          "TypeError: cannot determine truth value ": 1,
+          "AttributeError: 'Add' object has no attr": 1,
+          "TypeError: cannot unpack non-iterable Po": 1,
+          "RecursionError: maximum recursion depth ": 1,
+          "KeyError: 0": 2,
+          "ImportError: cannot import name 'phi' fr": 1,
+          "AttributeError: module 'sympy' has no at": 1,
+          "TypeError: unsupported operand type(s) f": 1,
+          "AST: disallowed import from: scipy.optim": 1,
+          "NotImplementedError: solving Abs(x**2 + ": 1,
+          "AttributeError: 'int' object has no attr": 2,
+          "TypeError: invalid input: a - b": 1,
+          "ImportError: cannot import name 'stirlin": 1,
+          "TimeoutExpired: execution exceeded 4.0s": 1,
+          "TypeError: invalid input: n": 1
+        }
+      },
+      "pot_cm_nsv": {
+        "n": 80,
+        "correct": 55,
+        "accuracy": 0.6875,
+        "invalid": 5,
+        "length": 24,
+        "calls": 3.475,
+        "input": 628.9125,
+        "output": 1669.175,
+        "mean_s": 30.683492425005532,
+        "cpu_ms": 762.7450275009323,
+        "solves_per_1k_output": 0.41188012041876976,
+        "routes": {
+          "cot2_majority": 28,
+          "consensus_1": 21,
+          "cot_all_failed_pot": 9,
+          "vote_4": 10,
+          "pot_failed_sc3": 8,
+          "consensus_2_pot": 4
+        }
+      }
+    },
+    "contrasts": {
+      "pot_cm_nsv-cot_direct": {
+        "n": 80,
+        "delta": 0.05,
+        "wins": 8,
+        "losses": 4,
+        "bootstrap95": [
+          -0.0375,
+          0.1375
+        ],
+        "mcnemar_exact": 0.3876953125,
+        "output_delta": 1033.075,
+        "http_s_delta": 19.032708778753296
+      },
+      "pot_cm_nsv-cot_sc3": {
+        "n": 80,
+        "delta": 0.025,
+        "wins": 6,
+        "losses": 4,
+        "bootstrap95": [
+          -0.05,
+          0.1
+        ],
+        "mcnemar_exact": 0.75390625,
+        "output_delta": -274.15,
+        "http_s_delta": -4.801839879998442
+      },
+      "pot_cm_nsv-pot_repair": {
+        "n": 80,
+        "delta": 0.3,
+        "wins": 28,
+        "losses": 4,
+        "bootstrap95": [
+          0.175,
+          0.425
+        ],
+        "mcnemar_exact": 1.9301194697618484e-05,
+        "output_delta": 1488.35,
+        "http_s_delta": 27.228349067507224
+      },
+      "cot_sc3-cot_direct": {
+        "n": 80,
+        "delta": 0.025,
+        "wins": 6,
+        "losses": 4,
+        "bootstrap95": [
+          -0.05,
+          0.1
+        ],
+        "mcnemar_exact": 0.75390625,
+        "output_delta": 1307.225,
+        "http_s_delta": 23.834548658751736
+      },
+      "pot_repair-pot1": {
+        "n": 80,
+        "delta": 0.0875,
+        "wins": 7,
+        "losses": 0,
+        "bootstrap95": [
+          0.025,
+          0.15
+        ],
+        "mcnemar_exact": 0.015625,
+        "output_delta": 48.8,
+        "http_s_delta": 0.9452045362493664
+      },
+      "pot_repair-cot_direct": {
+        "n": 80,
+        "delta": -0.25,
+        "wins": 10,
+        "losses": 30,
+        "bootstrap95": [
+          -0.4,
+          -0.1
+        ],
+        "mcnemar_exact": 0.0022214337732293643,
+        "output_delta": -455.275,
+        "http_s_delta": -8.19564028875393
+      }
+    }
+  },
+  "math4": {
+    "metrics": {
+      "cot_direct": {
+        "n": 40,
+        "correct": 34,
+        "accuracy": 0.85,
+        "invalid": 2,
+        "length": 1,
+        "calls": 1,
+        "input": 120.075,
+        "output": 454.525,
+        "mean_s": 8.294201737498224,
+        "cpu_ms": 0.0,
+        "solves_per_1k_output": 1.8700841537869206,
+        "routes": {
+          "boxed": 25,
+          "answer_line": 1,
+          "final": 12,
+          "invalid": 2
+        }
+      },
+      "cot_sc3": {
+        "n": 40,
+        "correct": 37,
+        "accuracy": 0.925,
+        "invalid": 0,
+        "length": 4,
+        "calls": 3,
+        "input": 360.225,
+        "output": 1438.6,
+        "mean_s": 26.151535947498633,
+        "cpu_ms": 0.0,
+        "solves_per_1k_output": 0.6429862366189352,
+        "routes": {}
+      },
+      "pot1": {
+        "n": 40,
+        "correct": 16,
+        "accuracy": 0.4,
+        "invalid": 16,
+        "length": 0,
+        "calls": 1,
+        "input": 220.075,
+        "output": 102.05,
+        "mean_s": 1.956061982504616,
+        "cpu_ms": 486.81124000577256,
+        "solves_per_1k_output": 3.919647231749143,
+        "routes": {
+          "NotImplementedError: multiple generators": 1,
+          "NotImplementedError: could not solve Mod": 1,
+          "ImportError: cannot import name 'ceil' f": 1,
+          "AttributeError: 'Add' object has no attr": 1,
+          "ok": 24,
+          "KeyError: 0": 2,
+          "TypeError: unsupported operand type(s) f": 1,
+          "ValueError: 2*a*b is not an integer": 1,
+          "AttributeError: module 'sympy' has no at": 3,
+          "ImportError: cannot import name 'repeat'": 1,
+          "AttributeError: 'int' object has no attr": 1,
+          "IndexError: list index out of range": 1,
+          "AST: invalid syntax (<unknown>, line 7)": 1,
+          "TypeError: invalid input: n": 1
+        }
+      },
+      "pot_repair": {
+        "n": 40,
+        "correct": 22,
+        "accuracy": 0.55,
+        "invalid": 7,
+        "length": 0,
+        "calls": 1.4,
+        "input": 318.3,
+        "output": 136.775,
+        "mean_s": 2.628555747505743,
+        "cpu_ms": 672.6630025048507,
+        "solves_per_1k_output": 4.021202705172729,
+        "routes": {
+          "NotImplementedError: multiple generators": 1,
+          "ok": 33,
+          "ImportError: cannot import name 'ceil' f": 1,
+          "AttributeError: 'Add' object has no attr": 1,
+          "KeyError: 0": 2,
+          "AttributeError: 'int' object has no attr": 1,
+          "TypeError: invalid input: n": 1
+        }
+      },
+      "pot_cm_nsv": {
+        "n": 40,
+        "correct": 35,
+        "accuracy": 0.875,
+        "invalid": 0,
+        "length": 1,
+        "calls": 3,
+        "input": 517,
+        "output": 933.975,
+        "mean_s": 17.152703822507466,
+        "cpu_ms": 672.6630025048507,
+        "solves_per_1k_output": 0.936855911560802,
+        "routes": {
+          "cot2_majority": 18,
+          "consensus_1": 18,
+          "pot_failed_sc3": 1,
+          "consensus_2_pot": 2,
+          "vote_4": 1
+        }
+      }
+    },
+    "contrasts": {
+      "pot_cm_nsv-cot_direct": {
+        "n": 40,
+        "delta": 0.025,
+        "wins": 2,
+        "losses": 1,
+        "bootstrap95": [
+          -0.05,
+          0.1
+        ],
+        "mcnemar_exact": 1.0,
+        "output_delta": 479.45,
+        "http_s_delta": 8.85850208500924
+      },
+      "pot_cm_nsv-cot_sc3": {
+        "n": 40,
+        "delta": -0.05,
+        "wins": 0,
+        "losses": 2,
+        "bootstrap95": [
+          -0.125,
+          0.0
+        ],
+        "mcnemar_exact": 0.5,
+        "output_delta": -504.625,
+        "http_s_delta": -8.998832124991168
+      },
+      "pot_cm_nsv-pot_repair": {
+        "n": 40,
+        "delta": 0.325,
+        "wins": 16,
+        "losses": 3,
+        "bootstrap95": [
+          0.125,
+          0.525
+        ],
+        "mcnemar_exact": 0.004425048828125,
+        "output_delta": 797.2,
+        "http_s_delta": 14.524148075001722
+      },
+      "cot_sc3-cot_direct": {
+        "n": 40,
+        "delta": 0.075,
+        "wins": 3,
+        "losses": 0,
+        "bootstrap95": [
+          0.0,
+          0.175
+        ],
+        "mcnemar_exact": 0.25,
+        "output_delta": 984.075,
+        "http_s_delta": 17.85733421000041
+      },
+      "pot_repair-pot1": {
+        "n": 40,
+        "delta": 0.15,
+        "wins": 6,
+        "losses": 0,
+        "bootstrap95": [
+          0.05,
+          0.275
+        ],
+        "mcnemar_exact": 0.03125,
+        "output_delta": 34.725,
+        "http_s_delta": 0.672493765001127
+      },
+      "pot_repair-cot_direct": {
+        "n": 40,
+        "delta": -0.3,
+        "wins": 4,
+        "losses": 16,
+        "bootstrap95": [
+          -0.5,
+          -0.1
+        ],
+        "mcnemar_exact": 0.01181793212890625,
+        "output_delta": -317.75,
+        "http_s_delta": -5.665645989992481
+      }
+    }
+  },
+  "math5": {
+    "metrics": {
+      "cot_direct": {
+        "n": 40,
+        "correct": 17,
+        "accuracy": 0.425,
+        "invalid": 18,
+        "length": 18,
+        "calls": 1,
+        "input": 139.875,
+        "output": 817.675,
+        "mean_s": 15.007365555006254,
+        "cpu_ms": 0.0,
+        "solves_per_1k_output": 0.5197664108600606,
+        "routes": {
+          "invalid": 18,
+          "final": 9,
+          "boxed": 13
+        }
+      },
+      "cot_sc3": {
+        "n": 40,
+        "correct": 16,
+        "accuracy": 0.4,
+        "invalid": 14,
+        "length": 24,
+        "calls": 3,
+        "input": 419.625,
+        "output": 2448.05,
+        "mean_s": 44.81912866250932,
+        "cpu_ms": 0.0,
+        "solves_per_1k_output": 0.16339535548702028,
+        "routes": {}
+      },
+      "pot1": {
+        "n": 40,
+        "correct": 8,
+        "accuracy": 0.2,
+        "invalid": 16,
+        "length": 0,
+        "calls": 1,
+        "input": 239.875,
+        "output": 162,
+        "mean_s": 3.0638156599932698,
+        "cpu_ms": 553.9898324990645,
+        "solves_per_1k_output": 1.2345679012345678,
+        "routes": {
+          "ok": 24,
+          "TypeError: cannot determine truth value ": 1,
+          "TypeError: cannot unpack non-iterable Po": 1,
+          "RecursionError: maximum recursion depth ": 1,
+          "ImportError: cannot import name 'phi' fr": 1,
+          "ValueError: missing end range": 1,
+          "SympifyError: SympifyError: \"cannot symp": 1,
+          "AttributeError: module 'sympy' has no at": 1,
+          "AttributeError: Attribute 'ComplexNumber": 1,
+          "non-numeric output: 'Sum(2**a/(3**b*5**c": 1,
+          "TypeError: unsupported operand type(s) f": 1,
+          "AST: disallowed import from: scipy.optim": 1,
+          "NotImplementedError: solving Abs(x**2 + ": 1,
+          "AttributeError: 'int' object has no attr": 1,
+          "TypeError: invalid input: a - b": 1,
+          "ImportError: cannot import name 'stirlin": 1,
+          "TimeoutExpired: execution exceeded 4.0s": 1
+        }
+      },
+      "pot_repair": {
+        "n": 40,
+        "correct": 9,
+        "accuracy": 0.225,
+        "invalid": 12,
+        "length": 0,
+        "calls": 1.4,
+        "input": 383.525,
+        "output": 224.875,
+        "mean_s": 4.2817309674908755,
+        "cpu_ms": 852.8270524970139,
+        "solves_per_1k_output": 1.000555864369094,
+        "routes": {
+          "ok": 28,
+          "TypeError: cannot determine truth value ": 1,
+          "TypeError: cannot unpack non-iterable Po": 1,
+          "RecursionError: maximum recursion depth ": 1,
+          "ImportError: cannot import name 'phi' fr": 1,
+          "AttributeError: module 'sympy' has no at": 1,
+          "TypeError: unsupported operand type(s) f": 1,
+          "AST: disallowed import from: scipy.optim": 1,
+          "NotImplementedError: solving Abs(x**2 + ": 1,
+          "AttributeError: 'int' object has no attr": 1,
+          "TypeError: invalid input: a - b": 1,
+          "ImportError: cannot import name 'stirlin": 1,
+          "TimeoutExpired: execution exceeded 4.0s": 1
+        }
+      },
+      "pot_cm_nsv": {
+        "n": 40,
+        "correct": 20,
+        "accuracy": 0.5,
+        "invalid": 5,
+        "length": 23,
+        "calls": 3.95,
+        "input": 740.825,
+        "output": 2404.375,
+        "mean_s": 44.2142810275036,
+        "cpu_ms": 852.8270524970139,
+        "solves_per_1k_output": 0.2079542500649857,
+        "routes": {
+          "cot_all_failed_pot": 9,
+          "vote_4": 9,
+          "cot2_majority": 10,
+          "pot_failed_sc3": 7,
+          "consensus_1": 3,
+          "consensus_2_pot": 2
+        }
+      }
+    },
+    "contrasts": {
+      "pot_cm_nsv-cot_direct": {
+        "n": 40,
+        "delta": 0.075,
+        "wins": 6,
+        "losses": 3,
+        "bootstrap95": [
+          -0.075,
+          0.225
+        ],
+        "mcnemar_exact": 0.5078125,
+        "output_delta": 1586.7,
+        "http_s_delta": 29.20691547249735
+      },
+      "pot_cm_nsv-cot_sc3": {
+        "n": 40,
+        "delta": 0.1,
+        "wins": 6,
+        "losses": 2,
+        "bootstrap95": [
+          -0.025,
+          0.25
+        ],
+        "mcnemar_exact": 0.2890625,
+        "output_delta": -43.675,
+        "http_s_delta": -0.6048476350057171
+      },
+      "pot_cm_nsv-pot_repair": {
+        "n": 40,
+        "delta": 0.275,
+        "wins": 12,
+        "losses": 1,
+        "bootstrap95": [
+          0.125,
+          0.425
+        ],
+        "mcnemar_exact": 0.00341796875,
+        "output_delta": 2179.5,
+        "http_s_delta": 39.93255006001273
+      },
+      "cot_sc3-cot_direct": {
+        "n": 40,
+        "delta": -0.025,
+        "wins": 3,
+        "losses": 4,
+        "bootstrap95": [
+          -0.15,
+          0.1
+        ],
+        "mcnemar_exact": 1.0,
+        "output_delta": 1630.375,
+        "http_s_delta": 29.811763107503065
+      },
+      "pot_repair-pot1": {
+        "n": 40,
+        "delta": 0.025,
+        "wins": 1,
+        "losses": 0,
+        "bootstrap95": [
+          0.0,
+          0.075
+        ],
+        "mcnemar_exact": 1.0,
+        "output_delta": 62.875,
+        "http_s_delta": 1.2179153074976057
+      },
+      "pot_repair-cot_direct": {
+        "n": 40,
+        "delta": -0.2,
+        "wins": 6,
+        "losses": 14,
+        "bootstrap95": [
+          -0.4,
+          0.025
+        ],
+        "mcnemar_exact": 0.11531829833984375,
+        "output_delta": -592.8,
+        "http_s_delta": -10.725634587515378
+      }
+    }
+  },
+  "subjects": {
+    "Algebra": {
+      "cot_direct": {
+        "correct": 17,
+        "n": 22
+      },
+      "cot_sc3": {
+        "correct": 17,
+        "n": 22
+      },
+      "pot1": {
+        "correct": 9,
+        "n": 22
+      },
+      "pot_repair": {
+        "correct": 10,
+        "n": 22
+      },
+      "pot_cm_nsv": {
+        "correct": 20,
+        "n": 22
+      }
+    },
+    "Counting & Probability": {
+      "cot_direct": {
+        "correct": 6,
+        "n": 9
+      },
+      "cot_sc3": {
+        "correct": 5,
+        "n": 9
+      },
+      "pot1": {
+        "correct": 4,
+        "n": 9
+      },
+      "pot_repair": {
+        "correct": 5,
+        "n": 9
+      },
+      "pot_cm_nsv": {
+        "correct": 6,
+        "n": 9
+      }
+    },
+    "Geometry": {
+      "cot_direct": {
+        "correct": 2,
+        "n": 4
+      },
+      "cot_sc3": {
+        "correct": 2,
+        "n": 4
+      },
+      "pot1": {
+        "correct": 0,
+        "n": 4
+      },
+      "pot_repair": {
+        "correct": 0,
+        "n": 4
+      },
+      "pot_cm_nsv": {
+        "correct": 2,
+        "n": 4
+      }
+    },
+    "Intermediate Algebra": {
+      "cot_direct": {
+        "correct": 2,
+        "n": 14
+      },
+      "cot_sc3": {
+        "correct": 2,
+        "n": 14
+      },
+      "pot1": {
+        "correct": 0,
+        "n": 14
+      },
+      "pot_repair": {
+        "correct": 1,
+        "n": 14
+      },
+      "pot_cm_nsv": {
+        "correct": 2,
+        "n": 14
+      }
+    },
+    "Number Theory": {
+      "cot_direct": {
+        "correct": 13,
+        "n": 18
+      },
+      "cot_sc3": {
+        "correct": 15,
+        "n": 18
+      },
+      "pot1": {
+        "correct": 4,
+        "n": 18
+      },
+      "pot_repair": {
+        "correct": 6,
+        "n": 18
+      },
+      "pot_cm_nsv": {
+        "correct": 12,
+        "n": 18
+      }
+    },
+    "Prealgebra": {
+      "cot_direct": {
+        "correct": 10,
+        "n": 11
+      },
+      "cot_sc3": {
+        "correct": 10,
+        "n": 11
+      },
+      "pot1": {
+        "correct": 5,
+        "n": 11
+      },
+      "pot_repair": {
+        "correct": 7,
+        "n": 11
+      },
+      "pot_cm_nsv": {
+        "correct": 11,
+        "n": 11
+      }
+    },
+    "Precalculus": {
+      "cot_direct": {
+        "correct": 1,
+        "n": 2
+      },
+      "cot_sc3": {
+        "correct": 2,
+        "n": 2
+      },
+      "pot1": {
+        "correct": 2,
+        "n": 2
+      },
+      "pot_repair": {
+        "correct": 2,
+        "n": 2
+      },
+      "pot_cm_nsv": {
+        "correct": 2,
+        "n": 2
+      }
+    }
+  },
+  "audit": {
+    "metrics": {
+      "cot_direct": {
+        "n": 20,
+        "correct": 13,
+        "accuracy": 0.65,
+        "invalid": 4,
+        "length": 4,
+        "calls": 1,
+        "input": 133.2,
+        "output": 645.85,
+        "mean_s": 11.825391295010922,
+        "cpu_ms": 0.0,
+        "solves_per_1k_output": 1.006425640628629,
+        "routes": {
+          "boxed": 12,
+          "invalid": 4,
+          "final": 4
+        }
+      },
+      "cot_sc3": {
+        "n": 20,
+        "correct": 14,
+        "accuracy": 0.7,
+        "invalid": 3,
+        "length": 8,
+        "calls": 3,
+        "input": 399.6,
+        "output": 1993.75,
+        "mean_s": 36.41153053001035,
+        "cpu_ms": 0.0,
+        "solves_per_1k_output": 0.3510971786833856,
+        "routes": {}
+      },
+      "pot1": {
+        "n": 20,
+        "correct": 9,
+        "accuracy": 0.45,
+        "invalid": 5,
+        "length": 0,
+        "calls": 1,
+        "input": 233.2,
+        "output": 124.3,
+        "mean_s": 2.36748583499284,
+        "cpu_ms": 547.1784149995074,
+        "solves_per_1k_output": 3.620273531777957,
+        "routes": {
+          "NotImplementedError: multiple generators": 1,
+          "ok": 15,
+          "TypeError: unsupported operand type(s) f": 2,
+          "ImportError: cannot import name 'phi' fr": 1,
+          "ImportError: cannot import name 'repeat'": 1
+        }
+      },
+      "pot_repair": {
+        "n": 20,
+        "correct": 9,
+        "accuracy": 0.45,
+        "invalid": 3,
+        "length": 0,
+        "calls": 1.25,
+        "input": 306.1,
+        "output": 150.65,
+        "mean_s": 2.8749062149960083,
+        "cpu_ms": 677.2586600010982,
+        "solves_per_1k_output": 2.987056090275473,
+        "routes": {
+          "NotImplementedError: multiple generators": 1,
+          "ok": 17,
+          "ImportError: cannot import name 'phi' fr": 1,
+          "TypeError: unsupported operand type(s) f": 1
+        }
+      },
+      "pot_cm_nsv": {
+        "n": 20,
+        "correct": 14,
+        "accuracy": 0.7,
+        "invalid": 0,
+        "length": 5,
+        "calls": 3.3,
+        "input": 579.2,
+        "output": 1628.35,
+        "mean_s": 29.89007443501614,
+        "cpu_ms": 677.2586600010982,
+        "solves_per_1k_output": 0.42988301040931004,
+        "routes": {
+          "cot2_majority": 8,
+          "consensus_1": 5,
+          "cot_all_failed_pot": 3,
+          "consensus_2_pot": 1,
+          "vote_4": 3
+        }
+      },
+      "native1536": {
+        "n": 20,
+        "correct": 2,
+        "accuracy": 0.1,
+        "invalid": 18,
+        "length": 18,
+        "calls": 1,
+        "input": 127.2,
+        "output": 1499.9,
+        "mean_s": 27.775251439996644,
+        "cpu_ms": 0.0,
+        "solves_per_1k_output": 0.06667111140742715,
+        "routes": {
+          "missing": 18,
+          "boxed": 1,
+          "final": 1
+        }
+      }
+    },
+    "contrasts": {
+      "pot_cm_nsv-native1536": {
+        "n": 20,
+        "delta": 0.6,
+        "wins": 12,
+        "losses": 0,
+        "bootstrap95": [
+          0.4,
+          0.8
+        ],
+        "mcnemar_exact": 0.00048828125,
+        "output_delta": 128.45,
+        "http_s_delta": 2.1148229950194946
+      },
+      "cot_direct-native1536": {
+        "n": 20,
+        "delta": 0.55,
+        "wins": 11,
+        "losses": 0,
+        "bootstrap95": [
+          0.35,
+          0.75
+        ],
+        "mcnemar_exact": 0.0009765625,
+        "output_delta": -854.05,
+        "http_s_delta": -15.949860144985724
+      },
+      "cot_sc3-native1536": {
+        "n": 20,
+        "delta": 0.6,
+        "wins": 12,
+        "losses": 0,
+        "bootstrap95": [
+          0.4,
+          0.8
+        ],
+        "mcnemar_exact": 0.00048828125,
+        "output_delta": 493.85,
+        "http_s_delta": 8.636279090013705
+      },
+      "pot_repair-native1536": {
+        "n": 20,
+        "delta": 0.35,
+        "wins": 8,
+        "losses": 1,
+        "bootstrap95": [
+          0.1,
+          0.6
+        ],
+        "mcnemar_exact": 0.0390625,
+        "output_delta": -1349.25,
+        "http_s_delta": -24.90034522500064
+      }
+    }
+  }
+}

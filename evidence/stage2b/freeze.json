@@ -1,0 +1,16 @@
+{
+  "utc": "2026-12-28T20:28:36.072141+00:00",
+  "state": {
+    "source": {
+      "stage2/pot_cm_nsv.py": "588a57d0bf0f5cdd76ce5e93a31705531d0f24c6005c3be66ec434bbd788196d",
+      "stage2/sandbox.py": "d8d86544b3f47ec816539d6d3a296db8067a7e8f9f45c55afb6711bc8114b0e8",
+      "stage2/data.py": "785bec3ab40a665c033cfae883e5121c429fa696521ed2275c19c07e2b648e01",
+      "stage2/gpu.py": "3d01d1595e5b022e9993a74c95f650adf847d020ee4a761e4145ce65488656b3"
+    },
+    "data": {
+      "s2b_test_public": "77181b32f7fdc32c82caf1066e2b4cdd37fd612d67391ecd1491b85f5981c08c",
+      "s2b_test_key": "e74bb6f1d40b3deea6ab1d5c04db7dd849d67a4e326109839cf0b10f316ef939",
+      "s2b_audit": "1b8a23f33a3cd0889df4bbde4b17f4fdc6965af64e282dc63f38a3cb3606958e"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "calls": 1070,
+  "input": 313006,
+  "prefill": 88964,
+  "output": 91351,
+  "rate_median": 55.89105629547434,
+  "http_s": 1715.997730800882,
+  "wall_s": 1719.5136294999975,
+  "max_reserved": 860,
+  "log_sha256": "f368c9462e038614d864740927dc04bb8e63a215dab64a47d03b614c46fb1448",
+  "peak_MiB": 3044,
+  "peak_C": 82,
+  "samples": 3372
+}

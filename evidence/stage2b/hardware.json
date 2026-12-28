@@ -1,0 +1,40 @@
+{
+  "main": {
+    "calls": 352,
+    "input": 59267,
+    "prefill": 34210,
+    "output": 169932,
+    "rate_median": 55.45865666207294,
+    "http_s": 3115.238053000183,
+    "wall_s": 3179.1481831999845,
+    "max_reserved": 1326,
+    "log_sha256": "4e8e8d7bec185506ebb940a1e8bc7259d5ae4248cc95f0c0b15c7b26cc6e412e",
+    "peak_MiB": 3044,
+    "peak_C": 82,
+    "samples": 6229
+  },
+  "native": {
+    "calls": 20,
+    "input": 2544,
+    "prefill": 2484,
+    "output": 29998,
+    "rate_median": 54.23302936692776,
+    "http_s": 555.5050287999329,
+    "wall_s": 555.7200684999698,
+    "max_reserved": 1819,
+    "log_sha256": "886a2eb26afe4876b9a56644f8a69501335b5d10c1a0ae7817ff05b7b04a87b4",
+    "peak_MiB": 3038,
+    "peak_C": 82,
+    "samples": 1094
+  },
+  "total": {
+    "calls": 372,
+    "input": 61811,
+    "prefill": 36694,
+    "output": 199930,
+    "http_s": 3670.7430818001158,
+    "wall_s": 3734.8682516999543,
+    "peak_MiB": 3044,
+    "peak_C": 82
+  }
+}

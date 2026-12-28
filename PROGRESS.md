@@ -51,3 +51,18 @@
   - **Audit (24)**: `native256` 4.2%, `native1536` 62.5% (949.2 tok, 17.4s), `adaptive` 54.2% (152.0 tok, 3.0s), `direct256` **70.8%** (155.0 tok, 2.8s).
   - **Cross-modal consensus precision**: `direct256 == adaptive` was **96.6% (84/87)** on GSM8K and **100.0% (32/32)** on Fresh, with oracle unions of **92.5%** (GSM8K) and **93.8%** (Fresh).
 - Proceeding to Stage 2: Cross-Modal Neuro-Symbolic Verification (`CM-NSV`) vs compute-matched Self-Consistency (`SC@k`), plus MATH-500 L4–5 reasoning-budget scaling + sandboxed exact Python Program-of-Thought verification on fresh unseen splits.
+
+## Stage 2 completion: Cross-Modal Neuro-Symbolic Verification & Contest-Math SymPy-PoT, 2026-12-29
+
+- Built new `stage2/` package (`sandbox.py`, `data.py`, `gpu.py`, `cm_nsv.py`, `pot_cm_nsv.py`, `audit.py`) and 6 new unit tests (`tests/test_stage2.py`, total 38 passing tests). Generated strictly disjoint Stage 2 splits in `data/stage2/`: `s2a` (120 brand-new GSM8K + 48 brand-new Fresh, seed 920631), `s2b_dev` (20 unseen MATH-500 L4–5), and `s2b_test` (80 brand-new unseen MATH-500 L4–5: 40 L4 + 40 L5 + 20-item stratified audit).
+- Ran Pilot 2B v1 & v2 on `s2b_dev` (n=20): breaking the 256-token cap jumped `cot_direct` to 70.0%; upgraded sandbox to AST-whitelisted SymPy CAS execution (`-E` isolated subprocess, 4s timeout) and dropped echo-prone `pot_verify` override. Pilot 2B v2 achieved **85.0% (17/20; 10/10 MATH-4)** vs `cot_sc3` 80.0% (−461 tokens).
+- Cryptographically froze `evidence/stage2a/freeze.json` and `evidence/stage2b/freeze.json` prior to held-out inference.
+- Completed **Study 2A** (`evidence/stage2a/`, 168 unseen items, 1,070 calls, 91,351 output tokens, 1,719.5 s, peak 3,044 MiB, 82 °C):
+  - Fresh (48): `dp_nsv` **93.8% (45/48, 141.7 tok)** beat `sc3` **75.0% (485.5 tok)** by **+18.75 pp** ($p = 0.0225$, 3.4× fewer tokens) and `direct256` (72.9%) by **+20.83 pp** ($p = 0.0129$).
+  - GSM8K (120): `direct256` 87.5%, `sc3` 88.3%, `cm_nsv_no_judge` **87.5%**, while `cm_nsv` dropped to 75.8% (−11.67 pp, $p = 0.000519$) due to 4B DSL judge overriding 2/2 agreeing CoTs (rejected).
+  - Combined (168): **`cm_nsv_no_judge` reached 86.9% (146/168)** — highest overall, beating `direct256` (83.3%) and `sc3` (84.5%) with **−28.2% fewer tokens than `sc3`**.
+- Completed **Study 2B** (`evidence/stage2b/`, 80 unseen MATH-500 L4–5 + 20-item `native1536` audit, 372 calls, 199,930 output tokens, 3,734.9 s, peak 3,044 MiB, 82 °C):
+  - Held-out ALL (80): `pot1` 30.0% → `pot_repair` **38.8% (+8.75 pp, 7W/0L, $p = 0.0156$)** → `cot_direct` (1024) 63.7% → `cot_sc3` 66.2% (1,943 tok) → **`pot_cm_nsv` 68.8% (55/80; 87.5% L4, 50.0% L5 [+10.0 pp over `cot_sc3`], 1,669 tok [−14.1% vs `cot_sc3`])**.
+  - Cross-modal consensus `consensus_1` precision: **21/21 (100.0%)** on `s2b_test`; **224/230 (97.4%)** across all Stage 1 & 2 held-out suites (86/86 = **100.0%** on Fresh + MATH-500 L4–5).
+  - 20-item `native1536` audit: `native1536` collapsed to **10.0% (2/20, 18/20 truncated, 1,500 tok, 27.8 s)** vs **`pot_cm_nsv` 70.0% (+60.0 pp, 12W/0L, $p = 0.000488$)**, `cot_direct` **65.0% (+55.0 pp, $p = 0.000977$, 2.3× faster)**, `pot_repair` **45.0% (+35.0 pp, $p = 0.0391$, 9.7× faster)**.
+- Verified all 38 unit tests, all 4 frozen evidence directories (`evidence/rtx`, `evidence/semantic`, `evidence/stage2a`, `evidence/stage2b` — 5,409 total physical calls, 445,870 generated tokens), and wrote comprehensive report `docs/STAGE2_REPORT.md`. No background GPU servers left running.

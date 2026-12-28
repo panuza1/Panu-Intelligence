@@ -69,3 +69,24 @@ Chronological scientific record of hypotheses, experiments, ablations, negative 
   2. Cross-modal consensus precision (`direct256 == adaptive`) is **96.6% (84/87)** on GSM8K and **100.0% (32/32)** on Fresh, with oracle unions of **92.5%** (GSM8K) and **93.8%** (Fresh).
   3. **Next Hypothesis (Stage 2A — Cross-Modal Neuro-Symbolic Verification, CM-NSV)**: Pair concise `/no_think` CoT with fast symbolic solver verification + targeted cross-modal adjudication ONLY on disagreements, tested against **compute-matched CoT Self-Consistency (`SC@3`)** on a brand-new unseen split (150 new GSM8K + 60 new Fresh items).
   4. **Next Hypothesis (Stage 2B — Contest-Math Neuro-Symbolic Execution & Budget Scaling)**: On brand-new unseen MATH-500 Level 4–5 items (n=60, disjoint from Stage 1's 36), break the 256-token truncation wall and test **Concise `/no_think` CoT (640 tok)** vs **Compute-Matched `SC@3`** vs **Native `/think` (1536 tok)** vs **Sandboxed Exact Python Program-of-Thought + Cross-Modal Verification (PoT-CM-NSV)**!
+
+---
+
+## Entry 3 — Stage 2 Pilots & Held-Out Studies (`evidence/stage2a/`, `evidence/stage2b/`)
+
+### 3A. Pilot 2B v1 & v2 on Disjoint MATH-500 L4–5 Dev Split (`s2b_dev`, n = 20)
+- **Pilot 2B v1** (`runs/stage2b_dev/`, 768-tok CoT + stdlib Python + `pot_verify`): `cot_direct` jumped to **70.0% (14/20)** (14/15 = 93.3% on untruncated outputs; 5/20 truncated at 768 tok); `pot1` solved **55.0% (11/20)** in 4.04 s; cross-modal consensus precision = **10/10 (100.0%)**. Diagnosed two bottlenecks: (1) Qwen naturally wrote `from sympy import ...` (blocked even though `sympy` is installed locally), and (2) `pot_verify` echoed buggy Python code and overrode 2/2 agreeing CoTs (`15/20 → 14/20`). **Rejected `pot_verify` override.**
+- **Pilot 2B v2** (`runs/stage2b_dev_v2/`, 1,024-tok CoT + AST-whitelisted SymPy CAS + zero-judge cross-modal voting): `pot1` 45.0% → `pot_repair` 50.0% → `cot_direct` 70.0% → `cot_sc3` 80.0% (1,840 tok) → **`pot_cm_nsv` 85.0% (17/20; 10/10 = 100.0% MATH-4, 7/10 MATH-5)**, 0 losses against every arm, −461 tokens vs `cot_sc3`. Added `next`/`iter` to sandbox builtins; froze `evidence/stage2a/freeze.json` and `evidence/stage2b/freeze.json`.
+
+### 3B. Held-Out Study 2A — CM-NSV vs Compute-Matched `SC@3` (`evidence/stage2a/`, n = 168: 120 unseen GSM8K + 48 unseen Fresh)
+- **Hardware verified**: 1,070 calls, 91,351 output tokens, 1,719.5 s, peak 3,044 MiB, 82 °C.
+- **Fresh (n=48, 144 private probes)**: `direct256` 72.9% | `sc3` 75.0% (485.5 tok) | **`dp_nsv` 93.8% (45/48, 141.7 tok, +18.75 pp vs `sc3`, $p = 0.0225$, 3.4× fewer tokens!)** | `cm_nsv_no_judge` 85.4% | **`cm_nsv` 93.8% (45/48, 79.2% 4-vector robust)**.
+- **GSM8K (n=120)**: `direct256` 87.5% | `sc3` 88.3% (349.4 tok) | **`cm_nsv_no_judge` 87.5% (261.4 tok)** | `cm_nsv` 75.8% (**−11.67 pp vs `cm_nsv_no_judge`, 1W/15L, $p = 0.000519$** — `cm_judge` forced DSL regeneration and overrode 2/2 agreeing CoTs).
+- **Combined (n=168)**: **`cm_nsv_no_judge` 86.9% (146/168)** — highest overall accuracy, beating `direct256` (83.3%) and `sc3` (84.5%) with **−28.2% fewer tokens than `sc3`**. Cross-modal consensus precision replicated at **95.8% (68/71)** GSM8K and **100.0% (28/28)** Fresh; `cross_modal_vote` precision **100.0% (18/18)**.
+
+### 3C. Held-Out Study 2B — Contest-Math SymPy-PoT + CoT-1024 (`evidence/stage2b/`, n = 80 unseen MATH-500 L4–5 + 20-item `native1536` audit)
+- **Hardware verified**: 372 calls (352 main + 20 native), 199,930 output tokens, 3,734.9 s, peak 3,044 MiB, 82 °C.
+- **ALL L4–5 (n=80)**: `pot1` 30.0% (132 tok, 2.51 s) | **`pot_repair` 38.8% (+8.75 pp, 7W/0L, $p = 0.0156$; +15.0 pp on L4, 6W/0L, $p = 0.0312$)** | `cot_direct` 63.7% (85.0% L4, 42.5% L5) | `cot_sc3` 66.2% (92.5% L4, 40.0% L5, 1,943 tok) | **`pot_cm_nsv` 68.8% (55/80; 87.5% L4, 50.0% L5 [+10.0 pp vs `cot_sc3`], only 5 invalid, 1,669 tok [−14.1% vs `cot_sc3`])**.
+- **Consensus precision**: `consensus_1` (`cot1 == pot_repair`) = **21/21 (100.0%)**; across all 4 held-out suites in Stage 1 & 2, aggregate cross-modal consensus precision = **224/230 (97.4%)** (86/86 = **100.0%** on Fresh + MATH-500 L4–5).
+- **20-item Native `/think` Audit (`s2b_audit`)**: `native1536` collapsed to **10.0% (2/20, 18/20 truncated, 1,500 tok, 27.8 s)** vs **`pot_cm_nsv` 70.0% (14/20, +60.0 pp, 12W/0L, $p = 0.000488$)**, `cot_direct` **65.0% (+55.0 pp, $p = 0.000977$, 2.3× faster)**, and `pot_repair` **45.0% (+35.0 pp, $p = 0.0391$, 9.7× faster)**.
+- Full synthesis written in `docs/STAGE2_REPORT.md`. All 38 unit tests and all 4 frozen campaign audits verified with 0 discrepancies.

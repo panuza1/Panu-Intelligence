@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "source": "fixture",
+  "model": "fixture-no-model",
+  "dataset_sha256": "4d0bae52cd53f29d311b41ee55919da3b4bb5db3f237ed0cb9dbe7857f1081d7",
+  "task_ids": [
+    "dev-00035",
+    "dev-00022",
+    "dev-00018",
+    "dev-00015",
+    "dev-00027",
+    "dev-00009",
+    "dev-00024",
+    "dev-00014",
+    "dev-00032",
+    "dev-00025",
+    "dev-00017",
+    "dev-00029",
+    "dev-00004",
+    "dev-00023",
+    "dev-00010",
+    "dev-00020",
+    "dev-00002",
+    "dev-00001",
+    "dev-00034",
+    "dev-00028",
+    "dev-00007",
+    "dev-00026",
+    "dev-00030",
+    "dev-00019",
+    "dev-00003",
+    "dev-00031",
+    "dev-00033",
+    "dev-00013",
+    "dev-00006",
+    "dev-00012",
+    "dev-00008",
+    "dev-00016",
+    "dev-00011",
+    "dev-00005",
+    "dev-00000",
+    "dev-00021"
+  ],
+  "methods": [
+    "direct",
+    "long",
+    "majority",
+    "refine",
+    "verified",
+    "adaptive",
+    "no_verify",
+    "no_repair"
+  ],
+  "settings": {
+    "budget": 64,
+    "calls": 4,
+    "temperature": 0.7,
+    "seed": 42
+  },
+  "policy": {
+    "exploration": 0.7,
+    "repair_bias": 0.15,
+    "agreement": 2,
+    "base_share": 0.8,
+    "strategy": "default"
+  },
+  "backend_config": {
+    "base_url": "http://127.0.0.1:8080/v1",
+    "thinking": "no_think",
+    "timeout": 180,
+    "identity": "unspecified"
+  }
+}

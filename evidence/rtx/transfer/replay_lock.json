@@ -1,0 +1,6 @@
+{
+  "freeze_sha256": "8f27af344aba5873af6b5c736f197e8132e3b0d169fdd26146479e9b8df5f3d6",
+  "reader_sha256": "21a098db4c6439fb19e57173ed67ae3b4f8b219ac00da24782feb342c914ff65",
+  "utc": "2026-12-28T18:56:24.914946+00:00",
+  "change": "Serialize integer seed keys before comparing the reconstructed summary with the stored JSON. No changes to generation, scoring or recorded data."
+}

@@ -1,0 +1,35 @@
+# Progress
+
+- 2026-12-28 — Started a standalone research framework. Reviewed literature on test-time compute, self-consistency, Reflexion, limitations of intrinsic self-correction, FunSearch and AlphaEvolve. Confirmed official Qwen3-4B-GGUF and llama.cpp API documentation. Proposed a bounded strategy/controller search with disjoint dev, validation and test splits.
+- Environment: Python 3.12.16. No llama-server or nvidia-smi found. Real local LLM and frontier runs remain pending. Do not treat fixture runs as model results.
+- Implemented public problem generators and verifiers (Countdown, subset sum, graph coloring, word math), numeric GSM8K import, local HTTP chat adapter, synthetic-only fixture backend, eight budgeted methods, bounded UCB controller, strategy genes, dev/validation policy evolution, row-level resume, frontier prompt export/import, paired bootstrap reports, deterministic CPU witness controls.
+- 12 automated tests passed, including actual localhost HTTP mock transport and malformed/over-budget usage checks. No model weights or real remote frontier responses used.
+- Completed CLI smoke for all 8 methods on 36 fixture tasks (288 task-method rows), resumed the completed run without duplicating rows, and completed 2 model-proposal fixture evolution rounds. Fixture scores and token counts are artificial.
+- Actual deterministic CPU reference on 180 synthetic witness tasks (seed 8199): 179 correct, 1 Countdown timeout under the 2 s/task cap. Subset sum and graph coloring both 60/60; Countdown 59/60.
+- Hardened final-answer parsing, numeric formatting and tested a simulated mid-run backend failure. Final suite: 13 passing tests. Added README, research protocol, literature links, evidence and continuation commands.
+- Ready for real RTX 3050 pilot. Model weights, Windows execution, GPU memory/throughput and real frontier comparisons are still unverified.
+
+## Local study, 2026-12-29 (Bangkok)
+
+- Recovered the existing Algorithm Lab b13758 CUDA build and verified the 2,497,280,256-byte Q4_K_M against the pinned SHA-256. All 13 inherited tests passed under Windows and Python 3.13.14. Created calibration split seed 6029, one item per cell.
+- Added the loopback launcher and 500 ms device sampling. The first startup stopped before inference because default logging omitted layer counts. Enabled the lab's log level 4 and retained the aborted startup record in evidence/rtx/pilot-gpu.
+- All 37 layers offloaded, 2,950 MiB sampled peak in the six-problem pilot. Original prompts produced zero FINAL lines (19/24 length stops). A compact answer instruction restored some parseability. Both prompts scored zero on this calibration subset. The separate native-thinking long pilot exhausted 192 tokens six times.
+- Pinned the Princeton Game of 24 data and two public GPT-4 logs. Used disjoint ranks 701–720 and 801–820 for three random and three Qwen policy trials. Both retained the default. The decompose hint rose from 0 to 3 solves on dev but fell from 3 to 1 on validation. Qwen repeated a proposal whose changes had no effect in these trials. Decided to test a bounded arithmetic repair with a matched CPU control.
+- Frozen Game of 24 at 01:41:08 Bangkok, SHA-256 0aa9a425faaa7a6be883933a6f56f9a7b05267671e998e844efb4104d9aa6acd. Launched the test on the complete 100 puzzles with three paired seeds. Independent rescoring matched 10,500 archived GPT-4 verdicts. The released rerun solved 69 puzzles compared with 74 in the paper. Original classical solver solved 100/100 locally.
+- Locked the AIME 2026 stress test at 01:42:58. Preflight of all 30 prompts via llama.cpp template and tokenizer gave a maximum of 431 tokens. A 640-token answer fits within context. Stored the observed MathArena GPT-5.2 (high) leaderboard extract. Offline tuning replay matched all evaluation and policy records, using 248 physical draws for 649 logical requests.
+- Added a separate prospective transfer study after seeing the first Game of 24 seed and CPU ceiling. Locked 200 GSM8K items and the arithmetic ablation before GSM8K inference at 01:47:29. The calculator parses a restricted expression tree with exact rational arithmetic. It cannot run generated programs.
+- All three Game of 24 seeds finished. Reconstructed 2,800 task-method rows offline and matched the server log's 1,968 draws, 24,818 completion tokens and 37/37 offload. Adaptive gained 1.0 pp over direct with a 0.0 to 2.33 pp interval. Three-group Qwen-guided repair lost 2.0 pp relative to its CPU-only control. Added eight tests, bringing the passing suite to 21.
+- AIME 2026 complete. All 30 prompts matched the preflight lengths. Qwen returned 30 numeric answers, two out of the allowed range, zero correct, zero length stops. Replayed the results offline. Published a paired-effects figure and documented observed versus paper scores and budget caveats.
+
+- GSM8K sample complete. Direct 27/200, model equation result 60/200, exact arithmetic on the same equation 111/200. Paired calculator gain 25.5 pp (95% bootstrap 19.5 to 31.5), 52 wins and one loss. All changes involved two parseable candidates.
+- Corrected an offline summary comparison for numeric seed keys serialized as strings. Preserved transfer.py.txt and the original freeze. The replacement reader is hash-bound to both. Replayed all 600 logical rows with no new inference and identical serialized metrics.
+- Final log audit matched all 2,699 calls and 46,325 completion tokens across seven sessions. Peak sampled memory 2,956 MiB, peak temperature 88 C. No llama-server or sampler left running. Completed docs/LOCAL_RESULTS.md, docs/REPLAY.md and the paired interval figure. No evidence of general frontier parity.
+
+## Semantic translation study, 2026-12-29
+
+- Confirmed the earlier ZIP digest and retained all frozen runtime modules and evidence. Selected unused GSM8K test IDs, harder numeric MATH-500 problems and new parameterized questions for the next study.
+- Preflight at 2,048 context with the same GGUF, b13758, batch sizes and 37/37 GPU placement peaked at 3,054 MiB. An old GSM8K item returned separate native reasoning and visible text within 204 generated tokens. Only counts were retained. No evaluation item was used for preflight.
+
+- Locked the public inputs, evaluation keys, audit subset and direct prompts in evidence/semantic/base-freeze.json at 02:07:02 Bangkok. Draws exclude the prior 200 GSM8K items. Added 36 hard numeric MATH-500 and 48 fresh problems across six families, with 144 private input substitutions.
+- Built exact rational translation and verification in semantics/solver.py and translator.py. Ten new tests passed. On the earlier development pool, public checks flagged 39 wrong and 32 correct executable expressions, missed 34 wrong expressions and detected 16 unusable ones. A revision must reduce the penalty to displace the incumbent.
+- Started the native thinking audit followed by the no-thinking direct and previous equation baselines. Wrote docs/SEMANTIC_PROTOCOL.md and docs/TRANSLATION.md. Scores on new questions stay out of prompt and controller design.

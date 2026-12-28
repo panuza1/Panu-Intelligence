@@ -1,0 +1,86 @@
+{
+  "dev": {
+    "calls": 24,
+    "prompt_tokens": 3560,
+    "completion_tokens": 1855,
+    "workload_s": 33.88602360000368,
+    "peak_MiB": 2950,
+    "peak_C": 75,
+    "samples": 73,
+    "median_decode_tps": 56.855000000000004,
+    "latency_s": 33.56989959994098,
+    "log_sha256": "aac578e3e97c40a80eb562c391bdba4f3f96635d744264aa4dfd74404615b0c3"
+  },
+  "compact": {
+    "calls": 23,
+    "prompt_tokens": 3382,
+    "completion_tokens": 430,
+    "workload_s": 9.001899100025184,
+    "peak_MiB": 2956,
+    "peak_C": 67,
+    "samples": 25,
+    "median_decode_tps": 56.89,
+    "latency_s": 8.67635419999715,
+    "log_sha256": "6309d1e482efbf369f4e03ead1ed4283d590d02b863007eb058975fab162a98d"
+  },
+  "think": {
+    "calls": 6,
+    "prompt_tokens": 749,
+    "completion_tokens": 1152,
+    "workload_s": 21.126101000001654,
+    "peak_MiB": 2956,
+    "peak_C": 73,
+    "samples": 48,
+    "median_decode_tps": 56.745000000000005,
+    "latency_s": 20.834817999973893,
+    "log_sha256": "edc2735a5fd04956a6b8687e0d2cb6ac8a2f0c092e59c0098dfb47a237045ece"
+  },
+  "tune": {
+    "calls": 248,
+    "prompt_tokens": 29604,
+    "completion_tokens": 3615,
+    "workload_s": 79.2159876000369,
+    "peak_MiB": 2956,
+    "peak_C": 78,
+    "samples": 164,
+    "median_decode_tps": 55.675,
+    "latency_s": 77.2208345994004,
+    "log_sha256": "91b0b0cdf4580b6b6467488aacdc8cb374c073f765dc0d90b68250e9c5f01ab5"
+  },
+  "test": {
+    "calls": 1968,
+    "prompt_tokens": 203000,
+    "completion_tokens": 24818,
+    "workload_s": 517.9148842999712,
+    "peak_MiB": 2948,
+    "peak_C": 87,
+    "samples": 1023,
+    "median_decode_tps": 55.74,
+    "latency_s": 509.544148300949,
+    "log_sha256": "cdccf426ae8839b926dda32beb6b99024c1ce1d5a515272df6c3364df9240cb1"
+  },
+  "aime": {
+    "calls": 30,
+    "prompt_tokens": 6129,
+    "completion_tokens": 6666,
+    "workload_s": 126.02554209996015,
+    "peak_MiB": 2956,
+    "peak_C": 87,
+    "samples": 255,
+    "median_decode_tps": 54.505,
+    "latency_s": 125.63425820006523,
+    "log_sha256": "0c34b2755101af34c2b4fab3975045867db33f936e86c0110e5be69f073b3000"
+  },
+  "transfer": {
+    "calls": 400,
+    "prompt_tokens": 48668,
+    "completion_tokens": 7789,
+    "workload_s": 167.9741798999603,
+    "peak_MiB": 2956,
+    "peak_C": 88,
+    "samples": 338,
+    "median_decode_tps": 54.775000000000006,
+    "latency_s": 165.91315929940902,
+    "log_sha256": "00bb1111faa85be9f5a2ecdcd1d6c7a62ae3af8fd635e8395ca28ee246871ea2"
+  }
+}

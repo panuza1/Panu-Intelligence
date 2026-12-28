@@ -1,0 +1,83 @@
+{
+  "order": [
+    11,
+    13,
+    10,
+    7,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    12,
+    14
+  ],
+  "rounds": [
+    {
+      "index": 11,
+      "newly_covered": 11
+    },
+    {
+      "index": 13,
+      "newly_covered": 6
+    },
+    {
+      "index": 10,
+      "newly_covered": 2
+    },
+    {
+      "index": 7,
+      "newly_covered": 1
+    },
+    {
+      "index": 0,
+      "newly_covered": 0
+    },
+    {
+      "index": 1,
+      "newly_covered": 0
+    },
+    {
+      "index": 2,
+      "newly_covered": 0
+    },
+    {
+      "index": 3,
+      "newly_covered": 0
+    },
+    {
+      "index": 4,
+      "newly_covered": 0
+    },
+    {
+      "index": 5,
+      "newly_covered": 0
+    },
+    {
+      "index": 6,
+      "newly_covered": 0
+    },
+    {
+      "index": 8,
+      "newly_covered": 0
+    },
+    {
+      "index": 9,
+      "newly_covered": 0
+    },
+    {
+      "index": 12,
+      "newly_covered": 0
+    },
+    {
+      "index": 14,
+      "newly_covered": 0
+    }
+  ],
+  "nodes": 43388,
+  "seconds": 0.053947600012179464
+}

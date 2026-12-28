@@ -1,0 +1,296 @@
+{
+  "no_repair": {
+    "overall": {
+      "n": 100,
+      "n_correct": 6,
+      "accuracy": 0.06,
+      "mean_completion_tokens": 34.94,
+      "mean_prompt_tokens": 254.05,
+      "mean_total_tokens": 288.99,
+      "mean_calls": 2.92,
+      "mean_seconds": 0.7037050560023635,
+      "p95_seconds": 0.9341879000421613,
+      "correct_per_1000_completion_tokens": 1.7172295363480252
+    },
+    "families": {
+      "countdown": {
+        "n": 100,
+        "n_correct": 6,
+        "accuracy": 0.06,
+        "mean_completion_tokens": 34.94,
+        "mean_prompt_tokens": 254.05,
+        "mean_total_tokens": 288.99,
+        "mean_calls": 2.92,
+        "mean_seconds": 0.7037050560023635,
+        "p95_seconds": 0.9341879000421613,
+        "correct_per_1000_completion_tokens": 1.7172295363480252
+      }
+    },
+    "difficulty": {
+      "3": {
+        "n": 100,
+        "n_correct": 6,
+        "accuracy": 0.06,
+        "mean_completion_tokens": 34.94,
+        "mean_prompt_tokens": 254.05,
+        "mean_total_tokens": 288.99,
+        "mean_calls": 2.92,
+        "mean_seconds": 0.7037050560023635,
+        "p95_seconds": 0.9341879000421613,
+        "correct_per_1000_completion_tokens": 1.7172295363480252
+      }
+    }
+  },
+  "adaptive": {
+    "overall": {
+      "n": 100,
+      "n_correct": 5,
+      "accuracy": 0.05,
+      "mean_completion_tokens": 35,
+      "mean_prompt_tokens": 306.39,
+      "mean_total_tokens": 341.39,
+      "mean_calls": 2.93,
+      "mean_seconds": 0.7435403440019581,
+      "p95_seconds": 1.0196140999905765,
+      "correct_per_1000_completion_tokens": 1.4285714285714286
+    },
+    "families": {
+      "countdown": {
+        "n": 100,
+        "n_correct": 5,
+        "accuracy": 0.05,
+        "mean_completion_tokens": 35,
+        "mean_prompt_tokens": 306.39,
+        "mean_total_tokens": 341.39,
+        "mean_calls": 2.93,
+        "mean_seconds": 0.7435403440019581,
+        "p95_seconds": 1.0196140999905765,
+        "correct_per_1000_completion_tokens": 1.4285714285714286
+      }
+    },
+    "difficulty": {
+      "3": {
+        "n": 100,
+        "n_correct": 5,
+        "accuracy": 0.05,
+        "mean_completion_tokens": 35,
+        "mean_prompt_tokens": 306.39,
+        "mean_total_tokens": 341.39,
+        "mean_calls": 2.93,
+        "mean_seconds": 0.7435403440019581,
+        "p95_seconds": 1.0196140999905765,
+        "correct_per_1000_completion_tokens": 1.4285714285714286
+      }
+    }
+  },
+  "verified": {
+    "overall": {
+      "n": 100,
+      "n_correct": 6,
+      "accuracy": 0.06,
+      "mean_completion_tokens": 36.1,
+      "mean_prompt_tokens": 261.03,
+      "mean_total_tokens": 297.13,
+      "mean_calls": 3,
+      "mean_seconds": 0.7259899330016925,
+      "p95_seconds": 0.9778986000455916,
+      "correct_per_1000_completion_tokens": 1.6620498614958448
+    },
+    "families": {
+      "countdown": {
+        "n": 100,
+        "n_correct": 6,
+        "accuracy": 0.06,
+        "mean_completion_tokens": 36.1,
+        "mean_prompt_tokens": 261.03,
+        "mean_total_tokens": 297.13,
+        "mean_calls": 3,
+        "mean_seconds": 0.7259899330016925,
+        "p95_seconds": 0.9778986000455916,
+        "correct_per_1000_completion_tokens": 1.6620498614958448
+      }
+    },
+    "difficulty": {
+      "3": {
+        "n": 100,
+        "n_correct": 6,
+        "accuracy": 0.06,
+        "mean_completion_tokens": 36.1,
+        "mean_prompt_tokens": 261.03,
+        "mean_total_tokens": 297.13,
+        "mean_calls": 3,
+        "mean_seconds": 0.7259899330016925,
+        "p95_seconds": 0.9778986000455916,
+        "correct_per_1000_completion_tokens": 1.6620498614958448
+      }
+    }
+  },
+  "long": {
+    "overall": {
+      "n": 100,
+      "n_correct": 3,
+      "accuracy": 0.03,
+      "mean_completion_tokens": 12.06,
+      "mean_prompt_tokens": 87.01,
+      "mean_total_tokens": 99.07000000000001,
+      "mean_calls": 1,
+      "mean_seconds": 0.26641163300198967,
+      "p95_seconds": 0.35804010002175346,
+      "correct_per_1000_completion_tokens": 2.487562189054726
+    },
+    "families": {
+      "countdown": {
+        "n": 100,
+        "n_correct": 3,
+        "accuracy": 0.03,
+        "mean_completion_tokens": 12.06,
+        "mean_prompt_tokens": 87.01,
+        "mean_total_tokens": 99.07000000000001,
+        "mean_calls": 1,
+        "mean_seconds": 0.26641163300198967,
+        "p95_seconds": 0.35804010002175346,
+        "correct_per_1000_completion_tokens": 2.487562189054726
+      }
+    },
+    "difficulty": {
+      "3": {
+        "n": 100,
+        "n_correct": 3,
+        "accuracy": 0.03,
+        "mean_completion_tokens": 12.06,
+        "mean_prompt_tokens": 87.01,
+        "mean_total_tokens": 99.07000000000001,
+        "mean_calls": 1,
+        "mean_seconds": 0.26641163300198967,
+        "p95_seconds": 0.35804010002175346,
+        "correct_per_1000_completion_tokens": 2.487562189054726
+      }
+    }
+  },
+  "no_verify": {
+    "overall": {
+      "n": 100,
+      "n_correct": 3,
+      "accuracy": 0.03,
+      "mean_completion_tokens": 26.97,
+      "mean_prompt_tokens": 214.23,
+      "mean_total_tokens": 241.2,
+      "mean_calls": 2.26,
+      "mean_seconds": 0.5799832890031393,
+      "p95_seconds": 0.7601676999474876,
+      "correct_per_1000_completion_tokens": 1.1123470522803114
+    },
+    "families": {
+      "countdown": {
+        "n": 100,
+        "n_correct": 3,
+        "accuracy": 0.03,
+        "mean_completion_tokens": 26.97,
+        "mean_prompt_tokens": 214.23,
+        "mean_total_tokens": 241.2,
+        "mean_calls": 2.26,
+        "mean_seconds": 0.5799832890031393,
+        "p95_seconds": 0.7601676999474876,
+        "correct_per_1000_completion_tokens": 1.1123470522803114
+      }
+    },
+    "difficulty": {
+      "3": {
+        "n": 100,
+        "n_correct": 3,
+        "accuracy": 0.03,
+        "mean_completion_tokens": 26.97,
+        "mean_prompt_tokens": 214.23,
+        "mean_total_tokens": 241.2,
+        "mean_calls": 2.26,
+        "mean_seconds": 0.5799832890031393,
+        "p95_seconds": 0.7601676999474876,
+        "correct_per_1000_completion_tokens": 1.1123470522803114
+      }
+    }
+  },
+  "direct": {
+    "overall": {
+      "n": 100,
+      "n_correct": 3,
+      "accuracy": 0.03,
+      "mean_completion_tokens": 12.06,
+      "mean_prompt_tokens": 87.01,
+      "mean_total_tokens": 99.07000000000001,
+      "mean_calls": 1,
+      "mean_seconds": 0.26641163300198967,
+      "p95_seconds": 0.35804010002175346,
+      "correct_per_1000_completion_tokens": 2.487562189054726
+    },
+    "families": {
+      "countdown": {
+        "n": 100,
+        "n_correct": 3,
+        "accuracy": 0.03,
+        "mean_completion_tokens": 12.06,
+        "mean_prompt_tokens": 87.01,
+        "mean_total_tokens": 99.07000000000001,
+        "mean_calls": 1,
+        "mean_seconds": 0.26641163300198967,
+        "p95_seconds": 0.35804010002175346,
+        "correct_per_1000_completion_tokens": 2.487562189054726
+      }
+    },
+    "difficulty": {
+      "3": {
+        "n": 100,
+        "n_correct": 3,
+        "accuracy": 0.03,
+        "mean_completion_tokens": 12.06,
+        "mean_prompt_tokens": 87.01,
+        "mean_total_tokens": 99.07000000000001,
+        "mean_calls": 1,
+        "mean_seconds": 0.26641163300198967,
+        "p95_seconds": 0.35804010002175346,
+        "correct_per_1000_completion_tokens": 2.487562189054726
+      }
+    }
+  },
+  "majority": {
+    "overall": {
+      "n": 100,
+      "n_correct": 2,
+      "accuracy": 0.02,
+      "mean_completion_tokens": 36.1,
+      "mean_prompt_tokens": 261.03,
+      "mean_total_tokens": 297.13,
+      "mean_calls": 3,
+      "mean_seconds": 0.7259899330016925,
+      "p95_seconds": 0.9778986000455916,
+      "correct_per_1000_completion_tokens": 0.554016620498615
+    },
+    "families": {
+      "countdown": {
+        "n": 100,
+        "n_correct": 2,
+        "accuracy": 0.02,
+        "mean_completion_tokens": 36.1,
+        "mean_prompt_tokens": 261.03,
+        "mean_total_tokens": 297.13,
+        "mean_calls": 3,
+        "mean_seconds": 0.7259899330016925,
+        "p95_seconds": 0.9778986000455916,
+        "correct_per_1000_completion_tokens": 0.554016620498615
+      }
+    },
+    "difficulty": {
+      "3": {
+        "n": 100,
+        "n_correct": 2,
+        "accuracy": 0.02,
+        "mean_completion_tokens": 36.1,
+        "mean_prompt_tokens": 261.03,
+        "mean_total_tokens": 297.13,
+        "mean_calls": 3,
+        "mean_seconds": 0.7259899330016925,
+        "p95_seconds": 0.9778986000455916,
+        "correct_per_1000_completion_tokens": 0.554016620498615
+      }
+    }
+  }
+}

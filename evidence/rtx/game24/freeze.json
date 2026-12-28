@@ -1,0 +1,86 @@
+{
+  "utc": "2026-12-28T18:41:08.267242+00:00",
+  "protocol": {
+    "manifest": {
+      "source": "https://raw.githubusercontent.com/princeton-nlp/tree-of-thought-llm/8050e67d0e3a0fddc424d7fa5801538722a4c4cc/src/tot/data/24/24.csv",
+      "source_sha256": "b9f12b3e36d987a3c714c4cef17d89a137d7c59da26532fcfb93b4821d8111b5",
+      "sha256": {
+        "dev": "3b93251eb250f92c7a1783b7ff5a8acb647b16548c529a7420ae17b8d8320b3d",
+        "validation": "52c4b0e456fd7f59ddbcc31936e8e8d5d90311a01651bd145aefe185f03f6fe1",
+        "test": "6f488b1cac43fc3621443268ea95e72b2560896652d98a658418317c42941945"
+      }
+    },
+    "policies": {
+      "random": {
+        "exploration": 0.7,
+        "repair_bias": 0.15,
+        "agreement": 2,
+        "base_share": 0.8,
+        "strategy": "default"
+      },
+      "model": {
+        "exploration": 0.7,
+        "repair_bias": 0.15,
+        "agreement": 2,
+        "base_share": 0.8,
+        "strategy": "default"
+      }
+    },
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "config": {
+      "identity": "Q4_K_M sha256=7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5 b13758/df263f8d2 RTX3050-laptop CUDA 37/37 ctx1280 np1 b256 ub128 t8 tb8 fit=off shift=off reasoning=off",
+      "thinking": "no_think",
+      "base_url": "http://127.0.0.1:18086/v1",
+      "reuse": "shared stopped draws v1"
+    },
+    "tree_order": [
+      11,
+      13,
+      10,
+      7,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      12,
+      14
+    ],
+    "methods": [
+      "direct",
+      "long",
+      "majority",
+      "verified",
+      "adaptive",
+      "no_repair",
+      "no_verify"
+    ],
+    "settings": {
+      "budget": 72,
+      "calls": 3,
+      "temperature": 0.7,
+      "seed": 8,
+      "compact": true
+    },
+    "sha256": {
+      "docs/PROTOCOL.md": "a96d7a1756cd1a811724b3b8525289ed5366766c84e031e643064203720aea23",
+      "panu/study.py": "21281aee6c42e5c3c1032d4de5e48bfbb9f3444363138655846754c756a88f55",
+      "panu/tasks.py": "0982c5cbacff7d5ead553137617485f53c08480e3d2261fd6fa109a4455bc42b",
+      "panu/backend.py": "bb06d26a9676fdff19166e400e05ed5d833c75745bbf7828ae64215427ecae16",
+      "panu/engine.py": "1ba9d5c8b0529df6b4c19a056c5b331bc744e6071a9a1bc92837d9bde4037721",
+      "panu/benchmark.py": "aeb51d506727edd92c7b4006660ce7f8e0057a117a6e7c440a9ba36ae845b8cf",
+      "panu/gpu.py": "c39baea9f3063e59cc07ad13cfd89235f9d3bee0f5fe98412a3e3654357bab38",
+      "panu/game24.py": "be1940ffbf55639efc85ff2f65044d92a4cf6218005551c944e19cdc77066195",
+      "panu/evolve.py": "77e6be9a49387dc7992dbac468c900ddb62e7da1c07fc3d8e514973cd72583a3",
+      "panu/repair.py": "ab4656bb52bf73949ce2e63a4daecbd5e011e75b00d4f6496274f2d81fcee142"
+    }
+  }
+}

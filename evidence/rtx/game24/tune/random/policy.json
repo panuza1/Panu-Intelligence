@@ -1,0 +1,7 @@
+{
+  "exploration": 0.7,
+  "repair_bias": 0.15,
+  "agreement": 2,
+  "base_share": 0.8,
+  "strategy": "default"
+}

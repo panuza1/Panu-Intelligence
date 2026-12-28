@@ -1,0 +1,15 @@
+{
+  "generator": "panu-synthetic-v1",
+  "seed": 903,
+  "per_cell": 3,
+  "sizes": {
+    "dev": 36,
+    "validation": 36,
+    "test": 36
+  },
+  "sha256": {
+    "dev": "4d0bae52cd53f29d311b41ee55919da3b4bb5db3f237ed0cb9dbe7857f1081d7",
+    "validation": "b481888db596c0b0a4f713c5bf632a0714f406fcd998366141279d28b64d7662",
+    "test": "ed90b759126b9b5a63e5ee8aa7b4695b3ffe04632a019610b2ed9af41d05035b"
+  }
+}

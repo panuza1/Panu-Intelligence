@@ -1,0 +1,32 @@
+{
+  "physical_totals": {
+    "calls": 2699,
+    "prompt_tokens": 295092,
+    "completion_tokens": 46325,
+    "workload_s": 955.144617599959,
+    "peak_MiB": 2956,
+    "peak_C": 88
+  },
+  "direct": {
+    "wrong_value": 257,
+    "invalid": 34,
+    "valid": 9
+  },
+  "unique_per_fixed_draw_set": {
+    "1": 152,
+    "2": 106,
+    "3": 42
+  },
+  "aime": {
+    "n": 30,
+    "accuracy": 0.0,
+    "wilson95": [
+      0,
+      0.11351339476145204
+    ],
+    "missing": 0,
+    "numeric": 30,
+    "out_of_range": 2,
+    "length": 0
+  }
+}

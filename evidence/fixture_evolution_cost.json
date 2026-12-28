@@ -1,0 +1,10 @@
+{
+  "evaluation_prompt_tokens": 17399.0,
+  "evaluation_completion_tokens": 809.0,
+  "evaluation_calls": 192,
+  "evaluation_seconds": 0.0,
+  "proposal_prompt_tokens": 264,
+  "proposal_completion_tokens": 26,
+  "proposal_seconds": 0.0,
+  "source": "fixture"
+}

@@ -1,0 +1,36 @@
+test_adaptive_feedback_and_early_stop (test_core.CoreTests.test_adaptive_feedback_and_early_stop) ... ok
+test_all_caps (test_core.CoreTests.test_all_caps) ... ok
+test_evolution_resume (test_core.CoreTests.test_evolution_resume) ... dev: 2/2 tasks
+validation: 2/2 tasks
+dev: 2/2 tasks
+Evolution 1/1: retained incumbent
+dev: 2/2 tasks
+Evolution 2/2: retained incumbent
+ok
+test_final_format (test_core.CoreTests.test_final_format) ... ok
+test_fixed_strategies (test_core.CoreTests.test_fixed_strategies) ... ok
+test_frontier_import_no_gold_and_refuse_fixture_comparison (test_core.CoreTests.test_frontier_import_no_gold_and_refuse_fixture_comparison) ... fixture: 12/12 tasks
+ok
+test_generation_and_classical (test_core.CoreTests.test_generation_and_classical) ... ok
+test_import_gsm8k (test_core.CoreTests.test_import_gsm8k) ... ok
+test_interrupted_run_reuses_completed_rows (test_core.CoreTests.test_interrupted_run_reuses_completed_rows) ... run: 3/3 tasks
+ok
+test_no_gold_or_verifier_in_ablation (test_core.CoreTests.test_no_gold_or_verifier_in_ablation) ... ok
+test_resume_and_compare (test_core.CoreTests.test_resume_and_compare) ... run: 3/3 tasks
+run: 3/3 tasks
+ok
+test_verification (test_core.CoreTests.test_verification) ... ok
+test_local_api_contract (test_http.HTTPTests.test_local_api_contract) ... ok
+test_duplicate_leaves_fractional_witness_and_unsat (test_study.GroupSearch.test_duplicate_leaves_fractional_witness_and_unsat) ... ok
+test_every_shape_round_trips (test_study.GroupSearch.test_every_shape_round_trips) ... ok
+test_recursive_coverage_and_fallback (test_study.GroupSearch.test_recursive_coverage_and_fallback) ... ok
+test_no_oversized_context_or_truncation_reuse (test_study.Sharing.test_no_oversized_context_or_truncation_reuse) ... ok
+test_reuse_is_strict_and_resumable (test_study.Sharing.test_reuse_is_strict_and_resumable) ... ok
+test_bootstrap_clusters_seeds (test_study.Statistics.test_bootstrap_clusters_seeds) ... ok
+test_compact_prompts_use_public_text (test_study.Transfer.test_compact_prompts_use_public_text) ... ok
+test_whitelisted_calculator_and_independent_sides (test_study.Transfer.test_whitelisted_calculator_and_independent_sides) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.636s
+
+OK

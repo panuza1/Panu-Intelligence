@@ -1,0 +1,947 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "n_puzzles": 100,
+  "descriptive": {
+    "no_repair": {
+      "n": 300,
+      "n_correct": 16,
+      "accuracy": 0.05333333333333334,
+      "mean_completion_tokens": 34.93333333333333,
+      "mean_prompt_tokens": 254.63333333333333,
+      "mean_total_tokens": 289.56666666666666,
+      "mean_calls": 2.9266666666666667,
+      "mean_seconds": 0.697705527333698,
+      "p95_seconds": 0.9502963999984786,
+      "correct_per_1000_completion_tokens": 1.5267175572519087,
+      "per_seed": {
+        "42": 6,
+        "43": 4,
+        "44": 6
+      },
+      "missing_answers": 0,
+      "attempts": 878,
+      "length_stops": 0,
+      "unique_per_item": 1.6166666666666667,
+      "recovered": 7,
+      "repairs": 0
+    },
+    "adaptive": {
+      "n": 300,
+      "n_correct": 12,
+      "accuracy": 0.04,
+      "mean_completion_tokens": 35.03,
+      "mean_prompt_tokens": 307.31,
+      "mean_total_tokens": 342.34000000000003,
+      "mean_calls": 2.933333333333333,
+      "mean_seconds": 0.7363488793305198,
+      "p95_seconds": 1.01517500000773,
+      "correct_per_1000_completion_tokens": 1.1418783899514702,
+      "per_seed": {
+        "42": 5,
+        "43": 3,
+        "44": 4
+      },
+      "missing_answers": 0,
+      "attempts": 880,
+      "length_stops": 2,
+      "unique_per_item": 1.9633333333333334,
+      "recovered": 3,
+      "repairs": 475
+    },
+    "verified": {
+      "n": 300,
+      "n_correct": 16,
+      "accuracy": 0.05333333333333334,
+      "mean_completion_tokens": 36.00666666666667,
+      "mean_prompt_tokens": 261.03,
+      "mean_total_tokens": 297.03666666666663,
+      "mean_calls": 3,
+      "mean_seconds": 0.7181993640002717,
+      "p95_seconds": 0.9777347999624908,
+      "correct_per_1000_completion_tokens": 1.4812071838548417,
+      "per_seed": {
+        "42": 6,
+        "43": 4,
+        "44": 6
+      },
+      "missing_answers": 0,
+      "attempts": 900,
+      "length_stops": 0,
+      "unique_per_item": 1.6333333333333333,
+      "recovered": 7,
+      "repairs": 0
+    },
+    "long": {
+      "n": 300,
+      "n_correct": 9,
+      "accuracy": 0.03,
+      "mean_completion_tokens": 11.986666666666666,
+      "mean_prompt_tokens": 87.01,
+      "mean_total_tokens": 98.99666666666667,
+      "mean_calls": 1,
+      "mean_seconds": 0.25642317233160916,
+      "p95_seconds": 0.35166089999256656,
+      "correct_per_1000_completion_tokens": 2.5027808676307006,
+      "per_seed": {
+        "42": 3,
+        "43": 3,
+        "44": 3
+      },
+      "missing_answers": 0,
+      "attempts": 300,
+      "length_stops": 0,
+      "unique_per_item": 1,
+      "recovered": 0,
+      "repairs": 0
+    },
+    "no_verify": {
+      "n": 300,
+      "n_correct": 9,
+      "accuracy": 0.03,
+      "mean_completion_tokens": 27.036666666666665,
+      "mean_prompt_tokens": 215.39333333333335,
+      "mean_total_tokens": 242.43,
+      "mean_calls": 2.2733333333333334,
+      "mean_seconds": 0.5738449076673714,
+      "p95_seconds": 0.9004719999502413,
+      "correct_per_1000_completion_tokens": 1.1096042411539884,
+      "per_seed": {
+        "42": 3,
+        "43": 3,
+        "44": 3
+      },
+      "missing_answers": 0,
+      "attempts": 682,
+      "length_stops": 1,
+      "unique_per_item": 1.4,
+      "recovered": 0,
+      "repairs": 300
+    },
+    "direct": {
+      "n": 300,
+      "n_correct": 9,
+      "accuracy": 0.03,
+      "mean_completion_tokens": 11.986666666666666,
+      "mean_prompt_tokens": 87.01,
+      "mean_total_tokens": 98.99666666666667,
+      "mean_calls": 1,
+      "mean_seconds": 0.25642317233160916,
+      "p95_seconds": 0.35166089999256656,
+      "correct_per_1000_completion_tokens": 2.5027808676307006,
+      "per_seed": {
+        "42": 3,
+        "43": 3,
+        "44": 3
+      },
+      "missing_answers": 0,
+      "attempts": 300,
+      "length_stops": 0,
+      "unique_per_item": 1,
+      "recovered": 0,
+      "repairs": 0
+    },
+    "majority": {
+      "n": 300,
+      "n_correct": 8,
+      "accuracy": 0.02666666666666667,
+      "mean_completion_tokens": 36.00666666666667,
+      "mean_prompt_tokens": 261.03,
+      "mean_total_tokens": 297.03666666666663,
+      "mean_calls": 3,
+      "mean_seconds": 0.7181993640002717,
+      "p95_seconds": 0.9777347999624908,
+      "correct_per_1000_completion_tokens": 0.7406035919274209,
+      "per_seed": {
+        "42": 2,
+        "43": 3,
+        "44": 3
+      },
+      "missing_answers": 0,
+      "attempts": 900,
+      "length_stops": 0,
+      "unique_per_item": 1.6333333333333333,
+      "recovered": 0,
+      "repairs": 0
+    },
+    "selected_random": {
+      "n": 300,
+      "n_correct": 12,
+      "accuracy": 0.04,
+      "mean_completion_tokens": 35.03,
+      "mean_prompt_tokens": 307.31,
+      "mean_total_tokens": 342.34000000000003,
+      "mean_calls": 2.933333333333333,
+      "mean_seconds": 0.7363488793305198,
+      "p95_seconds": 1.01517500000773,
+      "correct_per_1000_completion_tokens": 1.1418783899514702,
+      "per_seed": {
+        "42": 5,
+        "43": 3,
+        "44": 4
+      },
+      "missing_answers": 0,
+      "attempts": 880,
+      "length_stops": 2,
+      "unique_per_item": 1.9633333333333334,
+      "recovered": 3,
+      "repairs": 475
+    },
+    "selected_model": {
+      "n": 300,
+      "n_correct": 12,
+      "accuracy": 0.04,
+      "mean_completion_tokens": 35.03,
+      "mean_prompt_tokens": 307.31,
+      "mean_total_tokens": 342.34000000000003,
+      "mean_calls": 2.933333333333333,
+      "mean_seconds": 0.7363488793305198,
+      "p95_seconds": 1.01517500000773,
+      "correct_per_1000_completion_tokens": 1.1418783899514702,
+      "per_seed": {
+        "42": 5,
+        "43": 3,
+        "44": 4
+      },
+      "missing_answers": 0,
+      "attempts": 880,
+      "length_stops": 2,
+      "unique_per_item": 1.9633333333333334,
+      "recovered": 3,
+      "repairs": 475
+    },
+    "fixed_1": {
+      "n": 300,
+      "n_correct": 123,
+      "accuracy": 0.41,
+      "mean_completion_tokens": 0,
+      "mean_prompt_tokens": 0,
+      "mean_total_tokens": 0,
+      "mean_calls": 0,
+      "mean_seconds": 0.00020574333107409377,
+      "p95_seconds": 0.0003619000199250877,
+      "correct_per_1000_completion_tokens": null,
+      "per_seed": {
+        "42": 41,
+        "43": 41,
+        "44": 41
+      },
+      "mean_nodes": 145.29,
+      "mean_groups": 1,
+      "mean_cpu_wall_s": 0.00020574333107409377,
+      "usable_hints": 0
+    },
+    "fixed_3": {
+      "n": 300,
+      "n_correct": 234,
+      "accuracy": 0.78,
+      "mean_completion_tokens": 0,
+      "mean_prompt_tokens": 0,
+      "mean_total_tokens": 0,
+      "mean_calls": 0,
+      "mean_seconds": 0.0003938126639695838,
+      "p95_seconds": 0.0009030999499373138,
+      "correct_per_1000_completion_tokens": null,
+      "per_seed": {
+        "42": 78,
+        "43": 78,
+        "44": 78
+      },
+      "mean_nodes": 282.86,
+      "mean_groups": 1.9,
+      "mean_cpu_wall_s": 0.0003938126639695838,
+      "usable_hints": 0
+    },
+    "fixed_15": {
+      "n": 300,
+      "n_correct": 300,
+      "accuracy": 1.0,
+      "mean_completion_tokens": 0,
+      "mean_prompt_tokens": 0,
+      "mean_total_tokens": 0,
+      "mean_calls": 0,
+      "mean_seconds": 0.0005796526663471014,
+      "p95_seconds": 0.0023412000155076385,
+      "correct_per_1000_completion_tokens": null,
+      "per_seed": {
+        "42": 100,
+        "43": 100,
+        "44": 100
+      },
+      "mean_nodes": 408.58,
+      "mean_groups": 2.64,
+      "mean_cpu_wall_s": 0.0005796526663471014,
+      "usable_hints": 0
+    },
+    "random_order_1": {
+      "n": 300,
+      "n_correct": 138,
+      "accuracy": 0.46,
+      "mean_completion_tokens": 0,
+      "mean_prompt_tokens": 0,
+      "mean_total_tokens": 0,
+      "mean_calls": 0,
+      "mean_seconds": 0.0002620236668735743,
+      "p95_seconds": 0.0004430999979376793,
+      "correct_per_1000_completion_tokens": null,
+      "per_seed": {
+        "42": 41,
+        "43": 47,
+        "44": 50
+      },
+      "mean_nodes": 140.19,
+      "mean_groups": 1,
+      "mean_cpu_wall_s": 0.0002620236668735743,
+      "usable_hints": 0
+    },
+    "random_order_3": {
+      "n": 300,
+      "n_correct": 211,
+      "accuracy": 0.7033333333333334,
+      "mean_completion_tokens": 0,
+      "mean_prompt_tokens": 0,
+      "mean_total_tokens": 0,
+      "mean_calls": 0,
+      "mean_seconds": 0.00047884266707114875,
+      "p95_seconds": 0.0010389000526629388,
+      "correct_per_1000_completion_tokens": null,
+      "per_seed": {
+        "42": 64,
+        "43": 70,
+        "44": 77
+      },
+      "mean_nodes": 309.9266666666667,
+      "mean_groups": 1.9566666666666668,
+      "mean_cpu_wall_s": 0.00047884266707114875,
+      "usable_hints": 0
+    },
+    "random_order_15": {
+      "n": 300,
+      "n_correct": 300,
+      "accuracy": 1.0,
+      "mean_completion_tokens": 0,
+      "mean_prompt_tokens": 0,
+      "mean_total_tokens": 0,
+      "mean_calls": 0,
+      "mean_seconds": 0.0007251793334338193,
+      "p95_seconds": 0.0024221999919973314,
+      "correct_per_1000_completion_tokens": null,
+      "per_seed": {
+        "42": 100,
+        "43": 100,
+        "44": 100
+      },
+      "mean_nodes": 488.9166666666667,
+      "mean_groups": 2.99,
+      "mean_cpu_wall_s": 0.0007251793334338193,
+      "usable_hints": 0
+    },
+    "coverage_1": {
+      "n": 300,
+      "n_correct": 159,
+      "accuracy": 0.53,
+      "mean_completion_tokens": 0,
+      "mean_prompt_tokens": 0,
+      "mean_total_tokens": 0,
+      "mean_calls": 0,
+      "mean_seconds": 0.00021116266725584865,
+      "p95_seconds": 0.0003915000124834478,
+      "correct_per_1000_completion_tokens": null,
+      "per_seed": {
+        "42": 53,
+        "43": 53,
+        "44": 53
+      },
+      "mean_nodes": 131.1,
+      "mean_groups": 1,
+      "mean_cpu_wall_s": 0.00021116266725584865,
+      "usable_hints": 0
+    },
+    "coverage_3": {
+      "n": 300,
+      "n_correct": 222,
+      "accuracy": 0.74,
+      "mean_completion_tokens": 0,
+      "mean_prompt_tokens": 0,
+      "mean_total_tokens": 0,
+      "mean_calls": 0,
+      "mean_seconds": 0.00043928699703731886,
+      "p95_seconds": 0.0010254000080749393,
+      "correct_per_1000_completion_tokens": null,
+      "per_seed": {
+        "42": 74,
+        "43": 74,
+        "44": 74
+      },
+      "mean_nodes": 285.43,
+      "mean_groups": 1.87,
+      "mean_cpu_wall_s": 0.00043928699703731886,
+      "usable_hints": 0
+    },
+    "coverage_15": {
+      "n": 300,
+      "n_correct": 300,
+      "accuracy": 1.0,
+      "mean_completion_tokens": 0,
+      "mean_prompt_tokens": 0,
+      "mean_total_tokens": 0,
+      "mean_calls": 0,
+      "mean_seconds": 0.0005745176666338618,
+      "p95_seconds": 0.0017982000135816634,
+      "correct_per_1000_completion_tokens": null,
+      "per_seed": {
+        "42": 100,
+        "43": 100,
+        "44": 100
+      },
+      "mean_nodes": 379.55,
+      "mean_groups": 2.5,
+      "mean_cpu_wall_s": 0.0005745176666338618,
+      "usable_hints": 0
+    },
+    "hybrid_1": {
+      "n": 300,
+      "n_correct": 124,
+      "accuracy": 0.41333333333333333,
+      "mean_completion_tokens": 11.986666666666666,
+      "mean_prompt_tokens": 87.01,
+      "mean_total_tokens": 98.99666666666667,
+      "mean_calls": 1,
+      "mean_seconds": 0.25669553599941236,
+      "p95_seconds": 0.35184630000730976,
+      "correct_per_1000_completion_tokens": 34.48275862068966,
+      "per_seed": {
+        "42": 42,
+        "43": 38,
+        "44": 44
+      },
+      "mean_nodes": 146.94,
+      "mean_groups": 1,
+      "mean_cpu_wall_s": 0.00027236366780319563,
+      "usable_hints": 267
+    },
+    "hybrid_3": {
+      "n": 300,
+      "n_correct": 216,
+      "accuracy": 0.72,
+      "mean_completion_tokens": 11.986666666666666,
+      "mean_prompt_tokens": 87.01,
+      "mean_total_tokens": 98.99666666666667,
+      "mean_calls": 1,
+      "mean_seconds": 0.25690512233103313,
+      "p95_seconds": 0.3518301000003703,
+      "correct_per_1000_completion_tokens": 60.06674082313682,
+      "per_seed": {
+        "42": 74,
+        "43": 69,
+        "44": 73
+      },
+      "mean_nodes": 298.8566666666667,
+      "mean_groups": 1.9066666666666667,
+      "mean_cpu_wall_s": 0.00048194999942400803,
+      "usable_hints": 267
+    },
+    "hybrid_15": {
+      "n": 300,
+      "n_correct": 300,
+      "accuracy": 1.0,
+      "mean_completion_tokens": 11.986666666666666,
+      "mean_prompt_tokens": 87.01,
+      "mean_total_tokens": 98.99666666666667,
+      "mean_calls": 1,
+      "mean_seconds": 0.2570647273338788,
+      "p95_seconds": 0.3518394000129774,
+      "correct_per_1000_completion_tokens": 83.42602892102336,
+      "per_seed": {
+        "42": 100,
+        "43": 100,
+        "44": 100
+      },
+      "mean_nodes": 403.7266666666667,
+      "mean_groups": 2.6033333333333335,
+      "mean_cpu_wall_s": 0.0006415550022696456,
+      "usable_hints": 267
+    }
+  },
+  "contrasts": {
+    "adaptive-long": {
+      "puzzles": 100,
+      "paired_seed_rows": 300,
+      "delta": 0.01,
+      "bootstrap95": [
+        0.0,
+        0.02333333333333333
+      ],
+      "positive_puzzles": 3,
+      "negative_puzzles": 0,
+      "by_seed": {
+        "42": {
+          "delta": 0.02,
+          "wins": 2,
+          "losses": 0
+        },
+        "43": {
+          "delta": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "44": {
+          "delta": 0.01,
+          "wins": 1,
+          "losses": 0
+        }
+      }
+    },
+    "adaptive-verified": {
+      "puzzles": 100,
+      "paired_seed_rows": 300,
+      "delta": -0.013333333333333332,
+      "bootstrap95": [
+        -0.03666666666666667,
+        0.006666666666666666
+      ],
+      "positive_puzzles": 2,
+      "negative_puzzles": 5,
+      "by_seed": {
+        "42": {
+          "delta": -0.01,
+          "wins": 1,
+          "losses": 2
+        },
+        "43": {
+          "delta": -0.01,
+          "wins": 0,
+          "losses": 1
+        },
+        "44": {
+          "delta": -0.02,
+          "wins": 1,
+          "losses": 3
+        }
+      }
+    },
+    "verified-majority": {
+      "puzzles": 100,
+      "paired_seed_rows": 300,
+      "delta": 0.026666666666666665,
+      "bootstrap95": [
+        0.006666666666666666,
+        0.05
+      ],
+      "positive_puzzles": 6,
+      "negative_puzzles": 0,
+      "by_seed": {
+        "42": {
+          "delta": 0.04,
+          "wins": 4,
+          "losses": 0
+        },
+        "43": {
+          "delta": 0.01,
+          "wins": 1,
+          "losses": 0
+        },
+        "44": {
+          "delta": 0.03,
+          "wins": 3,
+          "losses": 0
+        }
+      }
+    },
+    "verified-long": {
+      "puzzles": 100,
+      "paired_seed_rows": 300,
+      "delta": 0.02333333333333333,
+      "bootstrap95": [
+        0.006666666666666666,
+        0.04666666666666666
+      ],
+      "positive_puzzles": 5,
+      "negative_puzzles": 0,
+      "by_seed": {
+        "42": {
+          "delta": 0.03,
+          "wins": 3,
+          "losses": 0
+        },
+        "43": {
+          "delta": 0.01,
+          "wins": 1,
+          "losses": 0
+        },
+        "44": {
+          "delta": 0.03,
+          "wins": 3,
+          "losses": 0
+        }
+      }
+    },
+    "adaptive-no_verify": {
+      "puzzles": 100,
+      "paired_seed_rows": 300,
+      "delta": 0.01,
+      "bootstrap95": [
+        0.0,
+        0.02333333333333333
+      ],
+      "positive_puzzles": 3,
+      "negative_puzzles": 0,
+      "by_seed": {
+        "42": {
+          "delta": 0.02,
+          "wins": 2,
+          "losses": 0
+        },
+        "43": {
+          "delta": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "44": {
+          "delta": 0.01,
+          "wins": 1,
+          "losses": 0
+        }
+      }
+    },
+    "adaptive-no_repair": {
+      "puzzles": 100,
+      "paired_seed_rows": 300,
+      "delta": -0.013333333333333332,
+      "bootstrap95": [
+        -0.03666666666666667,
+        0.006666666666666666
+      ],
+      "positive_puzzles": 2,
+      "negative_puzzles": 5,
+      "by_seed": {
+        "42": {
+          "delta": -0.01,
+          "wins": 1,
+          "losses": 2
+        },
+        "43": {
+          "delta": -0.01,
+          "wins": 0,
+          "losses": 1
+        },
+        "44": {
+          "delta": -0.02,
+          "wins": 1,
+          "losses": 3
+        }
+      }
+    },
+    "selected_random-adaptive": {
+      "puzzles": 100,
+      "paired_seed_rows": 300,
+      "delta": 0,
+      "bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "positive_puzzles": 0,
+      "negative_puzzles": 0,
+      "by_seed": {
+        "42": {
+          "delta": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "43": {
+          "delta": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "44": {
+          "delta": 0,
+          "wins": 0,
+          "losses": 0
+        }
+      }
+    },
+    "selected_model-adaptive": {
+      "puzzles": 100,
+      "paired_seed_rows": 300,
+      "delta": 0,
+      "bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "positive_puzzles": 0,
+      "negative_puzzles": 0,
+      "by_seed": {
+        "42": {
+          "delta": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "43": {
+          "delta": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "44": {
+          "delta": 0,
+          "wins": 0,
+          "losses": 0
+        }
+      }
+    },
+    "hybrid_3-coverage_3": {
+      "puzzles": 100,
+      "paired_seed_rows": 300,
+      "delta": -0.02,
+      "bootstrap95": [
+        -0.08,
+        0.03666666666666667
+      ],
+      "positive_puzzles": 6,
+      "negative_puzzles": 8,
+      "by_seed": {
+        "42": {
+          "delta": 0,
+          "wins": 5,
+          "losses": 5
+        },
+        "43": {
+          "delta": -0.05,
+          "wins": 2,
+          "losses": 7
+        },
+        "44": {
+          "delta": -0.01,
+          "wins": 6,
+          "losses": 7
+        }
+      }
+    },
+    "hybrid_1-coverage_1": {
+      "puzzles": 100,
+      "paired_seed_rows": 300,
+      "delta": -0.11666666666666667,
+      "bootstrap95": [
+        -0.2333333333333333,
+        -1.1102230246251566e-18
+      ],
+      "positive_puzzles": 16,
+      "negative_puzzles": 28,
+      "by_seed": {
+        "42": {
+          "delta": -0.11,
+          "wins": 15,
+          "losses": 26
+        },
+        "43": {
+          "delta": -0.15,
+          "wins": 11,
+          "losses": 26
+        },
+        "44": {
+          "delta": -0.09,
+          "wins": 15,
+          "losses": 24
+        }
+      }
+    },
+    "hybrid_15-coverage_15": {
+      "puzzles": 100,
+      "paired_seed_rows": 300,
+      "delta": 0,
+      "bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "positive_puzzles": 0,
+      "negative_puzzles": 0,
+      "by_seed": {
+        "42": {
+          "delta": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "43": {
+          "delta": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "44": {
+          "delta": 0,
+          "wins": 0,
+          "losses": 0
+        }
+      }
+    },
+    "coverage_3-fixed_3": {
+      "puzzles": 100,
+      "paired_seed_rows": 300,
+      "delta": -0.04,
+      "bootstrap95": [
+        -0.16,
+        0.08
+      ],
+      "positive_puzzles": 16,
+      "negative_puzzles": 20,
+      "by_seed": {
+        "42": {
+          "delta": -0.04,
+          "wins": 16,
+          "losses": 20
+        },
+        "43": {
+          "delta": -0.04,
+          "wins": 16,
+          "losses": 20
+        },
+        "44": {
+          "delta": -0.04,
+          "wins": 16,
+          "losses": 20
+        }
+      }
+    },
+    "coverage_3-random_order_3": {
+      "puzzles": 100,
+      "paired_seed_rows": 300,
+      "delta": 0.03666666666666667,
+      "bootstrap95": [
+        -0.04666666666666666,
+        0.11666666666666665
+      ],
+      "positive_puzzles": 31,
+      "negative_puzzles": 20,
+      "by_seed": {
+        "42": {
+          "delta": 0.1,
+          "wins": 20,
+          "losses": 10
+        },
+        "43": {
+          "delta": 0.04,
+          "wins": 15,
+          "losses": 11
+        },
+        "44": {
+          "delta": -0.03,
+          "wins": 12,
+          "losses": 15
+        }
+      }
+    },
+    "long-gpt4_io": {
+      "puzzles": 100,
+      "paired_seed_rows": 300,
+      "delta": -0.0434,
+      "bootstrap95": [
+        -0.08166666666666667,
+        -0.0095
+      ],
+      "positive_puzzles": 4,
+      "negative_puzzles": 30,
+      "by_seed": {
+        "42": {
+          "delta": -0.0434,
+          "wins": 3,
+          "losses": 31
+        },
+        "43": {
+          "delta": -0.0434,
+          "wins": 3,
+          "losses": 30
+        },
+        "44": {
+          "delta": -0.0434,
+          "wins": 3,
+          "losses": 30
+        }
+      }
+    },
+    "adaptive-gpt4_tot": {
+      "puzzles": 100,
+      "paired_seed_rows": 300,
+      "delta": -0.65,
+      "bootstrap95": [
+        -0.74,
+        -0.5566666666666666
+      ],
+      "positive_puzzles": 1,
+      "negative_puzzles": 67,
+      "by_seed": {
+        "42": {
+          "delta": -0.64,
+          "wins": 1,
+          "losses": 65
+        },
+        "43": {
+          "delta": -0.66,
+          "wins": 0,
+          "losses": 66
+        },
+        "44": {
+          "delta": -0.65,
+          "wins": 0,
+          "losses": 65
+        }
+      }
+    },
+    "hybrid_3-gpt4_tot": {
+      "puzzles": 100,
+      "paired_seed_rows": 300,
+      "delta": 0.03,
+      "bootstrap95": [
+        -0.08666666666666666,
+        0.14333333333333334
+      ],
+      "positive_puzzles": 21,
+      "negative_puzzles": 19,
+      "by_seed": {
+        "42": {
+          "delta": 0.05,
+          "wins": 21,
+          "losses": 16
+        },
+        "43": {
+          "delta": 0,
+          "wins": 19,
+          "losses": 19
+        },
+        "44": {
+          "delta": 0.04,
+          "wins": 20,
+          "losses": 16
+        }
+      }
+    },
+    "coverage_15-gpt4_tot": {
+      "puzzles": 100,
+      "paired_seed_rows": 300,
+      "delta": 0.31,
+      "bootstrap95": [
+        0.22,
+        0.4
+      ],
+      "positive_puzzles": 31,
+      "negative_puzzles": 0,
+      "by_seed": {
+        "42": {
+          "delta": 0.31,
+          "wins": 31,
+          "losses": 0
+        },
+        "43": {
+          "delta": 0.31,
+          "wins": 31,
+          "losses": 0
+        },
+        "44": {
+          "delta": 0.31,
+          "wins": 31,
+          "losses": 0
+        }
+      }
+    }
+  }
+}

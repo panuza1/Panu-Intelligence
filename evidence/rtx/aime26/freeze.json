@@ -1,0 +1,31 @@
+{
+  "utc": "2026-12-28T18:42:58.325623+00:00",
+  "plan": {
+    "data_sha256": "3ec838c6a368fde3aed644108c5df7c56d0f0262cd67633320ed6ab0680faa04",
+    "source": "https://huggingface.co/datasets/MathArena/aime_2026/resolve/d61f486805306e6e6b5913504c07763a99e1b112/data/train-00000-of-00001.parquet",
+    "parquet_sha256": "ae72853349a46c5f08666feb42db2d09fb4ac4fd4768c726b29702df21c7768e",
+    "settings": {
+      "budget": 640,
+      "calls": 1,
+      "temperature": 0.7,
+      "seed": 42,
+      "compact": false
+    },
+    "config": {
+      "identity": "Q4_K_M sha256=7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5 b13758/df263f8d2 RTX3050-laptop CUDA 37/37 ctx1280 np1 b256 ub128 t8 tb8 fit=off shift=off reasoning=off",
+      "thinking": "no_think",
+      "base_url": "http://127.0.0.1:18086/v1",
+      "reuse": "shared stopped draws v1"
+    },
+    "files": {
+      "docs\\PROTOCOL.md": "a96d7a1756cd1a811724b3b8525289ed5366766c84e031e643064203720aea23",
+      "panu\\aime26.py": "88bea80592103af6d0179c94c408ee966955a9186d18ff525c5bc7615ac0400a",
+      "panu\\study.py": "21281aee6c42e5c3c1032d4de5e48bfbb9f3444363138655846754c756a88f55",
+      "panu\\gpu.py": "c39baea9f3063e59cc07ad13cfd89235f9d3bee0f5fe98412a3e3654357bab38",
+      "panu\\tasks.py": "0982c5cbacff7d5ead553137617485f53c08480e3d2261fd6fa109a4455bc42b",
+      "panu\\engine.py": "1ba9d5c8b0529df6b4c19a056c5b331bc744e6071a9a1bc92837d9bde4037721",
+      "panu\\benchmark.py": "aeb51d506727edd92c7b4006660ce7f8e0057a117a6e7c440a9ba36ae845b8cf",
+      "panu\\backend.py": "bb06d26a9676fdff19166e400e05ed5d833c75745bbf7828ae64215427ecae16"
+    }
+  }
+}

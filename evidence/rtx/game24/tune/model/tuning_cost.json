@@ -1,0 +1,10 @@
+{
+  "evaluation_prompt_tokens": 31478.0,
+  "evaluation_completion_tokens": 3500.0,
+  "evaluation_calls": 295.0,
+  "evaluation_seconds": 74.1852866995614,
+  "proposal_prompt_tokens": 1503,
+  "proposal_completion_tokens": 132,
+  "proposal_seconds": 2.922338700038381,
+  "source": "local-llm"
+}

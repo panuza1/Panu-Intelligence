@@ -1,0 +1,125 @@
+{
+  "config": {
+    "hashes": {
+      "dev": "4d0bae52cd53f29d311b41ee55919da3b4bb5db3f237ed0cb9dbe7857f1081d7",
+      "validation": "b481888db596c0b0a4f713c5bf632a0714f406fcd998366141279d28b64d7662"
+    },
+    "source": "fixture",
+    "model": "fixture-no-model",
+    "backend_config": {
+      "base_url": "http://127.0.0.1:8080/v1",
+      "thinking": "no_think",
+      "timeout": 180,
+      "identity": "unspecified"
+    },
+    "settings": {
+      "budget": 64,
+      "calls": 4,
+      "temperature": 0.7,
+      "seed": 42
+    },
+    "penalty": 0.05,
+    "proposal": "model",
+    "limit": 12
+  },
+  "incumbent": {
+    "exploration": 0.7,
+    "repair_bias": 0.15,
+    "agreement": 2,
+    "base_share": 0.8,
+    "strategy": "default"
+  },
+  "dev": {
+    "n": 12,
+    "n_correct": 0,
+    "accuracy": 0.0,
+    "mean_completion_tokens": 16.833333333333332,
+    "mean_prompt_tokens": 323.5833333333333,
+    "mean_total_tokens": 340.41666666666663,
+    "mean_calls": 4,
+    "mean_seconds": 0.0,
+    "p95_seconds": 0.0,
+    "correct_per_1000_completion_tokens": 0.0,
+    "objective": -0.013151041666666667
+  },
+  "validation": {
+    "n": 12,
+    "n_correct": 0,
+    "accuracy": 0.0,
+    "mean_completion_tokens": 16.916666666666668,
+    "mean_prompt_tokens": 343.1666666666667,
+    "mean_total_tokens": 360.08333333333337,
+    "mean_calls": 4,
+    "mean_seconds": 0.0,
+    "p95_seconds": 0.0,
+    "correct_per_1000_completion_tokens": 0.0,
+    "objective": -0.013216145833333335
+  },
+  "history": [
+    {
+      "policy": {
+        "exploration": 1.0,
+        "repair_bias": 0.5,
+        "agreement": 2,
+        "base_share": 0.8,
+        "strategy": "decompose"
+      },
+      "proposal": {
+        "requested": "model",
+        "used": "model",
+        "prompt_tokens": 132,
+        "completion_tokens": 13,
+        "seconds": 0.0
+      },
+      "step": 1,
+      "dev": {
+        "n": 12,
+        "n_correct": 0,
+        "accuracy": 0.0,
+        "mean_completion_tokens": 16.833333333333332,
+        "mean_prompt_tokens": 391.5833333333333,
+        "mean_total_tokens": 408.41666666666663,
+        "mean_calls": 4,
+        "mean_seconds": 0.0,
+        "p95_seconds": 0.0,
+        "correct_per_1000_completion_tokens": 0.0,
+        "objective": -0.013151041666666667
+      },
+      "validation": null,
+      "promoted": false
+    },
+    {
+      "policy": {
+        "exploration": 1.0,
+        "repair_bias": 0.5,
+        "agreement": 2,
+        "base_share": 0.8,
+        "strategy": "decompose"
+      },
+      "proposal": {
+        "requested": "model",
+        "used": "model",
+        "prompt_tokens": 132,
+        "completion_tokens": 13,
+        "seconds": 0.0
+      },
+      "step": 2,
+      "dev": {
+        "n": 12,
+        "n_correct": 0,
+        "accuracy": 0.0,
+        "mean_completion_tokens": 16.833333333333332,
+        "mean_prompt_tokens": 391.5833333333333,
+        "mean_total_tokens": 408.41666666666663,
+        "mean_calls": 4,
+        "mean_seconds": 0.0,
+        "p95_seconds": 0.0,
+        "correct_per_1000_completion_tokens": 0.0,
+        "objective": -0.013151041666666667
+      },
+      "validation": null,
+      "promoted": false
+    }
+  ],
+  "pending": null
+}

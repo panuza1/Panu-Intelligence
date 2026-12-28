@@ -1,0 +1,20 @@
+{
+  "utc": "2026-12-28T19:07:02.433318+00:00",
+  "state": {
+    "source": {
+      "semantics/data.py": "400e6ef3e466bc5436270d3721e5cd0e2fe48630c051857888863cf1911726d6",
+      "semantics/field.py": "3598adc66bedf0287b843966d75d2a60b1622240f24e0657ab4b7e7cf71ec5a6",
+      "semantics/run.py": "0405c0e92fc8a46c7a673c94c367a9d48fc885df7a00f5f219c1ad6a83f3328f",
+      "semantics/gpu.py": "9f44a37427f14460a9249be74ff136a4f6107609d6b1e6362bdd520869074b61",
+      "panu/benchmark.py": "aeb51d506727edd92c7b4006660ce7f8e0057a117a6e7c440a9ba36ae845b8cf",
+      "panu/tasks.py": "0982c5cbacff7d5ead553137617485f53c08480e3d2261fd6fa109a4455bc42b",
+      "panu/transfer.py": "21a098db4c6439fb19e57173ed67ae3b4f8b219ac00da24782feb342c914ff65",
+      "docs/SEMANTIC_PROTOCOL.md": "5763c25d8fcd0f8dc32f92510fa5e2f74b1360d5a30b04b6b4e9f942553600c9"
+    },
+    "data": {
+      "public": "543d06a831a71c34ca060efb0fbbb0efa56fa8aafcf16677715f315e0672eada",
+      "key": "381616d5f40df169e908a7d4ef224f20e1d8eaae3c488b3caae7d46e9f1e59fb",
+      "audit": "9766626279cc0097d314bb13f4baba8df54a2000ed9c99a72f91a23b17b2127d"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "adaptive": {
+    "overall": {
+      "n": 100,
+      "n_correct": 6,
+      "accuracy": 0.06,
+      "mean_completion_tokens": 47.5,
+      "mean_prompt_tokens": 360.85,
+      "mean_total_tokens": 408.35,
+      "mean_calls": 2.9,
+      "mean_seconds": 0.9674628970038611,
+      "p95_seconds": 1.1539940999937244,
+      "correct_per_1000_completion_tokens": 1.263157894736842
+    },
+    "families": {
+      "countdown": {
+        "n": 100,
+        "n_correct": 6,
+        "accuracy": 0.06,
+        "mean_completion_tokens": 47.5,
+        "mean_prompt_tokens": 360.85,
+        "mean_total_tokens": 408.35,
+        "mean_calls": 2.9,
+        "mean_seconds": 0.9674628970038611,
+        "p95_seconds": 1.1539940999937244,
+        "correct_per_1000_completion_tokens": 1.263157894736842
+      }
+    },
+    "difficulty": {
+      "3": {
+        "n": 100,
+        "n_correct": 6,
+        "accuracy": 0.06,
+        "mean_completion_tokens": 47.5,
+        "mean_prompt_tokens": 360.85,
+        "mean_total_tokens": 408.35,
+        "mean_calls": 2.9,
+        "mean_seconds": 0.9674628970038611,
+        "p95_seconds": 1.1539940999937244,
+        "correct_per_1000_completion_tokens": 1.263157894736842
+      }
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "tune": {
+    "physical": {
+      "calls": 248,
+      "prompt_tokens": 29604,
+      "completion_tokens": 3615,
+      "seconds": 77.2208345994004
+    },
+    "logical": {
+      "calls": 649,
+      "prompt_tokens": 72243,
+      "completion_tokens": 8371,
+      "seconds": 178.31645539886085
+    },
+    "saved_calls": 401,
+    "saved_completions": 4756,
+    "median_decode_tps": 55.67530703871188,
+    "max_context_reserved": 757,
+    "proposals": {
+      "calls": 3,
+      "prompt_tokens": 1503,
+      "completion_tokens": 132,
+      "seconds": 2.922338700038381
+    },
+    "length_stops": 3
+  },
+  "test": {
+    "physical": {
+      "calls": 1968,
+      "prompt_tokens": 203000,
+      "completion_tokens": 24818,
+      "seconds": 509.544148300949
+    },
+    "logical": {
+      "calls": 6890,
+      "prompt_tokens": 662496,
+      "completion_tokens": 83664,
+      "seconds": 1725.6989333973033
+    },
+    "saved_calls": 4922,
+    "saved_completions": 58846,
+    "median_decode_tps": 55.73649978587772,
+    "max_context_reserved": 167,
+    "proposals": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "seconds": 0
+    },
+    "length_stops": 17
+  },
+  "aime26": {
+    "physical": {
+      "calls": 30,
+      "prompt_tokens": 6129,
+      "completion_tokens": 6666,
+      "seconds": 125.63425820006523
+    },
+    "logical": {
+      "calls": 30,
+      "prompt_tokens": 6129,
+      "completion_tokens": 6666,
+      "seconds": 125.63425820006523
+    },
+    "saved_calls": 0,
+    "saved_completions": 0,
+    "median_decode_tps": 54.50583984464068,
+    "max_context_reserved": 1071,
+    "proposals": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "seconds": 0
+    },
+    "length_stops": 0
+  }
+}

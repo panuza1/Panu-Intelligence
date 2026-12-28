@@ -1,0 +1,92 @@
+{
+  "classical": {
+    "overall": {
+      "n": 180,
+      "n_correct": 179,
+      "accuracy": 0.9944444444444445,
+      "mean_completion_tokens": 0,
+      "mean_prompt_tokens": 0,
+      "mean_total_tokens": 0,
+      "mean_calls": 0,
+      "mean_seconds": 0.06365433799999273,
+      "p95_seconds": 0.27529264700001477,
+      "correct_per_1000_completion_tokens": null
+    },
+    "families": {
+      "coloring": {
+        "n": 60,
+        "n_correct": 60,
+        "accuracy": 1.0,
+        "mean_completion_tokens": 0,
+        "mean_prompt_tokens": 0,
+        "mean_total_tokens": 0,
+        "mean_calls": 0,
+        "mean_seconds": 0.00010868894999020995,
+        "p95_seconds": 0.00023914000007607683,
+        "correct_per_1000_completion_tokens": null
+      },
+      "countdown": {
+        "n": 60,
+        "n_correct": 59,
+        "accuracy": 0.9833333333333333,
+        "mean_completion_tokens": 0,
+        "mean_prompt_tokens": 0,
+        "mean_total_tokens": 0,
+        "mean_calls": 0,
+        "mean_seconds": 0.19063634423332776,
+        "p95_seconds": 1.118930657000078,
+        "correct_per_1000_completion_tokens": null
+      },
+      "subset": {
+        "n": 60,
+        "n_correct": 60,
+        "accuracy": 1.0,
+        "mean_completion_tokens": 0,
+        "mean_prompt_tokens": 0,
+        "mean_total_tokens": 0,
+        "mean_calls": 0,
+        "mean_seconds": 0.00021798081666020154,
+        "p95_seconds": 0.0007597249999662381,
+        "correct_per_1000_completion_tokens": null
+      }
+    },
+    "difficulty": {
+      "1": {
+        "n": 60,
+        "n_correct": 60,
+        "accuracy": 1.0,
+        "mean_completion_tokens": 0,
+        "mean_prompt_tokens": 0,
+        "mean_total_tokens": 0,
+        "mean_calls": 0,
+        "mean_seconds": 0.0005240763666677139,
+        "p95_seconds": 0.0030879830000003494,
+        "correct_per_1000_completion_tokens": null
+      },
+      "2": {
+        "n": 60,
+        "n_correct": 60,
+        "accuracy": 1.0,
+        "mean_completion_tokens": 0,
+        "mean_prompt_tokens": 0,
+        "mean_total_tokens": 0,
+        "mean_calls": 0,
+        "mean_seconds": 0.01706034661665399,
+        "p95_seconds": 0.06288302899997689,
+        "correct_per_1000_completion_tokens": null
+      },
+      "3": {
+        "n": 60,
+        "n_correct": 59,
+        "accuracy": 0.9833333333333333,
+        "mean_completion_tokens": 0,
+        "mean_prompt_tokens": 0,
+        "mean_total_tokens": 0,
+        "mean_calls": 0,
+        "mean_seconds": 0.17337859101665648,
+        "p95_seconds": 1.118930657000078,
+        "correct_per_1000_completion_tokens": null
+      }
+    }
+  }
+}

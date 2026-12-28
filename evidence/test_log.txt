@@ -1,0 +1,28 @@
+test_adaptive_feedback_and_early_stop (test_core.CoreTests.test_adaptive_feedback_and_early_stop) ... ok
+test_all_caps (test_core.CoreTests.test_all_caps) ... ok
+test_evolution_resume (test_core.CoreTests.test_evolution_resume) ... dev: 2/2 tasks
+validation: 2/2 tasks
+dev: 2/2 tasks
+Evolution 1/1: retained incumbent
+dev: 2/2 tasks
+Evolution 2/2: retained incumbent
+ok
+test_final_format (test_core.CoreTests.test_final_format) ... ok
+test_fixed_strategies (test_core.CoreTests.test_fixed_strategies) ... ok
+test_frontier_import_no_gold_and_refuse_fixture_comparison (test_core.CoreTests.test_frontier_import_no_gold_and_refuse_fixture_comparison) ... fixture: 12/12 tasks
+ok
+test_generation_and_classical (test_core.CoreTests.test_generation_and_classical) ... ok
+test_import_gsm8k (test_core.CoreTests.test_import_gsm8k) ... ok
+test_interrupted_run_reuses_completed_rows (test_core.CoreTests.test_interrupted_run_reuses_completed_rows) ... run: 3/3 tasks
+ok
+test_no_gold_or_verifier_in_ablation (test_core.CoreTests.test_no_gold_or_verifier_in_ablation) ... ok
+test_resume_and_compare (test_core.CoreTests.test_resume_and_compare) ... run: 3/3 tasks
+run: 3/3 tasks
+ok
+test_verification (test_core.CoreTests.test_verification) ... ok
+test_local_api_contract (test_http.HTTPTests.test_local_api_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.442s
+
+OK

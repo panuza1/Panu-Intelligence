@@ -1,0 +1,29 @@
+{
+  "seconds": 3.7879912999924272,
+  "reasoning_chars": 411,
+  "visible_chars": 131,
+  "prompt": 70,
+  "generated": 204,
+  "finish": "stop",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 70,
+    "prompt_ms": 68.912,
+    "prompt_per_token_ms": 0.9844571428571429,
+    "prompt_per_second": 1015.7882516833062,
+    "predicted_n": 204,
+    "predicted_ms": 3659.214,
+    "predicted_per_token_ms": 18.02568472906404,
+    "predicted_per_second": 55.4763946574319
+  },
+  "usage": {
+    "completion_tokens": 204,
+    "prompt_tokens": 70,
+    "total_tokens": 274,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "gsm-000462",
+  "has_final": true
+}

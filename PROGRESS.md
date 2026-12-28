@@ -33,3 +33,21 @@
 - Locked the public inputs, evaluation keys, audit subset and direct prompts in evidence/semantic/base-freeze.json at 02:07:02 Bangkok. Draws exclude the prior 200 GSM8K items. Added 36 hard numeric MATH-500 and 48 fresh problems across six families, with 144 private input substitutions.
 - Built exact rational translation and verification in semantics/solver.py and translator.py. Ten new tests passed. On the earlier development pool, public checks flagged 39 wrong and 32 correct executable expressions, missed 34 wrong expressions and detected 16 unusable ones. A revision must reduce the penalty to displace the incumbent.
 - Started the native thinking audit followed by the no-thinking direct and previous equation baselines. Wrote docs/SEMANTIC_PROTOCOL.md and docs/TRANSLATION.md. Scores on new questions stay out of prompt and controller design.
+
+## Stage 1 completion: Dual-Paradigm Neuro-Symbolic Verification (DP-NSV), 2026-12-29
+
+- Audited Codex's completed RTX evidence (`panu.audit`, `panu.transfer replay`, `panu.telemetry`, all 31 tests passing) and identified solver/verifier gaps in `semantics/` prior to freezing `translate-freeze.json`.
+- Upgraded `semantics/solver.py` with RREF keeping optimization targets free (fixing intermediate-variable crashes in `minint`/`maxint`), strict inequalities (`<`, `>`), case-insensitive target names, implicit multiplication (`2x`, `2(x+1)`), currency/thousands cleanup, ratio cancellation, 1D exact rational/quadratic solving with constraint filtering, safe sequential SSA updates (`+=`/`-=`/`*=`/`/=`), `fact`/`gcd`/`lcm`, and dangling-variable detection.
+- Upgraded `semantics/translator.py` diagnostics (cutting prior-GSM8K false positives from 28.8% to 9.0%, precision 61.0% → 79.2%) and ran strictly disjoint prior-GSM8K dev experiments:
+  - Dev-A (n=24, `evidence/semantic/development.json` & `runs/dev_experiments/h1_h2_deva.json`): `old_calc` 54.2% → `program` 66.7% → `diag_adaptive` 75.0%; rejected same-paradigm `alt` (75.0%, 2× tokens) and rejected Execution-Trace Audit H2 (75.0%, sycophantic confirmations); validated Plan-then-Model H1 (79.2%).
+  - Blind Dev-B (n=40): `old_calc` 40.0% → `Direct1` 60.0% / `H1+` 60.0% → Dual-Paradigm H3 **67.5%** (4/4 = 100% adjudication accuracy on recoverable disagreements).
+  - Blind Dev-C (n=40, production Fast-First DP-NSV): `old_calc` 55.0% → `program` 65.0% → `take_revision` 62.5% → `diag_adaptive` 70.0% → **`adaptive` (DP-NSV) 75.0%** (152.0 mean tok <= 256).
+- Locked `evidence/semantic/translate-freeze.json` with zero peeking at held-out inputs/labels and ran full held-out `semantics.run translate` (698 draws, 708.1 s, peak 3,046 MiB, 81 °C).
+- Verified all 2,244 decisions offline (`semantics.measure --save`) and all 1,268 physical calls / 108,264 generated tokens across all 5 sessions (`semantics.account --save`, peak 3,054 MiB, 84 °C).
+- Held-out results (`docs/SEMANTIC_RESULTS.md`):
+  - **GSM8K (120)**: `compact96` 15.8%, `equation` 56.7%, `program` 61.7%, `diag_adaptive` 64.2%, `cascade` 65.0%, **`adaptive` (DP-NSV) 74.2%** (**+17.50 pp vs `equation`**, 95% CI `[+8.33, +26.67]`, $p = 0.000753$; **+10.00 pp vs `diag_adaptive`**, $p = 0.00183$), **`direct256` (concise CoT) 88.3%** (+14.17 pp over pure-DSL DP-NSV).
+  - **Fresh 6-family (48, 144 probes)**: `equation` 20.8%, `direct256` 68.8%, `program` 70.8%, `diag_adaptive` 72.9%, **`adaptive` (DP-NSV) 91.7%** (44/48, 0 invalid, 70.8% 4-vector robust; **+22.92 pp over `direct256`**, $p = 0.00342$, 29 fewer output tokens; `fresh2` 8/8 vs 1/8).
+  - **MATH-500 L4–5 (36)**: `adaptive` 5.6% vs `direct256` **27.8%** (25/36 hit 256-token cap; **10/10 = 100%** accuracy on untruncated answers!).
+  - **Audit (24)**: `native256` 4.2%, `native1536` 62.5% (949.2 tok, 17.4s), `adaptive` 54.2% (152.0 tok, 3.0s), `direct256` **70.8%** (155.0 tok, 2.8s).
+  - **Cross-modal consensus precision**: `direct256 == adaptive` was **96.6% (84/87)** on GSM8K and **100.0% (32/32)** on Fresh, with oracle unions of **92.5%** (GSM8K) and **93.8%** (Fresh).
+- Proceeding to Stage 2: Cross-Modal Neuro-Symbolic Verification (`CM-NSV`) vs compute-matched Self-Consistency (`SC@k`), plus MATH-500 L4–5 reasoning-budget scaling + sandboxed exact Python Program-of-Thought verification on fresh unseen splits.

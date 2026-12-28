@@ -37,7 +37,7 @@ def replay(root):
     if len(audit)!=24 or set(outputs)!=({(k,73) for k in inputs}|{(k,151) for k in audit}):
         raise ValueError("Incomplete set of requests")
     for (uid,rep),methods in outputs.items():
-        expected={"direct256","equation","program","projected","take_revision","adaptive"}
+        expected={"direct256","equation","program","projected","take_revision","diag_adaptive","adaptive"}
         if uid in audit and rep==73:
             expected|={"native256","native1536","direct96"}
         if uid.startswith("gsm-") and rep==73:
@@ -85,7 +85,7 @@ def score(rows):
         r["correct"]=r["answer"]==label["answer"]
         r["strict_correct"]=r["strict"]==label["answer"]
         if r["suite"]=="fresh" and r["method"] in (
-                "equation","program","projected","adaptive","take_revision","cascade"):
+                "equation","program","projected","diag_adaptive","adaptive","take_revision","cascade"):
             # Rebind explicit numerical mentions by position; derived constants stay fixed.
             q=questions[r["uid"]]
             src=r["source"]
@@ -166,8 +166,9 @@ def summarize(rows):
             methods[r["method"]].append(r)
         contrasts={}
         pairs=[("adaptive","equation"),("adaptive","direct256"),("adaptive","program"),
-               ("program","equation"),("adaptive","take_revision"),("cascade","adaptive"),
-               ("cascade","equation"),("equation","rhs"),("projected","program")]
+               ("adaptive","diag_adaptive"),("diag_adaptive","equation"),("diag_adaptive","program"),
+               ("diag_adaptive","take_revision"),("program","equation"),("adaptive","take_revision"),
+               ("cascade","adaptive"),("cascade","equation"),("equation","rhs"),("projected","program")]
         if suite=="gsm":
             pairs.append(("direct256","compact96"))
         if suite=="audit":
@@ -175,7 +176,7 @@ def summarize(rows):
                     ("native1536","direct256"),("direct256","direct96"),("adaptive","native1536")]
         for a,b in pairs:
             contrasts[a+"-"+b]=paired(methods[a],methods[b])
-            if suite=="fresh" and a in ("adaptive","program","cascade") and b in ("equation","program","adaptive"):
+            if suite=="fresh" and a in ("adaptive","diag_adaptive","program","cascade") and b in ("equation","program","diag_adaptive","adaptive"):
                 contrasts["robust_"+a+"-"+b]=paired(methods[a],methods[b],"robust")
         sections[suite]=dict(metrics={k:stats(v) for k,v in methods.items()},contrasts=contrasts)
     cells=defaultdict(list)

@@ -1,0 +1,82 @@
+{
+  "preflight": {
+    "calls": 1,
+    "input": 70,
+    "prefill": 70,
+    "output": 204,
+    "rate_median": 55.4763946574319,
+    "http_s": 3.7879912999924272,
+    "wall_s": 4.07910339999944,
+    "max_reserved": 1606,
+    "log_sha256": "7680969a62ead70bb6df002d6ae8a80bf4dfd845f2d1ca04934b1737bab6c789",
+    "peak_MiB": 3054,
+    "peak_C": 60,
+    "samples": 15
+  },
+  "native": {
+    "calls": 47,
+    "input": 4643,
+    "prefill": 2311,
+    "output": 28669,
+    "rate_median": 55.62660171571031,
+    "http_s": 524.9216936996672,
+    "wall_s": 525.3778418999864,
+    "max_reserved": 1693,
+    "log_sha256": "3723a923bc0054ba96137a83621e8df8577b1089aeb9e4e5067b2677fdc49e40",
+    "peak_MiB": 3052,
+    "peak_C": 82,
+    "samples": 1035
+  },
+  "base": {
+    "calls": 473,
+    "input": 57503,
+    "prefill": 38869,
+    "output": 42535,
+    "rate_median": 56.00791063455031,
+    "http_s": 794.1777554995497,
+    "wall_s": 795.7442462999607,
+    "max_reserved": 498,
+    "log_sha256": "373f789653ae401386340ae66ac7720e8509c7e667414bc7390551c3f21f8e6e",
+    "peak_MiB": 3044,
+    "peak_C": 84,
+    "samples": 1567
+  },
+  "dev": {
+    "calls": 49,
+    "input": 24921,
+    "prefill": 6281,
+    "output": 1932,
+    "rate_median": 54.783942565558114,
+    "http_s": 39.281395799655,
+    "wall_s": 40.05853300000308,
+    "max_reserved": 732,
+    "log_sha256": "46d8eed1c8c63891c2a0d0d5c11d4d952b5099e1d751a564b310e330e3bd3325",
+    "peak_MiB": 2938,
+    "peak_C": 79,
+    "samples": 85
+  },
+  "translate": {
+    "calls": 698,
+    "input": 326504,
+    "prefill": 86157,
+    "output": 34924,
+    "rate_median": 54.999318487020204,
+    "http_s": 705.6980382996262,
+    "wall_s": 708.1276808999828,
+    "max_reserved": 914,
+    "log_sha256": "3b16a29782d34b1ad7212d4dd7bf6f56fff7f972deb7a954ecd7aecd89decb4e",
+    "peak_MiB": 3046,
+    "peak_C": 81,
+    "samples": 1392
+  },
+  "total": {
+    "calls": 1268,
+    "input": 413641,
+    "prefill": 133688,
+    "output": 108264,
+    "http_s": 2067.8668745984905,
+    "wall_s": 2073.3874054999324,
+    "peak_MiB": 3054,
+    "peak_C": 84
+  }
+}

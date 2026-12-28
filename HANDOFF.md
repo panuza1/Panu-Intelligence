@@ -1,26 +1,21 @@
 # Panu Intelligence handoff
 
-**Semantic translation study underway, 2026-12-29.** The direct audit and dataset digests are locked in `evidence/semantic/base-freeze.json`. The new solver and adaptive translator live in `semantics/`. See [protocol](docs/SEMANTIC_PROTOCOL.md) and [translation plan](docs/TRANSLATION.md). The earlier archived files and measurements below remain frozen. See PROGRESS.md for milestones.
+**Stage 1 Semantic Translation Study COMPLETE, 2026-12-29.** All 2,244 held-out decisions (`evidence/semantic/analysis.json`) and all 1,268 physical calls / 108,264 generated tokens across 5 GPU sessions (`evidence/semantic/hardware.json`, peak 3,054 MiB, 84 °C) are frozen, replay-verified, and documented in [Stage 1 report](docs/SEMANTIC_RESULTS.md) and [research log](RESEARCH_LOG.md). **Stage 2 (Cross-Modal Neuro-Symbolic Verification `CM-NSV` & Contest-Math PoT-CM-NSV) starting next on brand-new unseen splits.**
 
-**2026-12-29 Bangkok.** Live inference, bounded evolution, both external tests and the supplementary GSM8K study are complete. All 21 tests passed. All 2,699 physical calls matched the server token logs. The sampled device peak was 2,956 MiB. The server and sampler have stopped. The [initial checkpoint](docs/INITIAL_HANDOFF.md) is historical. Start with the [research report](docs/LOCAL_RESULTS.md), [replay guide](docs/REPLAY.md) and [progress log](PROGRESS.md).
+## Frozen evidence — keep intact
 
-## Keep the evidence intact
+- **RTX campaign (`evidence/rtx/`)**: 2,699 physical calls, 46,325 output tokens, peak 2,956 MiB. Verify with `python -m panu.audit`, `python -m panu.transfer replay`, `python -m panu.telemetry`.
+- **Semantic Stage 1 (`evidence/semantic/`)**: Frozen by `base-freeze.json` and `translate-freeze.json` (do NOT modify `semantics/data.py`, `field.py`, `run.py`, `gpu.py`, `solver.py`, `translator.py`, `docs/SEMANTIC_PROTOCOL.md`, `docs/TRANSLATION.md`!). Verify with `python -m semantics.measure` and `python -m semantics.account`.
+- **Validated hardware config**: Windows 11, Python 3.13.14, llama.cpp `b13758` (`df263f8d2`), Qwen3-4B Q4_K_M (`../Panu-Algorithm-Lab/runs/llama/Qwen3-4B-Q4_K_M.gguf`, SHA-256 `7485fe6f...`), 37/37 CUDA layers, `-c 2048` (or higher only after preflight VRAM check), `-np 1 -b 256 -ub 128 -t 8 -tb 8 --fit off --no-context-shift`.
 
-- The tested Windows setup uses Python 3.13.14, llama.cpp b13758 (df263f8d2), Qwen3-4B Q4_K_M from `../Panu-Algorithm-Lab/runs/llama`, 37/37 layers, context 1280, one slot, batch 256, microbatch 128 and eight threads. The launcher checks the GGUF digest and GPU placement. No change to the adjacent project, training, GB10 or paid API was needed.
-- The active records are in `evidence/rtx`. The previous fixture files remain synthetic tests. Read [PROTOCOL.md](docs/PROTOCOL.md) and [TRANSFER.md](docs/TRANSFER.md). No data split used for reported tests should now be used for a new confirmatory result.
-- `python -m panu.audit` reconstructs the two controller histories, Game of 24 and AIME decisions from recorded responses, with a hard error for missing draws. `python -m panu.transfer replay` checks GSM8K. `python -m panu.telemetry` compares physical usage against the exact server token sequence. The [replay guide](docs/REPLAY.md) includes public data preparation, clean-room reruns and resume behavior.
-- Three freeze files bind data, settings and source. Preserve a snapshot before changing those modules. Use new output directories for new protocols. Completed evaluations require no further model calls.
+## Key Stage 1 findings carrying into Stage 2
 
-## Findings to carry forward
+1. **DP-NSV (`adaptive`) passed its pre-registered confirmatory GSM8K test**: **74.2% (89/120)** vs **56.7% (68/120)** for the prior equation calculator (**+17.50 pp**, 95% CI `[+8.33, +26.67]`, $p = 0.000753$), beating single-call `program` (+12.50 pp, $p = 0.000275$) and 1-step `diag_adaptive` (+10.00 pp, $p = 0.00183$).
+2. **DP-NSV crushed natural-language CoT on Fresh structured constraints/inequalities**: **91.7% (44/48)** vs **68.8% (33/48)** for `direct256` (**+22.92 pp**, $p = 0.00342$, 29 fewer output tokens; `fresh2` `maxint` rides **8/8 vs 1/8**).
+3. **Translation vs. Execution Bottleneck Dichotomy**: Concise `/no_think` CoT (`direct256`) beat pure-DSL DP-NSV on GSM8K (**88.3% vs 74.2%**) and MATH-500 (**27.8% vs 5.6%**, where 25/36 truncated and **10/10 = 100%** of untruncated answers were right!), and beat native `/think` `native1536` on the 24-item audit (**70.8% in 2.8s** vs **62.5% in 17.4s**).
+4. **Cross-modal consensus precision**: `direct256 == adaptive` achieved **96.6% (84/87)** precision on GSM8K and **100.0% (32/32)** on Fresh, with oracle unions of **92.5%** (GSM8K) and **93.8%** (Fresh).
 
-On Game of 24, full-cap direct reached 3.0%, adaptive 4.0% and fixed verified search 5.3%. Adaptive did not clear its predeclared success criterion. Both tuning paths retained the incumbent. Three-group arithmetic search reached 72% with Qwen and 74% with only the dev ranking. Both exhaustive and original classical methods solved 100/100. The historical GPT-4 log rescore matched all 10,500 individual verdicts. The released breadth-five run scored 69%, versus 74% reported in the paper.
+## Stage 2 plan (new module `stage2/`, brand-new unseen splits)
 
-AIME 2026 exact numeric accuracy was 0/30 with a 640-token cap and thinking off. All final lines were parseable and none were truncated. The MathArena comparison has a different budget and repetition protocol. No frontier-parity claim is supported.
-
-The 200-item GSM8K study scored 13.5% direct, 30.0% using the model's stated equation result and 55.5% evaluating the same expression exactly. The paired calculator gain was 25.5 percentage points (95% interval 19.5 to 31.5). This is the clearest avenue for improvement. One replay-only change normalized integer seed keys to JSON strings. The archived source and replay lock preserve both versions.
-
-## Next experiments
-
-1. Route small exact arithmetic witness tasks directly to a deterministic solver. Use fresh, larger instances and equal node limits if studying search order. Test any model prior against the same search without it.
-2. Restrict policy mutation to actions that can affect actual behavior. Three calls cannot distinguish the UCB exploration coefficient after the two mandatory first visits. Reject repeated proposals before requesting more evaluations. Use new development and validation data.
-3. Test longer reasoning on fresh contest problems after separately validating memory headroom. Prioritize solution quality at a measured time or total-token budget. Keep public answers out of the controller and preserve a no-tools condition.
+1. **Study 2A — Cross-Modal Neuro-Symbolic Verification (`CM-NSV`)**: Combine concise `/no_think` CoT with fast exact symbolic verification + targeted cross-modal adjudication on disagreements, compared fairly against **compute-matched CoT Self-Consistency (`SC@3`)** on fresh unseen GSM8K (excluding all 320 previously evaluated items) + fresh unseen constraint/algebra instances.
+2. **Study 2B — Contest Math (MATH-500 Level 4–5)**: Unlock the 256-token truncation wall on brand-new unseen MATH-500 L4–5 items (excluding the 36 from Stage 1), comparing concise `/no_think` CoT (640–768 tok) vs `SC@3` vs native `/think` vs **Sandboxed Exact Python Program-of-Thought + Cross-Modal Verification (`PoT-CM-NSV`)**.

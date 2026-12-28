@@ -46,6 +46,11 @@
     "base"
   ],
   "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
-  "returncode": null,
-  "startup_s": 2.1933457999839447
+  "returncode": 0,
+  "startup_s": 2.1933457999839447,
+  "workload_s": 795.7442462999607,
+  "samples": 1567,
+  "initial_MiB": 279,
+  "peak_MiB": 3044,
+  "peak_C": 84
 }

@@ -1,0 +1,1113 @@
+{
+  "counts": {
+    "clean_correct": 101,
+    "clean_wrong": 40,
+    "invalid_wrong": 16,
+    "flagged_wrong": 33,
+    "flagged_correct": 10,
+    "pilot_old_calculator": 13,
+    "pilot_program": 16,
+    "pilot_projected": 16,
+    "pilot_take_revision": 18,
+    "pilot_diag_adaptive": 18,
+    "pilot_adaptive": 18,
+    "pilot_n": 24,
+    "pilot_calls": 49
+  },
+  "mean_tokens": {
+    "program": 34.625,
+    "projected": 34.625,
+    "take_revision": 42.291666666666664,
+    "diag_adaptive": 42.291666666666664,
+    "adaptive": 80.5
+  },
+  "mean_calls": {
+    "program": 1.0,
+    "projected": 1.0,
+    "take_revision": 1.2083333333333333,
+    "diag_adaptive": 1.2083333333333333,
+    "adaptive": 2.0416666666666665
+  },
+  "details": [
+    {
+      "id": "gsm-000462",
+      "gold": "71",
+      "old_calc": true,
+      "program": {
+        "ok": true,
+        "ans": "71",
+        "src": "total=21+100/2; ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 16
+      },
+      "projected": {
+        "ok": true,
+        "ans": "71",
+        "src": "total=21+100/2; ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 16
+      },
+      "take_revision": {
+        "ok": true,
+        "ans": "71",
+        "src": "total=21+100/2; ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 16
+      },
+      "diag_adaptive": {
+        "ok": true,
+        "ans": "71",
+        "src": "total=21+100/2; ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 16
+      },
+      "adaptive": {
+        "ok": true,
+        "ans": "71",
+        "src": "total=21+100/2; ?total",
+        "err": "",
+        "draws": 2,
+        "tok": 50
+      }
+    },
+    {
+      "id": "gsm-000734",
+      "gold": "17",
+      "old_calc": false,
+      "program": {
+        "ok": true,
+        "ans": "17",
+        "src": "math=2; science=2; french=4; english=3; history=2*english; total=math+science+french+english+history; ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 39
+      },
+      "projected": {
+        "ok": true,
+        "ans": "17",
+        "src": "math=2; science=2; french=4; english=3; history=2*english; total=math+science+french+english+history; ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 39
+      },
+      "take_revision": {
+        "ok": true,
+        "ans": "17",
+        "src": "math=2; science=2; french=4; english=3; history=2*english; total=math+science+french+english+history; ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 39
+      },
+      "diag_adaptive": {
+        "ok": true,
+        "ans": "17",
+        "src": "math=2; science=2; french=4; english=3; history=2*english; total=math+science+french+english+history; ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 39
+      },
+      "adaptive": {
+        "ok": true,
+        "ans": "17",
+        "src": "math=2; science=2; french=4; english=3; history=2*english; total=math+science+french+english+history; ?total",
+        "err": "",
+        "draws": 3,
+        "tok": 133
+      }
+    },
+    {
+      "id": "gsm-000382",
+      "gold": "350",
+      "old_calc": true,
+      "program": {
+        "ok": false,
+        "ans": "",
+        "src": "a=50; b=80; c=2*a; d=b+40; total=peso_a + peso_b + peso_c + peso_d; ?total",
+        "err": "nonlinear expression with unresolved variables",
+        "draws": 1,
+        "tok": 40
+      },
+      "projected": {
+        "ok": false,
+        "ans": "",
+        "src": "a=50; b=80; c=2*a; d=b+40; total=peso_a + peso_b + peso_c + peso_d; ?total",
+        "err": "nonlinear expression with unresolved variables",
+        "draws": 1,
+        "tok": 40
+      },
+      "take_revision": {
+        "ok": true,
+        "ans": "350",
+        "src": "a=50; b=80; c=2*a; d=b+40; total=a + b + c + d; ?total",
+        "err": "",
+        "draws": 2,
+        "tok": 75
+      },
+      "diag_adaptive": {
+        "ok": true,
+        "ans": "350",
+        "src": "a=50; b=80; c=2*a; d=b+40; total=a + b + c + d; ?total",
+        "err": "",
+        "draws": 2,
+        "tok": 75
+      },
+      "adaptive": {
+        "ok": true,
+        "ans": "350",
+        "src": "a=50; b=80; c=2*a; d=b+40; total=a + b + c + d; ?total",
+        "err": "",
+        "draws": 2,
+        "tok": 75
+      }
+    },
+    {
+      "id": "gsm-000969",
+      "gold": "1800",
+      "old_calc": false,
+      "program": {
+        "ok": false,
+        "ans": "1500",
+        "src": "total=600*2 + 600/2*(3-2); ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 24
+      },
+      "projected": {
+        "ok": false,
+        "ans": "1500",
+        "src": "total=600*2 + 600/2*(3-2); ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 24
+      },
+      "take_revision": {
+        "ok": false,
+        "ans": "1500",
+        "src": "total=600*2 + 600/2*(3-2); ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 24
+      },
+      "diag_adaptive": {
+        "ok": false,
+        "ans": "1500",
+        "src": "total=600*2 + 600/2*(3-2); ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 24
+      },
+      "adaptive": {
+        "ok": false,
+        "ans": "1500",
+        "src": "total=600*2 + 600/2*(3-2); ?total",
+        "err": "",
+        "draws": 2,
+        "tok": 62
+      }
+    },
+    {
+      "id": "gsm-000388",
+      "gold": "88",
+      "old_calc": true,
+      "program": {
+        "ok": true,
+        "ans": "88",
+        "src": "total=66+66/3; ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 15
+      },
+      "projected": {
+        "ok": true,
+        "ans": "88",
+        "src": "total=66+66/3; ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 15
+      },
+      "take_revision": {
+        "ok": true,
+        "ans": "88",
+        "src": "total=66+66/3; ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 15
+      },
+      "diag_adaptive": {
+        "ok": true,
+        "ans": "88",
+        "src": "total=66+66/3; ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 15
+      },
+      "adaptive": {
+        "ok": true,
+        "ans": "88",
+        "src": "total=66+66/3; ?total",
+        "err": "",
+        "draws": 2,
+        "tok": 49
+      }
+    },
+    {
+      "id": "gsm-001302",
+      "gold": "72",
+      "old_calc": false,
+      "program": {
+        "ok": true,
+        "ans": "72",
+        "src": "total=5*12/2+7*12/2; ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 21
+      },
+      "projected": {
+        "ok": true,
+        "ans": "72",
+        "src": "total=5*12/2+7*12/2; ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 21
+      },
+      "take_revision": {
+        "ok": true,
+        "ans": "72",
+        "src": "total=5*12/2+7*12/2; ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 21
+      },
+      "diag_adaptive": {
+        "ok": true,
+        "ans": "72",
+        "src": "total=5*12/2+7*12/2; ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 21
+      },
+      "adaptive": {
+        "ok": true,
+        "ans": "72",
+        "src": "total=5*12/2+7*12/2; ?total",
+        "err": "",
+        "draws": 2,
+        "tok": 55
+      }
+    },
+    {
+      "id": "gsm-001156",
+      "gold": "120",
+      "old_calc": false,
+      "program": {
+        "ok": true,
+        "ans": "120",
+        "src": "total_profit=2*(20*2 + 20*4) - 20*(2+4); ?total_profit",
+        "err": "",
+        "draws": 1,
+        "tok": 31
+      },
+      "projected": {
+        "ok": true,
+        "ans": "120",
+        "src": "total_profit=2*(20*2 + 20*4) - 20*(2+4); ?total_profit",
+        "err": "",
+        "draws": 1,
+        "tok": 31
+      },
+      "take_revision": {
+        "ok": true,
+        "ans": "120",
+        "src": "total_profit=2*(20*2 + 20*4) - 20*(2+4); ?total_profit",
+        "err": "",
+        "draws": 1,
+        "tok": 31
+      },
+      "diag_adaptive": {
+        "ok": true,
+        "ans": "120",
+        "src": "total_profit=2*(20*2 + 20*4) - 20*(2+4); ?total_profit",
+        "err": "",
+        "draws": 1,
+        "tok": 31
+      },
+      "adaptive": {
+        "ok": true,
+        "ans": "120",
+        "src": "total_profit=2*(20*2 + 20*4) - 20*(2+4); ?total_profit",
+        "err": "",
+        "draws": 2,
+        "tok": 76
+      }
+    },
+    {
+      "id": "gsm-000249",
+      "gold": "5600",
+      "old_calc": true,
+      "program": {
+        "ok": false,
+        "ans": "6600",
+        "src": "sue_monday=4*5; sister_tuesday=13; sue_tuesday=2*sister_tuesday; total_sue=sue_monday+sue_tuesday; total_sister=sister_tuesday; difference=total_sue-total_siste",
+        "err": "",
+        "draws": 1,
+        "tok": 63
+      },
+      "projected": {
+        "ok": false,
+        "ans": "6600",
+        "src": "sue_monday=4*5; sister_tuesday=13; sue_tuesday=2*sister_tuesday; total_sue=sue_monday+sue_tuesday; total_sister=sister_tuesday; difference=total_sue-total_siste",
+        "err": "",
+        "draws": 1,
+        "tok": 63
+      },
+      "take_revision": {
+        "ok": false,
+        "ans": "6600",
+        "src": "sue_monday=4*5; sister_tuesday=13; sue_tuesday=2*sister_tuesday; total_sue=sue_monday+sue_tuesday; total_sister=sister_tuesday; difference=total_sue-total_siste",
+        "err": "",
+        "draws": 1,
+        "tok": 63
+      },
+      "diag_adaptive": {
+        "ok": false,
+        "ans": "6600",
+        "src": "sue_monday=4*5; sister_tuesday=13; sue_tuesday=2*sister_tuesday; total_sue=sue_monday+sue_tuesday; total_sister=sister_tuesday; difference=total_sue-total_siste",
+        "err": "",
+        "draws": 1,
+        "tok": 63
+      },
+      "adaptive": {
+        "ok": false,
+        "ans": "6600",
+        "src": "sue_monday=4*5; sister_tuesday=13; sue_tuesday=2*sister_tuesday; total_sue=sue_monday+sue_tuesday; total_sister=sister_tuesday; difference=total_sue-total_siste",
+        "err": "",
+        "draws": 2,
+        "tok": 119
+      }
+    },
+    {
+      "id": "gsm-000062",
+      "gold": "25000",
+      "old_calc": false,
+      "program": {
+        "ok": false,
+        "ans": "2500",
+        "src": "initial_pension=50000; after_20_years=5/100*initial_pension; final_pension=after_20_years; ?final_pension",
+        "err": "",
+        "draws": 1,
+        "tok": 43
+      },
+      "projected": {
+        "ok": false,
+        "ans": "2500",
+        "src": "initial_pension=50000; after_20_years=5/100*initial_pension; final_pension=after_20_years; ?final_pension",
+        "err": "",
+        "draws": 1,
+        "tok": 43
+      },
+      "take_revision": {
+        "ok": false,
+        "ans": "2500",
+        "src": "initial_pension=50000; after_20_years=5/100*initial_pension; final_pension=after_20_years; ?final_pension",
+        "err": "",
+        "draws": 2,
+        "tok": 86
+      },
+      "diag_adaptive": {
+        "ok": false,
+        "ans": "2500",
+        "src": "initial_pension=50000; after_20_years=5/100*initial_pension; final_pension=after_20_years; ?final_pension",
+        "err": "",
+        "draws": 2,
+        "tok": 86
+      },
+      "adaptive": {
+        "ok": false,
+        "ans": "2500",
+        "src": "initial_pension=50000; after_20_years=5/100*initial_pension; final_pension=after_20_years; ?final_pension",
+        "err": "",
+        "draws": 2,
+        "tok": 86
+      }
+    },
+    {
+      "id": "gsm-001073",
+      "gold": "21",
+      "old_calc": false,
+      "program": {
+        "ok": true,
+        "ans": "21",
+        "src": "total_bananas=315; daily_eaten_first=10; daily_eaten_second=10+4; daily_eaten_third=total_bananas/7 - daily_eaten_first - daily_eaten_second; ?daily_eaten_third",
+        "err": "",
+        "draws": 1,
+        "tok": 57
+      },
+      "projected": {
+        "ok": true,
+        "ans": "21",
+        "src": "total_bananas=315; daily_eaten_first=10; daily_eaten_second=10+4; daily_eaten_third=total_bananas/7 - daily_eaten_first - daily_eaten_second; ?daily_eaten_third",
+        "err": "",
+        "draws": 1,
+        "tok": 57
+      },
+      "take_revision": {
+        "ok": true,
+        "ans": "21",
+        "src": "total_bananas=315; daily_eaten_first=10; daily_eaten_second=10+4; daily_eaten_third=total_bananas/7 - daily_eaten_first - daily_eaten_second; ?daily_eaten_third",
+        "err": "",
+        "draws": 1,
+        "tok": 57
+      },
+      "diag_adaptive": {
+        "ok": true,
+        "ans": "21",
+        "src": "total_bananas=315; daily_eaten_first=10; daily_eaten_second=10+4; daily_eaten_third=total_bananas/7 - daily_eaten_first - daily_eaten_second; ?daily_eaten_third",
+        "err": "",
+        "draws": 1,
+        "tok": 57
+      },
+      "adaptive": {
+        "ok": true,
+        "ans": "21",
+        "src": "total_bananas=315; daily_eaten_first=10; daily_eaten_second=10+4; daily_eaten_third=total_bananas/7 - daily_eaten_first - daily_eaten_second; ?daily_eaten_third",
+        "err": "",
+        "draws": 2,
+        "tok": 116
+      }
+    },
+    {
+      "id": "gsm-001006",
+      "gold": "826",
+      "old_calc": true,
+      "program": {
+        "ok": true,
+        "ans": "826",
+        "src": "volume=14*25*4; gallons=volume*5.9; cost=gallons*0.10; ?cost",
+        "err": "",
+        "draws": 1,
+        "tok": 33
+      },
+      "projected": {
+        "ok": true,
+        "ans": "826",
+        "src": "volume=14*25*4; gallons=volume*5.9; cost=gallons*0.10; ?cost",
+        "err": "",
+        "draws": 1,
+        "tok": 33
+      },
+      "take_revision": {
+        "ok": true,
+        "ans": "826",
+        "src": "volume=14*25*4; gallons=volume*5.9; cost=gallons*0.10; ?cost",
+        "err": "",
+        "draws": 1,
+        "tok": 33
+      },
+      "diag_adaptive": {
+        "ok": true,
+        "ans": "826",
+        "src": "volume=14*25*4; gallons=volume*5.9; cost=gallons*0.10; ?cost",
+        "err": "",
+        "draws": 1,
+        "tok": 33
+      },
+      "adaptive": {
+        "ok": true,
+        "ans": "826",
+        "src": "volume=14*25*4; gallons=volume*5.9; cost=gallons*0.10; ?cost",
+        "err": "",
+        "draws": 2,
+        "tok": 78
+      }
+    },
+    {
+      "id": "gsm-000364",
+      "gold": "49",
+      "old_calc": false,
+      "program": {
+        "ok": true,
+        "ans": "49",
+        "src": "boys=96-43; absent_boys=4; present_boys=boys-absent_boys; ?present_boys",
+        "err": "",
+        "draws": 1,
+        "tok": 31
+      },
+      "projected": {
+        "ok": true,
+        "ans": "49",
+        "src": "boys=96-43; absent_boys=4; present_boys=boys-absent_boys; ?present_boys",
+        "err": "",
+        "draws": 1,
+        "tok": 31
+      },
+      "take_revision": {
+        "ok": true,
+        "ans": "49",
+        "src": "boys=96-43; absent_boys=4; present_boys=boys-absent_boys; ?present_boys",
+        "err": "",
+        "draws": 2,
+        "tok": 62
+      },
+      "diag_adaptive": {
+        "ok": true,
+        "ans": "49",
+        "src": "boys=96-43; absent_boys=4; present_boys=boys-absent_boys; ?present_boys",
+        "err": "",
+        "draws": 2,
+        "tok": 62
+      },
+      "adaptive": {
+        "ok": true,
+        "ans": "49",
+        "src": "boys=96-43; absent_boys=4; present_boys=boys-absent_boys; ?present_boys",
+        "err": "",
+        "draws": 2,
+        "tok": 62
+      }
+    },
+    {
+      "id": "gsm-001174",
+      "gold": "240",
+      "old_calc": false,
+      "program": {
+        "ok": false,
+        "ans": "270",
+        "src": "start=1000; lost=start*10/100; remain=start - lost; used=remain/2; left=remain - used; tripled=left*3; converted=tripled/5; ?converted",
+        "err": "",
+        "draws": 1,
+        "tok": 55
+      },
+      "projected": {
+        "ok": false,
+        "ans": "270",
+        "src": "start=1000; lost=start*10/100; remain=start - lost; used=remain/2; left=remain - used; tripled=left*3; converted=tripled/5; ?converted",
+        "err": "",
+        "draws": 1,
+        "tok": 55
+      },
+      "take_revision": {
+        "ok": false,
+        "ans": "270",
+        "src": "start=1000; lost=start*10/100; remain=start - lost; used=remain/2; left=remain - used; tripled=left*3; converted=tripled/5; ?converted",
+        "err": "",
+        "draws": 2,
+        "tok": 108
+      },
+      "diag_adaptive": {
+        "ok": false,
+        "ans": "270",
+        "src": "start=1000; lost=start*10/100; remain=start - lost; used=remain/2; left=remain - used; tripled=left*3; converted=tripled/5; ?converted",
+        "err": "",
+        "draws": 2,
+        "tok": 108
+      },
+      "adaptive": {
+        "ok": false,
+        "ans": "270",
+        "src": "start=1000; lost=start*10/100; remain=start - lost; used=remain/2; left=remain - used; tripled=left*3; converted=tripled/5; ?converted",
+        "err": "",
+        "draws": 2,
+        "tok": 108
+      }
+    },
+    {
+      "id": "gsm-000110",
+      "gold": "45",
+      "old_calc": true,
+      "program": {
+        "ok": true,
+        "ans": "45",
+        "src": "total=2*24+3*14; ?total/2",
+        "err": "",
+        "draws": 1,
+        "tok": 19
+      },
+      "projected": {
+        "ok": true,
+        "ans": "45",
+        "src": "total=2*24+3*14; ?total/2",
+        "err": "",
+        "draws": 1,
+        "tok": 19
+      },
+      "take_revision": {
+        "ok": true,
+        "ans": "45",
+        "src": "total=2*24+3*14; ?total/2",
+        "err": "",
+        "draws": 1,
+        "tok": 19
+      },
+      "diag_adaptive": {
+        "ok": true,
+        "ans": "45",
+        "src": "total=2*24+3*14; ?total/2",
+        "err": "",
+        "draws": 1,
+        "tok": 19
+      },
+      "adaptive": {
+        "ok": true,
+        "ans": "45",
+        "src": "total=2*24+3*14; ?total/2",
+        "err": "",
+        "draws": 2,
+        "tok": 50
+      }
+    },
+    {
+      "id": "gsm-000155",
+      "gold": "280",
+      "old_calc": true,
+      "program": {
+        "ok": false,
+        "ans": "3360",
+        "src": "total_rolls=300*4; total_croissants=120*6; total_baguettes=60*2*12; total_length=total_rolls+total_croissants+total_baguettes; ?total_length",
+        "err": "",
+        "draws": 1,
+        "tok": 59
+      },
+      "projected": {
+        "ok": false,
+        "ans": "3360",
+        "src": "total_rolls=300*4; total_croissants=120*6; total_baguettes=60*2*12; total_length=total_rolls+total_croissants+total_baguettes; ?total_length",
+        "err": "",
+        "draws": 1,
+        "tok": 59
+      },
+      "take_revision": {
+        "ok": false,
+        "ans": "3360",
+        "src": "total_rolls=300*4; total_croissants=120*6; total_baguettes=60*2*12; total_length=total_rolls+total_croissants+total_baguettes; ?total_length",
+        "err": "",
+        "draws": 1,
+        "tok": 59
+      },
+      "diag_adaptive": {
+        "ok": false,
+        "ans": "3360",
+        "src": "total_rolls=300*4; total_croissants=120*6; total_baguettes=60*2*12; total_length=total_rolls+total_croissants+total_baguettes; ?total_length",
+        "err": "",
+        "draws": 1,
+        "tok": 59
+      },
+      "adaptive": {
+        "ok": false,
+        "ans": "3360",
+        "src": "total_rolls=300*4; total_croissants=120*6; total_baguettes=60*2*12; total_length=total_rolls+total_croissants+total_baguettes; ?total_length",
+        "err": "",
+        "draws": 2,
+        "tok": 142
+      }
+    },
+    {
+      "id": "gsm-001252",
+      "gold": "70",
+      "old_calc": false,
+      "program": {
+        "ok": false,
+        "ans": "40",
+        "src": "robots=20/2; helmets=20; footballs=helmets/2; total=robots+helmets+footballs; ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 35
+      },
+      "projected": {
+        "ok": false,
+        "ans": "40",
+        "src": "robots=20/2; helmets=20; footballs=helmets/2; total=robots+helmets+footballs; ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 35
+      },
+      "take_revision": {
+        "ok": false,
+        "ans": "40",
+        "src": "robots=20/2; helmets=20; footballs=helmets/2; total=robots+helmets+footballs; ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 35
+      },
+      "diag_adaptive": {
+        "ok": false,
+        "ans": "40",
+        "src": "robots=20/2; helmets=20; footballs=helmets/2; total=robots+helmets+footballs; ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 35
+      },
+      "adaptive": {
+        "ok": false,
+        "ans": "40",
+        "src": "robots=20/2; helmets=20; footballs=helmets/2; total=robots+helmets+footballs; ?total",
+        "err": "",
+        "draws": 2,
+        "tok": 70
+      }
+    },
+    {
+      "id": "gsm-000756",
+      "gold": "22",
+      "old_calc": true,
+      "program": {
+        "ok": true,
+        "ans": "22",
+        "src": "f=2*a; f+a=33; ?f",
+        "err": "",
+        "draws": 1,
+        "tok": 16
+      },
+      "projected": {
+        "ok": true,
+        "ans": "22",
+        "src": "f=2*a; f+a=33; ?f",
+        "err": "",
+        "draws": 1,
+        "tok": 16
+      },
+      "take_revision": {
+        "ok": true,
+        "ans": "22",
+        "src": "f=2*a; f+a=33; ?f",
+        "err": "",
+        "draws": 1,
+        "tok": 16
+      },
+      "diag_adaptive": {
+        "ok": true,
+        "ans": "22",
+        "src": "f=2*a; f+a=33; ?f",
+        "err": "",
+        "draws": 1,
+        "tok": 16
+      },
+      "adaptive": {
+        "ok": true,
+        "ans": "22",
+        "src": "f=2*a; f+a=33; ?f",
+        "err": "",
+        "draws": 2,
+        "tok": 39
+      }
+    },
+    {
+      "id": "gsm-000944",
+      "gold": "34",
+      "old_calc": true,
+      "program": {
+        "ok": true,
+        "ans": "34",
+        "src": "total=1.5*6+2*10+1.25*4; ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 25
+      },
+      "projected": {
+        "ok": true,
+        "ans": "34",
+        "src": "total=1.5*6+2*10+1.25*4; ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 25
+      },
+      "take_revision": {
+        "ok": true,
+        "ans": "34",
+        "src": "total=1.5*6+2*10+1.25*4; ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 25
+      },
+      "diag_adaptive": {
+        "ok": true,
+        "ans": "34",
+        "src": "total=1.5*6+2*10+1.25*4; ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 25
+      },
+      "adaptive": {
+        "ok": true,
+        "ans": "34",
+        "src": "total=1.5*6+2*10+1.25*4; ?total",
+        "err": "",
+        "draws": 2,
+        "tok": 84
+      }
+    },
+    {
+      "id": "gsm-000369",
+      "gold": "1198",
+      "old_calc": true,
+      "program": {
+        "ok": true,
+        "ans": "1198",
+        "src": "total=20*44+20/100*20*44+5*2+12/4*44; ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 38
+      },
+      "projected": {
+        "ok": true,
+        "ans": "1198",
+        "src": "total=20*44+20/100*20*44+5*2+12/4*44; ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 38
+      },
+      "take_revision": {
+        "ok": true,
+        "ans": "1198",
+        "src": "total=20*44+20/100*20*44+5*2+12/4*44; ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 38
+      },
+      "diag_adaptive": {
+        "ok": true,
+        "ans": "1198",
+        "src": "total=20*44+20/100*20*44+5*2+12/4*44; ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 38
+      },
+      "adaptive": {
+        "ok": true,
+        "ans": "1198",
+        "src": "total=20*44+20/100*20*44+5*2+12/4*44; ?total",
+        "err": "",
+        "draws": 2,
+        "tok": 131
+      }
+    },
+    {
+      "id": "gsm-000773",
+      "gold": "10",
+      "old_calc": true,
+      "program": {
+        "ok": true,
+        "ans": "10",
+        "src": "total=50; brandon=total*(1/2); rem1=total-brandon; charlie=rem1*(3/5); rem2=rem1-charlie; ?rem2",
+        "err": "",
+        "draws": 1,
+        "tok": 45
+      },
+      "projected": {
+        "ok": true,
+        "ans": "10",
+        "src": "total=50; brandon=total*(1/2); rem1=total-brandon; charlie=rem1*(3/5); rem2=rem1-charlie; ?rem2",
+        "err": "",
+        "draws": 1,
+        "tok": 45
+      },
+      "take_revision": {
+        "ok": true,
+        "ans": "10",
+        "src": "total=50; brandon=total*(1/2); rem1=total-brandon; charlie=rem1*(3/5); rem2=rem1-charlie; ?rem2",
+        "err": "",
+        "draws": 1,
+        "tok": 45
+      },
+      "diag_adaptive": {
+        "ok": true,
+        "ans": "10",
+        "src": "total=50; brandon=total*(1/2); rem1=total-brandon; charlie=rem1*(3/5); rem2=rem1-charlie; ?rem2",
+        "err": "",
+        "draws": 1,
+        "tok": 45
+      },
+      "adaptive": {
+        "ok": true,
+        "ans": "10",
+        "src": "total=50; brandon=total*(1/2); rem1=total-brandon; charlie=rem1*(3/5); rem2=rem1-charlie; ?rem2",
+        "err": "",
+        "draws": 2,
+        "tok": 73
+      }
+    },
+    {
+      "id": "gsm-000865",
+      "gold": "23",
+      "old_calc": false,
+      "program": {
+        "ok": true,
+        "ans": "23",
+        "src": "red=12; green=red-2; blue=3*green; yellow=75-red-green-blue; ?yellow",
+        "err": "",
+        "draws": 1,
+        "tok": 30
+      },
+      "projected": {
+        "ok": true,
+        "ans": "23",
+        "src": "red=12; green=red-2; blue=3*green; yellow=75-red-green-blue; ?yellow",
+        "err": "",
+        "draws": 1,
+        "tok": 30
+      },
+      "take_revision": {
+        "ok": true,
+        "ans": "23",
+        "src": "red=12; green=red-2; blue=3*green; yellow=75-red-green-blue; ?yellow",
+        "err": "",
+        "draws": 1,
+        "tok": 30
+      },
+      "diag_adaptive": {
+        "ok": true,
+        "ans": "23",
+        "src": "red=12; green=red-2; blue=3*green; yellow=75-red-green-blue; ?yellow",
+        "err": "",
+        "draws": 1,
+        "tok": 30
+      },
+      "adaptive": {
+        "ok": true,
+        "ans": "23",
+        "src": "red=12; green=red-2; blue=3*green; yellow=75-red-green-blue; ?yellow",
+        "err": "",
+        "draws": 2,
+        "tok": 65
+      }
+    },
+    {
+      "id": "gsm-000581",
+      "gold": "215",
+      "old_calc": true,
+      "program": {
+        "ok": true,
+        "ans": "215",
+        "src": "total=1*60+30+2*60+5; ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 22
+      },
+      "projected": {
+        "ok": true,
+        "ans": "215",
+        "src": "total=1*60+30+2*60+5; ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 22
+      },
+      "take_revision": {
+        "ok": true,
+        "ans": "215",
+        "src": "total=1*60+30+2*60+5; ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 22
+      },
+      "diag_adaptive": {
+        "ok": true,
+        "ans": "215",
+        "src": "total=1*60+30+2*60+5; ?total",
+        "err": "",
+        "draws": 1,
+        "tok": 22
+      },
+      "adaptive": {
+        "ok": true,
+        "ans": "215",
+        "src": "total=1*60+30+2*60+5; ?total",
+        "err": "",
+        "draws": 2,
+        "tok": 56
+      }
+    },
+    {
+      "id": "gsm-001103",
+      "gold": "90",
+      "old_calc": false,
+      "program": {
+        "ok": false,
+        "ans": "",
+        "src": "large=total/5; blue=large/3; ?total",
+        "err": "nonlinear expression with unresolved variables",
+        "draws": 1,
+        "tok": 17
+      },
+      "projected": {
+        "ok": false,
+        "ans": "",
+        "src": "large=total/5; blue=large/3; ?total",
+        "err": "nonlinear expression with unresolved variables",
+        "draws": 1,
+        "tok": 17
+      },
+      "take_revision": {
+        "ok": true,
+        "ans": "90",
+        "src": "large=total/5; blue=large/3; 6=blue; ?total",
+        "err": "",
+        "draws": 2,
+        "tok": 39
+      },
+      "diag_adaptive": {
+        "ok": true,
+        "ans": "90",
+        "src": "large=total/5; blue=large/3; 6=blue; ?total",
+        "err": "",
+        "draws": 2,
+        "tok": 39
+      },
+      "adaptive": {
+        "ok": true,
+        "ans": "90",
+        "src": "large=total/5; blue=large/3; 6=blue; ?total",
+        "err": "",
+        "draws": 2,
+        "tok": 39
+      }
+    },
+    {
+      "id": "gsm-001164",
+      "gold": "9",
+      "old_calc": true,
+      "program": {
+        "ok": true,
+        "ans": "9",
+        "src": "total=3*12; lamar=5; stacy=2*lamar; charlie=stacy-2; mei=charlie/2; hidden=total - (lamar + stacy + charlie + mei); ?hidden",
+        "err": "",
+        "draws": 1,
+        "tok": 57
+      },
+      "projected": {
+        "ok": true,
+        "ans": "9",
+        "src": "total=3*12; lamar=5; stacy=2*lamar; charlie=stacy-2; mei=charlie/2; hidden=total - (lamar + stacy + charlie + mei); ?hidden",
+        "err": "",
+        "draws": 1,
+        "tok": 57
+      },
+      "take_revision": {
+        "ok": true,
+        "ans": "9",
+        "src": "total=3*12; lamar=5; stacy=2*lamar; charlie=stacy-2; mei=charlie/2; hidden=total - (lamar + stacy + charlie + mei); ?hidden",
+        "err": "",
+        "draws": 1,
+        "tok": 57
+      },
+      "diag_adaptive": {
+        "ok": true,
+        "ans": "9",
+        "src": "total=3*12; lamar=5; stacy=2*lamar; charlie=stacy-2; mei=charlie/2; hidden=total - (lamar + stacy + charlie + mei); ?hidden",
+        "err": "",
+        "draws": 1,
+        "tok": 57
+      },
+      "adaptive": {
+        "ok": true,
+        "ans": "9",
+        "src": "total=3*12; lamar=5; stacy=2*lamar; charlie=stacy-2; mei=charlie/2; hidden=total - (lamar + stacy + charlie + mei); ?hidden",
+        "err": "",
+        "draws": 2,
+        "tok": 114
+      }
+    }
+  ]
+}

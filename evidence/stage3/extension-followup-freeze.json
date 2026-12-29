@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-29T08:07:21.478940+00:00",
+  "plan": "Re-evaluate only the two pilot questions with unsupported operations. Reuse identical model requests. Development only.",
+  "hashes": {
+    "stage3/extension_followup.py": "5fc27f0ff2040c1c301020a54131b541f5f1b1937a8f558ac8cbdb54734aa29b",
+    "stage3/extended_math.py": "8d41ccd03ff03e00ca0a3eb689290b1b5fa2168b651a86a38b025b0e8bcf9811",
+    "evidence/stage3/contest-pilot-analysis.json": "bd50f688ec99794f2d529191f2693d301d65f88fb00734c1eef8d307b89a9239",
+    "evidence/stage3/contest-pilot.jsonl": "e291fc2c6048f94cd9f57f6a7d607bb5fd25b00c718b99cc1bdcc17bf5d5badb"
+  }
+}

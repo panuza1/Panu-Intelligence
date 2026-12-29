@@ -29,3 +29,28 @@ On the preselected six harder items, native mode at 1,024 tokens produced six le
 ## Interactive pilot and calculator extensions
 
 All three methods solved 3/4 previously seen development problems. The direct pass averaged 463.8 generated tokens. The interactive arm averaged 384.0 and the unavailable-tool arm averaged 417.8. This pilot checks the pause, calculation, injection and replay path. Five tool requests included two unsupported commands. They asked for Fibonacci modulo an integer and arithmetic on a quadratic irrational. A separate bounded extension recovered both while preserving the other responses. Independent recurrence and algebra checks covered 1,432 cases. The extension is a capability experiment on recorded requests, with no new estimate of model accuracy. [Pilot](../evidence/stage3/contest-pilot-analysis.json) · [Extension audit](../evidence/stage3/extension-audit.json)
+
+## Calibrated routing and disagreement correction
+
+The held-out router study paired eleven policy outputs on 48 unused GSM8K and 24 fresh constraints. The static policy took direct reasoning for all 48 GSM8K items and DP symbolic reasoning for all 24 fresh items. This perfect separation reflects this particular mixture and the six shared templates. The gates use public text and output features, with prior probabilities fitted to Stage 2A only.
+
+| Method | GSM8K correct / 48 | Fresh correct / 24 | Pooled correct / 72 | Mean generated tokens | Mean generation latency |
+|---|---:|---:|---:|---:|---:|
+| Direct, cap 256 | 38 | 17 | 55 | 128.7 | 2.46 s |
+| Direct, cap 768 | 39 | 18 | 57 | 135.8 | 2.59 s |
+| Vote over three direct draws | 38 | 18 | 56 | 386.1 | 7.24 s |
+| DP symbolic | 36 | 22 | 58 | 136.1 | 2.84 s |
+| Static routing | 38 | 22 | 60 | 123.4 | 2.44 s |
+| Gate at 0.85 | 38 | 22 | 60 | 131.9 | 2.60 s |
+| Gate at 0.88 | 38 | 22 | 60 | 182.7 | 3.67 s |
+| Always both, also gate at 0.94 | 38 | 22 | 60 | 264.8 | 5.30 s |
+| Focused correction | 38 | 22 | 60 | 188.3 | 3.79 s |
+| Third blind draw on disagreement | 39 | 22 | 61 | 204.2 | 4.07 s |
+
+The primary 0.88 gate gained 6.94 percentage points over direct256 (6 wins, 1 loss, 95% item bootstrap 0.0 to 13.89 points, exact p = .125). All gains came from fresh constraints. Against 768-token direct and three-sample voting, the gains were 4.17 and 5.56 points, with exact p = .453 and .219. The static policy was cheaper in realized output and generation latency than all other policies with 60 correct. The third blind draw was the only other pooled Pareto point. These are measured costs on shared draws. Live ordering and prefix reuse may change latency. [Paired and per-suite results](../evidence/stage3/router-analysis.json)
+
+Focused correction ran on eleven disagreements, accepted a supported candidate six times, and changed three wrong answers to right and three right answers to wrong. It had no net benefit over the gate. Against an independent draw at the same requested additional cap, it lost one net item (p = 1.0). The pooled Brier score of the adaptive gate was .095 and its binned absolute calibration error was .103. The 0.50–0.75 confidence group was overconfident. It averaged .711 expected accuracy and achieved 4/11. The 0.95–1.0 group achieved 12/12. These estimates are sample-specific. Agreement was a stronger signal than disagreement confidence.
+
+The initial scoring discarded the symbolic source whenever both branches agreed and the policy selected the prose answer. Retaining an already-computed, answer-consistent representation without adding a draw raised robust representations from 15/24 to 17/24 for the adaptive gate and from 4/24 to 17/24 for always-both. Answer accuracy remained identical. This checks the original case and three private parameter substitutions per item. The 17/24 static result uses the same representation criterion. [Representation ablation](../evidence/stage3/provenance-analysis.json)
+
+There were 411 physical requests, 39,801 generated tokens, and 32,610 newly evaluated input tokens. The ledger charged all prompt tokens and separately recorded prefix reuse. The server elapsed time was 781.9 seconds, with 3,218 MiB peak sampled device memory. The offline audit reproduced 792 decisions. The online-only implementation reproduced 288 route variants and their calls. [Router hardware evidence](../evidence/stage3/router-gpu)

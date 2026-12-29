@@ -1,0 +1,27 @@
+{
+  "n": 24,
+  "extra_draws": 0,
+  "answer_changes": 0,
+  "methods": {
+    "adaptive": {
+      "robust_before": 15,
+      "robust_after": 17,
+      "preserved": 2
+    },
+    "always_both": {
+      "robust_before": 4,
+      "robust_after": 17,
+      "preserved": 16
+    },
+    "focused": {
+      "robust_before": 15,
+      "robust_after": 17,
+      "preserved": 2
+    },
+    "static": {
+      "robust_before": 17,
+      "robust_after": 17,
+      "preserved": 0
+    }
+  }
+}

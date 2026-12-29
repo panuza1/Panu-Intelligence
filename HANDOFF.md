@@ -6,6 +6,8 @@
 
 ## Keep all frozen evidence intact
 
+- Stage 3 routing completed. Static routing reached 60/72 at 123 tokens per item, matching the 0.88 gate at 183. Focused correction had no net gain. The thinking-reserve and contest evaluations are queued. Replay router decisions with `python -m stage3.analyze --only router` and `python -m stage3.online_audit`.
+
 All four campaigns are cryptographically hash-bound and pass offline verification with zero model calls:
 1. **RTX baseline (`evidence/rtx/`)**: `python -m panu.audit`, `python -m panu.transfer replay`, `python -m panu.telemetry` (2,699 calls, 46,325 out tok, peak 2,956 MiB).
 2. **Stage 1 Semantic Translation (`evidence/semantic/`)**: `python -m semantics.measure`, `python -m semantics.account` (1,268 calls, 108,264 out tok, 2,244 verified decisions, peak 3,054 MiB). Do NOT modify files hashed in `base-freeze.json` or `translate-freeze.json`.

@@ -1,0 +1,89 @@
+{
+  "thinking_budget": 768,
+  "comparison": {
+    "methods": {
+      "native1024": {
+        "n": 6,
+        "correct": 0,
+        "accuracy": 0,
+        "output": 1024,
+        "input": 198.33333333333334,
+        "prefill": 195.83333333333334,
+        "seconds": 19.88056448332888,
+        "p95": 21.245423800020944,
+        "calls": 1,
+        "invalid": 6,
+        "truncated": 6,
+        "robust": 0,
+        "routes": {
+          "": 6
+        },
+        "formats": {
+          "missing": 6
+        },
+        "tools": 0,
+        "tool_errors": 0
+      },
+      "reserve1024": {
+        "n": 6,
+        "correct": 1,
+        "accuracy": 0.16666666666666666,
+        "output": 974.8333333333334,
+        "input": 198.33333333333334,
+        "prefill": 195.83333333333334,
+        "seconds": 18.765244349982822,
+        "p95": 20.881623499968555,
+        "calls": 1,
+        "invalid": 4,
+        "truncated": 4,
+        "robust": 0,
+        "routes": {
+          "": 6
+        },
+        "formats": {
+          "boxed": 1,
+          "final": 1,
+          "invalid": 4
+        },
+        "tools": 0,
+        "tool_errors": 0
+      }
+    },
+    "contrasts": {
+      "reserve1024-native1024": {
+        "n": 6,
+        "delta": 0.16666666666666666,
+        "wins": 1,
+        "losses": 0,
+        "bootstrap95": [
+          0.0,
+          0.5
+        ],
+        "mcnemar_exact": 1,
+        "http_s_delta": -1.1153201333460554,
+        "output_delta": -49.166666666666664
+      }
+    },
+    "token_pareto": [
+      "reserve1024"
+    ],
+    "latency_pareto": [
+      "reserve1024"
+    ],
+    "calibration": {}
+  },
+  "hardware": {
+    "calls": 6,
+    "input": 1190,
+    "prefill": 1175,
+    "output": 5849,
+    "rate_median": 52.82123213086294,
+    "http_s": 112.59146609989693,
+    "wall_s": 113.01552349998383,
+    "max_reserved": 1821,
+    "log_sha256": "879ad53fafcf84b6e7a596b4be2cf99c42d3fe36a71e0c244d346f64ec761c18",
+    "peak_MiB": 3218,
+    "peak_C": 87,
+    "samples": 228
+  }
+}

@@ -6,7 +6,7 @@
 
 ## Keep all frozen evidence intact
 
-- Stage 3 routing completed. Static routing reached 60/72 at 123 tokens per item, matching the 0.88 gate at 183. Focused correction had no net gain. The thinking-reserve and contest evaluations are queued. Replay router decisions with `python -m stage3.analyze --only router` and `python -m stage3.online_audit`.
+- Stage 3 routing completed. Static routing reached 60/72 at 123 tokens per item, matching the 0.88 gate at 183. Focused correction had no net gain. The matched-cap thinking reserve produced one correct answer against zero for unrestricted native mode. The contest evaluation is running. Replay with `python -m stage3.analyze --only router`, `python -m stage3.online_audit` and `python -m stage3.reserve replay`.
 
 All four campaigns are cryptographically hash-bound and pass offline verification with zero model calls:
 1. **RTX baseline (`evidence/rtx/`)**: `python -m panu.audit`, `python -m panu.transfer replay`, `python -m panu.telemetry` (2,699 calls, 46,325 out tok, peak 2,956 MiB).

@@ -85,3 +85,5 @@
 - Plateau follow-up restored already-computed symbolic representations on agreed answers. Fresh reusable expressions rose from 15 to 17 of 24 for the adaptive path with the same answers and model calls. The always-both result rose from 4 to 17. The arithmetic extension is queued for an end-to-end two-item development check after contest evaluation.
 
 - Before contest inference, fixed a roots parser edge case for a decimal numerator followed by division. A closed test now checks `roots(1.25/2,0,-5/8)`. Kept the initial source digest in contest-freeze-before-validation.json and recalculated the contest freeze. The original five pilot results and command fingerprints are unchanged.
+
+- Thinking-reserve comparison completed at a matched 1,024-token maximum. With forced end after 768 internal tokens, two of six answers parsed, four truncated, one was correct, and mean latency was 18.8 seconds. Unrestricted native at the same cap returned zero valid finals. Exact paired p = 1.0. The server log confirms the reasoning budget activation and forced end. The 32-item contest test is now running.

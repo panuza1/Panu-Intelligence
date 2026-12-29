@@ -1,0 +1,34 @@
+{
+  "selected": "generic",
+  "history": [
+    {
+      "candidate": "generic",
+      "incumbent": "generic"
+    },
+    {
+      "candidate": "invariants",
+      "incumbent": "generic"
+    },
+    {
+      "candidate": "dependencies",
+      "incumbent": "generic"
+    }
+  ],
+  "records": {
+    "generic": {
+      "correct": 2,
+      "tokens": 4715,
+      "joins": 0
+    },
+    "invariants": {
+      "correct": 2,
+      "tokens": 4735,
+      "joins": 0
+    },
+    "dependencies": {
+      "correct": 2,
+      "tokens": 4759,
+      "joins": 0
+    }
+  }
+}

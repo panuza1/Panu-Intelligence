@@ -1,0 +1,257 @@
+{
+  "metrics": {
+    "methods": {
+      "direct512": {
+        "n": 12,
+        "correct": 0,
+        "generated": 512,
+        "input": 120.08333333333333,
+        "processed": 117.33333333333333,
+        "http_s": 9.582123883325645,
+        "calls": 1,
+        "invalid": 12,
+        "length_stops": 12,
+        "p95": 9.647840399993584,
+        "routes": {
+          "": 12
+        },
+        "operations": {},
+        "deep_joins": 0
+      },
+      "finite512": {
+        "n": 12,
+        "correct": 4,
+        "generated": 77.16666666666667,
+        "input": 249.08333333333334,
+        "processed": 106.83333333333333,
+        "http_s": 1.5106801999888073,
+        "calls": 1,
+        "invalid": 5,
+        "length_stops": 0,
+        "p95": 1.9628198000136763,
+        "routes": {
+          "": 12
+        },
+        "operations": {},
+        "deep_joins": 0
+      }
+    },
+    "contrasts": {
+      "finite512-direct512": {
+        "n": 12,
+        "delta": 0.3333333333333333,
+        "wins": 4,
+        "losses": 0,
+        "bootstrap95": [
+          0.08333333333333333,
+          0.5833333333333334
+        ],
+        "mcnemar_exact": 0.125,
+        "http_s_delta": -8.071443683336838,
+        "output_delta": -434.8333333333333
+      }
+    }
+  },
+  "records": [
+    {
+      "uid": "finite-0-1",
+      "program": "VAR a 0 9; VAR b 0 9; VAR c 0 5; VAR d 0 9; a+b+c+d >=7; a+b+c+d <=23; 10*a + 9*b + 7*c + 3*d >= 36; COUNT",
+      "pruned": {
+        "answer": "5286",
+        "visits": 6647,
+        "removed": 696,
+        "feasible": 5286,
+        "error": ""
+      },
+      "exhaustive": {
+        "answer": "5286",
+        "visits": 6667,
+        "removed": 714,
+        "feasible": 5286,
+        "error": ""
+      }
+    },
+    {
+      "uid": "finite-2-3",
+      "program": "VAR a 1 5; VAR b 1 5; VAR c 1 7; VAR d 1 4; a + b + c + d = 13; 10*a + 12*b + 9*c + 10*d >= 131; 6*a + 9*b + 9*c + 8*d = MIN;",
+      "pruned": {
+        "answer": "",
+        "error": "Invalid aggregate"
+      },
+      "exhaustive": {
+        "answer": "",
+        "error": "Invalid aggregate"
+      }
+    },
+    {
+      "uid": "finite-1-3",
+      "program": "VAR a 0 6; VAR b 4 4; VAR c 5 5; VAR d 5 5; (5*a + 12*b + 4*c + 11*d) % 4 = 3; (5*a + 12*b + 4*c + 11*d) >= 11; a != c; COUNT",
+      "pruned": {
+        "answer": "2",
+        "visits": 11,
+        "removed": 5,
+        "feasible": 2,
+        "error": ""
+      },
+      "exhaustive": {
+        "answer": "2",
+        "visits": 11,
+        "removed": 5,
+        "feasible": 2,
+        "error": ""
+      }
+    },
+    {
+      "uid": "finite-1-0",
+      "program": "VAR a 0 4; VAR b 9 8; VAR c 0 4; VAR d 4 4; (a*10 + b*12 + c*9 + d*7) % 6 = 4; (a + b + c + d) >= 11; a != c; COUNT",
+      "pruned": {
+        "answer": "",
+        "error": "Invalid integer domain"
+      },
+      "exhaustive": {
+        "answer": "",
+        "error": "Invalid integer domain"
+      }
+    },
+    {
+      "uid": "finite-2-2",
+      "program": "VAR a 0 9; VAR b 0 5; VAR c 0 7; VAR d 0 6; a + b + c + d = 17; 4*a + 2*b + 2*c + 3*d >= 45; 3*a + 2*b + 6*c + 6*d = MIN",
+      "pruned": {
+        "answer": "",
+        "error": "Invalid aggregate"
+      },
+      "exhaustive": {
+        "answer": "",
+        "error": "Invalid aggregate"
+      }
+    },
+    {
+      "uid": "finite-1-1",
+      "program": "VAR a 0 8; VAR b 8 8; VAR c 4 4; VAR d 4 4; (3*a + 5*b + 6*c + 6*d) % 5 = 0; (3*a + 5*b + 6*c + 6*d) >= 8; a != c; COUNT",
+      "pruned": {
+        "answer": "0",
+        "visits": 13,
+        "removed": 9,
+        "feasible": 0,
+        "error": ""
+      },
+      "exhaustive": {
+        "answer": "0",
+        "visits": 13,
+        "removed": 9,
+        "feasible": 0,
+        "error": ""
+      }
+    },
+    {
+      "uid": "finite-1-2",
+      "program": "VAR a 0 6; VAR b 5 6; VAR c 0 6; VAR d 0 6; (4*a + 10*b + 10*c + 2*d) % 5 = 2; (a + b + c + d) >= 9; a != c; COUNT",
+      "pruned": {
+        "answer": "116",
+        "visits": 703,
+        "removed": 486,
+        "feasible": 116,
+        "error": ""
+      },
+      "exhaustive": {
+        "answer": "116",
+        "visits": 801,
+        "removed": 570,
+        "feasible": 116,
+        "error": ""
+      }
+    },
+    {
+      "uid": "finite-0-2",
+      "program": "VAR a 0 8; VAR b 0 8; VAR c 0 5; VAR d 0 7; a+b+c+d >= 8; a+b+c+d <= 17; 3*a + 3*b + 2*c + 3*d >= 54; COUNT",
+      "pruned": {
+        "answer": "0",
+        "visits": 2026,
+        "removed": 1800,
+        "feasible": 0,
+        "error": ""
+      },
+      "exhaustive": {
+        "answer": "0",
+        "visits": 4375,
+        "removed": 3888,
+        "feasible": 0,
+        "error": ""
+      }
+    },
+    {
+      "uid": "finite-2-1",
+      "program": "VAR a 0 5; VAR b 0 4; VAR c 0 9; VAR d 0 9; 2*a + 9*b + 7*c + 8*d = 67; 6*a + 6*b + 9*c + 5*d = MIN; a + b + c + d = 11; a <= 5; b <= 4; c <= 9; d <= 9;",
+      "pruned": {
+        "answer": "",
+        "error": "Unsupported expression"
+      },
+      "exhaustive": {
+        "answer": "",
+        "error": "Unsupported expression"
+      }
+    },
+    {
+      "uid": "finite-0-0",
+      "program": "VAR a 0 8; VAR b 0 4; VAR c 0 8; VAR d 0 8; a+b+c+d>=9; a+b+c+d<=17; 3*a + 9*b + 12*c + 9*d >= 60; COUNT",
+      "pruned": {
+        "answer": "2250",
+        "visits": 4002,
+        "removed": 1307,
+        "feasible": 2250,
+        "error": ""
+      },
+      "exhaustive": {
+        "answer": "2250",
+        "visits": 4101,
+        "removed": 1395,
+        "feasible": 2250,
+        "error": ""
+      }
+    },
+    {
+      "uid": "finite-0-3",
+      "program": "VAR a 0 8; VAR b 0 4; VAR c 0 8; VAR d 0 5; a+b+c+d>=12; a+b+c+d<=22; 12*a+6*b+12*c+9*d>=52; COUNT",
+      "pruned": {
+        "answer": "1415",
+        "visits": 2556,
+        "removed": 855,
+        "feasible": 1415,
+        "error": ""
+      },
+      "exhaustive": {
+        "answer": "1415",
+        "visits": 2736,
+        "removed": 1015,
+        "feasible": 1415,
+        "error": ""
+      }
+    },
+    {
+      "uid": "finite-2-0",
+      "program": "VAR a 0 8; VAR b 0 7; VAR c 0 9; VAR d 0 6; a+b+c+d=14; 3*a + 3*b + 8*c + 7*d >= 59; 6*a + 9*b + 3*c + 2*d MIN;",
+      "pruned": {
+        "answer": "",
+        "error": "Invalid aggregate"
+      },
+      "exhaustive": {
+        "answer": "",
+        "error": "Invalid aggregate"
+      }
+    }
+  ],
+  "hardware": {
+    "calls": 24,
+    "input": 4430,
+    "prefill": 2690,
+    "output": 7070,
+    "rate_median": 53.89651966182083,
+    "http_s": 133.11364899977343,
+    "wall_s": 134.16824099997757,
+    "max_reserved": 774,
+    "log_sha256": "5fb74de0fcf24adfe570b5fc3416c099597b88c867f57e5acee64f50e63e10c0",
+    "peak_MiB": 3479,
+    "peak_C": 87,
+    "samples": 268
+  }
+}

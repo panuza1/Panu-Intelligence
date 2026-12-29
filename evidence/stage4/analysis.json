@@ -1,0 +1,1441 @@
+{
+  "hardware": {
+    "stress": {
+      "calls": 2,
+      "input": 13929,
+      "prefill": 13869,
+      "output": 436,
+      "rate_median": 38.11435010271944,
+      "http_s": 21.454310200060718,
+      "wall_s": 21.770715299993753,
+      "max_reserved": 7484,
+      "log_sha256": "34fae008adf0c942cf90df3d0d136f0ac7149c808b66c1a6ae60832dca98cce4",
+      "peak_MiB": 3543,
+      "peak_C": 68,
+      "samples": 48
+    },
+    "native": {
+      "calls": 10,
+      "input": 1109,
+      "prefill": 610,
+      "output": 34183,
+      "rate_median": 50.73682672420784,
+      "http_s": 724.6225964001496,
+      "wall_s": 725.1148382999818,
+      "max_reserved": 6313,
+      "log_sha256": "dc613c72a5d4551179f3a4e4a40e26441f41cf152a21e5128da75a34ebcf0415",
+      "peak_MiB": 3533,
+      "peak_C": 87,
+      "samples": 1426
+    },
+    "dev": {
+      "calls": 23,
+      "input": 3604,
+      "prefill": 3220,
+      "output": 13940,
+      "rate_median": 54.05566111424935,
+      "http_s": 272.22687699989183,
+      "wall_s": 273.16790500003844,
+      "max_reserved": 2132,
+      "log_sha256": "2a4a16c1e8ac9804177be31d63af4f2adc1b87e71f968843e5a0f9e94486686f",
+      "peak_MiB": 3479,
+      "peak_C": 87,
+      "samples": 541
+    },
+    "refined-dev": {
+      "calls": 31,
+      "input": 8844,
+      "prefill": 5662,
+      "output": 4476,
+      "rate_median": 54.03083914049404,
+      "http_s": 87.37306719989283,
+      "wall_s": 88.34627909999108,
+      "max_reserved": 2051,
+      "log_sha256": "99db0125c049e85dd64231c582f2873ec6e0ee7c419d65efc30f1c24af5a84cd",
+      "peak_MiB": 3481,
+      "peak_C": 87,
+      "samples": 178
+    },
+    "test": {
+      "calls": 209,
+      "input": 44114,
+      "prefill": 21636,
+      "output": 98812,
+      "rate_median": 53.46669081051032,
+      "http_s": 1894.0430005000671,
+      "wall_s": 1900.5635909000412,
+      "max_reserved": 2374,
+      "log_sha256": "58be074e5514940e25f0c78b1563e08a8a420576b9a0b456ea891e93c8bfe295",
+      "peak_MiB": 3468,
+      "peak_C": 87,
+      "samples": 3727
+    }
+  },
+  "suites": {
+    "stress": {
+      "methods": {
+        "direct_long_input": {
+          "n": 2,
+          "correct": 0,
+          "generated": 218,
+          "input": 6964.5,
+          "processed": 6934.5,
+          "http_s": 10.727155100030359,
+          "calls": 1,
+          "invalid": 0,
+          "length_stops": 0,
+          "p95": 11.109579000039957,
+          "routes": {
+            "": 2
+          },
+          "operations": {},
+          "deep_joins": 0
+        }
+      },
+      "contrasts": {}
+    },
+    "native": {
+      "methods": {
+        "native2048": {
+          "n": 6,
+          "correct": 1,
+          "generated": 1780.3333333333333,
+          "input": 103.5,
+          "processed": 101,
+          "http_s": 34.76467956667572,
+          "calls": 1,
+          "invalid": 5,
+          "length_stops": 5,
+          "p95": 40.897429000004195,
+          "routes": {
+            "": 6
+          },
+          "operations": {},
+          "deep_joins": 0
+        },
+        "native6144": {
+          "n": 4,
+          "correct": 1,
+          "generated": 5875.25,
+          "input": 122,
+          "processed": 1,
+          "http_s": 129.00862975002383,
+          "calls": 1,
+          "invalid": 3,
+          "length_stops": 3,
+          "p95": 136.84360430005472,
+          "routes": {
+            "": 4
+          },
+          "operations": {},
+          "deep_joins": 0
+        }
+      },
+      "contrasts": {
+        "native6144-native2048": {
+          "n": 4,
+          "delta": 0.25,
+          "wins": 1,
+          "losses": 0,
+          "bootstrap95": [
+            0.0,
+            0.75
+          ],
+          "mcnemar_exact": 1,
+          "http_s_delta": 88.93432697500975,
+          "output_delta": 3827.25
+        }
+      }
+    },
+    "dev": {
+      "methods": {
+        "generic": {
+          "n": 4,
+          "correct": 2,
+          "generated": 1178.75,
+          "input": 277,
+          "processed": 271.75,
+          "http_s": 22.971625149977626,
+          "calls": 2,
+          "invalid": 2,
+          "length_stops": 2,
+          "p95": 40.28399219998391,
+          "routes": {
+            "fallback": 4
+          },
+          "operations": {
+            "split": 4,
+            "reject_plan": 4,
+            "fallback": 4
+          },
+          "deep_joins": 0
+        },
+        "invariants": {
+          "n": 4,
+          "correct": 2,
+          "generated": 1183.75,
+          "input": 332,
+          "processed": 278.75,
+          "http_s": 23.103975699996226,
+          "calls": 2,
+          "invalid": 2,
+          "length_stops": 2,
+          "p95": 40.34776410006452,
+          "routes": {
+            "fallback": 4
+          },
+          "operations": {
+            "split": 4,
+            "reject_plan": 4,
+            "fallback": 4
+          },
+          "deep_joins": 0
+        },
+        "dependencies": {
+          "n": 4,
+          "correct": 2,
+          "generated": 1189.75,
+          "input": 313,
+          "processed": 274.75,
+          "http_s": 23.227638724987628,
+          "calls": 2,
+          "invalid": 2,
+          "length_stops": 2,
+          "p95": 40.321577599970624,
+          "routes": {
+            "fallback": 4
+          },
+          "operations": {
+            "split": 4,
+            "reject_plan": 4,
+            "fallback": 4
+          },
+          "deep_joins": 0
+        }
+      },
+      "contrasts": {}
+    },
+    "refined-dev": {
+      "methods": {
+        "generic": {
+          "n": 4,
+          "correct": 1,
+          "generated": 706.75,
+          "input": 1184.5,
+          "processed": 804,
+          "http_s": 13.747281899966765,
+          "calls": 4.75,
+          "invalid": 1,
+          "length_stops": 4,
+          "p95": 39.72293009998975,
+          "routes": {
+            "joined": 2,
+            "fallback": 2
+          },
+          "operations": {
+            "split": 6,
+            "leaf": 6,
+            "join": 4,
+            "split-retry": 4,
+            "reject_plan": 2,
+            "fallback": 2,
+            "backtrack": 1,
+            "reject_cycle": 1
+          },
+          "deep_joins": 0
+        },
+        "invariants": {
+          "n": 4,
+          "correct": 1,
+          "generated": 708.25,
+          "input": 1322,
+          "processed": 847.5,
+          "http_s": 13.775537699999404,
+          "calls": 4.75,
+          "invalid": 1,
+          "length_stops": 4,
+          "p95": 39.61940730002243,
+          "routes": {
+            "joined": 2,
+            "fallback": 2
+          },
+          "operations": {
+            "split": 6,
+            "leaf": 6,
+            "join": 3,
+            "split-retry": 4,
+            "reject_plan": 3,
+            "fallback": 2,
+            "backtrack": 1
+          },
+          "deep_joins": 0
+        }
+      },
+      "contrasts": {}
+    },
+    "test": {
+      "methods": {
+        "direct2048": {
+          "n": 20,
+          "correct": 8,
+          "generated": 1098.4,
+          "input": 122.1,
+          "processed": 15.6,
+          "http_s": 21.251508044998626,
+          "calls": 1,
+          "invalid": 5,
+          "length_stops": 5,
+          "p95": 40.41951749997679,
+          "routes": {
+            "direct": 20
+          },
+          "operations": {},
+          "deep_joins": 0
+        },
+        "sc3": {
+          "n": 20,
+          "correct": 5,
+          "generated": 1780.9,
+          "input": 366.3,
+          "processed": 72.1,
+          "http_s": 33.51963760999788,
+          "calls": 3,
+          "invalid": 9,
+          "length_stops": 37,
+          "p95": 38.67512400000123,
+          "routes": {
+            "vote": 20
+          },
+          "operations": {},
+          "deep_joins": 0
+        },
+        "graph": {
+          "n": 20,
+          "correct": 4,
+          "generated": 1288.9,
+          "input": 1622.2,
+          "processed": 1001.25,
+          "http_s": 25.012743365005008,
+          "calls": 5.85,
+          "invalid": 8,
+          "length_stops": 34,
+          "p95": 40.34867839992512,
+          "routes": {
+            "fallback": 16,
+            "joined": 4
+          },
+          "operations": {
+            "split": 34,
+            "split-retry": 22,
+            "leaf": 34,
+            "reject_plan": 17,
+            "backtrack": 11,
+            "join": 20,
+            "fallback": 16,
+            "reject_cycle": 1,
+            "reuse": 1
+          },
+          "deep_joins": 3
+        },
+        "flat": {
+          "n": 20,
+          "correct": 6,
+          "generated": 1088.25,
+          "input": 609.55,
+          "processed": 461.75,
+          "http_s": 21.129434865005898,
+          "calls": 2.6,
+          "invalid": 5,
+          "length_stops": 7,
+          "p95": 40.44949959998485,
+          "routes": {
+            "fallback": 18,
+            "joined": 2
+          },
+          "operations": {
+            "split": 20,
+            "reject_plan": 13,
+            "fallback": 18,
+            "leaf": 14,
+            "join": 7
+          },
+          "deep_joins": 0
+        },
+        "zero_memory": {
+          "n": 6,
+          "correct": 1,
+          "generated": 1295.6666666666667,
+          "input": 1697.3333333333333,
+          "processed": 1105.8333333333333,
+          "http_s": 25.054470650017418,
+          "calls": 6.333333333333333,
+          "invalid": 2,
+          "length_stops": 13,
+          "p95": 39.47916149988305,
+          "routes": {
+            "fallback": 5,
+            "joined": 1
+          },
+          "operations": {
+            "split": 11,
+            "split-retry": 9,
+            "leaf": 9,
+            "reject_plan": 7,
+            "backtrack": 4,
+            "join": 5,
+            "fallback": 5,
+            "reject_cycle": 1
+          },
+          "deep_joins": 0
+        },
+        "full_context": {
+          "n": 6,
+          "correct": 1,
+          "generated": 1295.6666666666667,
+          "input": 1697.3333333333333,
+          "processed": 1105.8333333333333,
+          "http_s": 25.054470650017418,
+          "calls": 6.333333333333333,
+          "invalid": 2,
+          "length_stops": 13,
+          "p95": 39.47916149988305,
+          "routes": {
+            "fallback": 5,
+            "joined": 1
+          },
+          "operations": {
+            "split": 11,
+            "split-retry": 9,
+            "leaf": 9,
+            "reject_plan": 7,
+            "backtrack": 4,
+            "join": 5,
+            "fallback": 5,
+            "reject_cycle": 1
+          },
+          "deep_joins": 0
+        }
+      },
+      "contrasts": {
+        "graph-direct2048": {
+          "n": 20,
+          "delta": -0.2,
+          "wins": 0,
+          "losses": 4,
+          "bootstrap95": [
+            -0.4,
+            -0.05
+          ],
+          "mcnemar_exact": 0.125,
+          "http_s_delta": 3.7612353200063806,
+          "output_delta": 190.5
+        },
+        "graph-sc3": {
+          "n": 20,
+          "delta": -0.05,
+          "wins": 0,
+          "losses": 1,
+          "bootstrap95": [
+            -0.15,
+            0.0
+          ],
+          "mcnemar_exact": 1,
+          "http_s_delta": -8.506894244992873,
+          "output_delta": -492
+        },
+        "graph-flat": {
+          "n": 20,
+          "delta": -0.1,
+          "wins": 0,
+          "losses": 2,
+          "bootstrap95": [
+            -0.25,
+            0.0
+          ],
+          "mcnemar_exact": 0.5,
+          "http_s_delta": 3.8833084999991114,
+          "output_delta": 200.65
+        },
+        "graph-zero_memory": {
+          "n": 6,
+          "delta": 0,
+          "wins": 0,
+          "losses": 0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "mcnemar_exact": 1,
+          "http_s_delta": 0.0,
+          "output_delta": 0
+        },
+        "graph-full_context": {
+          "n": 6,
+          "delta": 0,
+          "wins": 0,
+          "losses": 0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "mcnemar_exact": 1,
+          "http_s_delta": 0.0,
+          "output_delta": 0
+        }
+      }
+    }
+  },
+  "by_stratum": {
+    "aime": {
+      "methods": {
+        "direct2048": {
+          "n": 8,
+          "correct": 1,
+          "generated": 1337.125,
+          "input": 150.125,
+          "processed": 8.875,
+          "http_s": 26.03828663751483,
+          "calls": 1,
+          "invalid": 3,
+          "length_stops": 3,
+          "p95": 40.52180539997062,
+          "routes": {
+            "direct": 8
+          },
+          "operations": {},
+          "deep_joins": 0
+        },
+        "sc3": {
+          "n": 8,
+          "correct": 1,
+          "generated": 1982.375,
+          "input": 450.375,
+          "processed": 101.5,
+          "http_s": 37.38061595000181,
+          "calls": 3,
+          "invalid": 5,
+          "length_stops": 19,
+          "p95": 38.802586899953894,
+          "routes": {
+            "vote": 8
+          },
+          "operations": {},
+          "deep_joins": 0
+        },
+        "graph": {
+          "n": 8,
+          "correct": 0,
+          "generated": 1574.625,
+          "input": 2026,
+          "processed": 1201.375,
+          "http_s": 30.568722687523405,
+          "calls": 6.75,
+          "invalid": 5,
+          "length_stops": 21,
+          "p95": 40.34867839992512,
+          "routes": {
+            "fallback": 6,
+            "joined": 2
+          },
+          "operations": {
+            "split": 15,
+            "split-retry": 9,
+            "leaf": 18,
+            "reject_plan": 6,
+            "backtrack": 6,
+            "join": 11,
+            "fallback": 6
+          },
+          "deep_joins": 1
+        },
+        "flat": {
+          "n": 8,
+          "correct": 0,
+          "generated": 1288,
+          "input": 741.625,
+          "processed": 537.625,
+          "http_s": 25.16998683749989,
+          "calls": 2.75,
+          "invalid": 2,
+          "length_stops": 5,
+          "p95": 40.44949959998485,
+          "routes": {
+            "fallback": 6,
+            "joined": 2
+          },
+          "operations": {
+            "split": 8,
+            "reject_plan": 4,
+            "fallback": 6,
+            "leaf": 8,
+            "join": 4
+          },
+          "deep_joins": 0
+        },
+        "zero_memory": {
+          "n": 2,
+          "correct": 0,
+          "generated": 1096.5,
+          "input": 1888,
+          "processed": 1249.5,
+          "http_s": 21.36126945007709,
+          "calls": 6.5,
+          "invalid": 0,
+          "length_stops": 3,
+          "p95": 35.53267320012674,
+          "routes": {
+            "fallback": 1,
+            "joined": 1
+          },
+          "operations": {
+            "split": 4,
+            "split-retry": 3,
+            "leaf": 4,
+            "reject_plan": 2,
+            "backtrack": 1,
+            "join": 2,
+            "fallback": 1
+          },
+          "deep_joins": 0
+        },
+        "full_context": {
+          "n": 2,
+          "correct": 0,
+          "generated": 1096.5,
+          "input": 1888,
+          "processed": 1249.5,
+          "http_s": 21.36126945007709,
+          "calls": 6.5,
+          "invalid": 0,
+          "length_stops": 3,
+          "p95": 35.53267320012674,
+          "routes": {
+            "fallback": 1,
+            "joined": 1
+          },
+          "operations": {
+            "split": 4,
+            "split-retry": 3,
+            "leaf": 4,
+            "reject_plan": 2,
+            "backtrack": 1,
+            "join": 2,
+            "fallback": 1
+          },
+          "deep_joins": 0
+        }
+      },
+      "contrasts": {
+        "graph-direct2048": {
+          "n": 8,
+          "delta": -0.125,
+          "wins": 0,
+          "losses": 1,
+          "bootstrap95": [
+            -0.375,
+            0.0
+          ],
+          "mcnemar_exact": 1,
+          "http_s_delta": 4.530436050008575,
+          "output_delta": 237.5
+        },
+        "graph-sc3": {
+          "n": 8,
+          "delta": -0.125,
+          "wins": 0,
+          "losses": 1,
+          "bootstrap95": [
+            -0.375,
+            0.0
+          ],
+          "mcnemar_exact": 1,
+          "http_s_delta": -6.8118932624784065,
+          "output_delta": -407.75
+        },
+        "graph-flat": {
+          "n": 8,
+          "delta": 0,
+          "wins": 0,
+          "losses": 0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "mcnemar_exact": 1,
+          "http_s_delta": 5.398735850023513,
+          "output_delta": 286.625
+        },
+        "graph-zero_memory": {
+          "n": 2,
+          "delta": 0,
+          "wins": 0,
+          "losses": 0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "mcnemar_exact": 1,
+          "http_s_delta": 0.0,
+          "output_delta": 0
+        },
+        "graph-full_context": {
+          "n": 2,
+          "delta": 0,
+          "wins": 0,
+          "losses": 0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "mcnemar_exact": 1,
+          "http_s_delta": 0.0,
+          "output_delta": 0
+        }
+      }
+    },
+    "math4": {
+      "methods": {
+        "direct2048": {
+          "n": 6,
+          "correct": 4,
+          "generated": 751.6666666666666,
+          "input": 104,
+          "processed": 39.166666666666664,
+          "http_s": 14.476596100003613,
+          "calls": 1,
+          "invalid": 1,
+          "length_stops": 1,
+          "p95": 40.41951749997679,
+          "routes": {
+            "direct": 6
+          },
+          "operations": {},
+          "deep_joins": 0
+        },
+        "sc3": {
+          "n": 6,
+          "correct": 2,
+          "generated": 1364.8333333333333,
+          "input": 312,
+          "processed": 57.666666666666664,
+          "http_s": 25.65588754999529,
+          "calls": 3,
+          "invalid": 1,
+          "length_stops": 5,
+          "p95": 38.66325029998552,
+          "routes": {
+            "vote": 6
+          },
+          "operations": {},
+          "deep_joins": 0
+        },
+        "graph": {
+          "n": 6,
+          "correct": 2,
+          "generated": 1109.1666666666667,
+          "input": 1338.1666666666667,
+          "processed": 812,
+          "http_s": 21.599178999992244,
+          "calls": 5,
+          "invalid": 2,
+          "length_stops": 7,
+          "p95": 40.72440489992732,
+          "routes": {
+            "fallback": 5,
+            "joined": 1
+          },
+          "operations": {
+            "split": 9,
+            "split-retry": 8,
+            "leaf": 6,
+            "reject_plan": 6,
+            "backtrack": 2,
+            "join": 3,
+            "fallback": 5
+          },
+          "deep_joins": 0
+        },
+        "flat": {
+          "n": 6,
+          "correct": 3,
+          "generated": 897.5,
+          "input": 495.6666666666667,
+          "processed": 387,
+          "http_s": 17.458928566668572,
+          "calls": 2.3333333333333335,
+          "invalid": 1,
+          "length_stops": 2,
+          "p95": 40.551197699969634,
+          "routes": {
+            "fallback": 6
+          },
+          "operations": {
+            "split": 6,
+            "reject_plan": 5,
+            "fallback": 6,
+            "leaf": 2,
+            "join": 1
+          },
+          "deep_joins": 0
+        },
+        "zero_memory": {
+          "n": 2,
+          "correct": 1,
+          "generated": 1118.5,
+          "input": 1724,
+          "processed": 1023.5,
+          "http_s": 21.566371650027577,
+          "calls": 6.5,
+          "invalid": 1,
+          "length_stops": 4,
+          "p95": 39.40514200000325,
+          "routes": {
+            "fallback": 2
+          },
+          "operations": {
+            "split": 4,
+            "split-retry": 4,
+            "leaf": 2,
+            "reject_plan": 3,
+            "backtrack": 1,
+            "join": 1,
+            "fallback": 2
+          },
+          "deep_joins": 0
+        },
+        "full_context": {
+          "n": 2,
+          "correct": 1,
+          "generated": 1118.5,
+          "input": 1724,
+          "processed": 1023.5,
+          "http_s": 21.566371650027577,
+          "calls": 6.5,
+          "invalid": 1,
+          "length_stops": 4,
+          "p95": 39.40514200000325,
+          "routes": {
+            "fallback": 2
+          },
+          "operations": {
+            "split": 4,
+            "split-retry": 4,
+            "leaf": 2,
+            "reject_plan": 3,
+            "backtrack": 1,
+            "join": 1,
+            "fallback": 2
+          },
+          "deep_joins": 0
+        }
+      },
+      "contrasts": {
+        "graph-direct2048": {
+          "n": 6,
+          "delta": -0.3333333333333333,
+          "wins": 0,
+          "losses": 2,
+          "bootstrap95": [
+            -0.6666666666666666,
+            0.0
+          ],
+          "mcnemar_exact": 0.5,
+          "http_s_delta": 7.122582899988629,
+          "output_delta": 357.5
+        },
+        "graph-sc3": {
+          "n": 6,
+          "delta": 0,
+          "wins": 0,
+          "losses": 0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "mcnemar_exact": 1,
+          "http_s_delta": -4.056708550003047,
+          "output_delta": -255.66666666666666
+        },
+        "graph-flat": {
+          "n": 6,
+          "delta": -0.16666666666666666,
+          "wins": 0,
+          "losses": 1,
+          "bootstrap95": [
+            -0.5,
+            0.0
+          ],
+          "mcnemar_exact": 1,
+          "http_s_delta": 4.140250433323672,
+          "output_delta": 211.66666666666666
+        },
+        "graph-zero_memory": {
+          "n": 2,
+          "delta": 0,
+          "wins": 0,
+          "losses": 0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "mcnemar_exact": 1,
+          "http_s_delta": 0.0,
+          "output_delta": 0
+        },
+        "graph-full_context": {
+          "n": 2,
+          "delta": 0,
+          "wins": 0,
+          "losses": 0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "mcnemar_exact": 1,
+          "http_s_delta": 0.0,
+          "output_delta": 0
+        }
+      }
+    },
+    "math5": {
+      "methods": {
+        "direct2048": {
+          "n": 6,
+          "correct": 3,
+          "generated": 1126.8333333333333,
+          "input": 102.83333333333333,
+          "processed": 1,
+          "http_s": 21.64404853330537,
+          "calls": 1,
+          "invalid": 1,
+          "length_stops": 1,
+          "p95": 40.34920489997603,
+          "routes": {
+            "direct": 6
+          },
+          "operations": {},
+          "deep_joins": 0
+        },
+        "sc3": {
+          "n": 6,
+          "correct": 2,
+          "generated": 1928.3333333333333,
+          "input": 308.5,
+          "processed": 47.333333333333336,
+          "http_s": 36.23541654999523,
+          "calls": 3,
+          "invalid": 3,
+          "length_stops": 13,
+          "p95": 38.67512400000123,
+          "routes": {
+            "vote": 6
+          },
+          "operations": {},
+          "deep_joins": 0
+        },
+        "graph": {
+          "n": 6,
+          "correct": 2,
+          "generated": 1087.6666666666667,
+          "input": 1367.8333333333333,
+          "processed": 923.6666666666666,
+          "http_s": 21.018335299993243,
+          "calls": 5.5,
+          "invalid": 1,
+          "length_stops": 6,
+          "p95": 39.47916149988305,
+          "routes": {
+            "fallback": 5,
+            "joined": 1
+          },
+          "operations": {
+            "split": 10,
+            "split-retry": 5,
+            "leaf": 10,
+            "reject_cycle": 1,
+            "backtrack": 3,
+            "join": 6,
+            "reject_plan": 5,
+            "fallback": 5,
+            "reuse": 1
+          },
+          "deep_joins": 2
+        },
+        "flat": {
+          "n": 6,
+          "correct": 3,
+          "generated": 1012.6666666666666,
+          "input": 547.3333333333334,
+          "processed": 435.3333333333333,
+          "http_s": 19.412538533351228,
+          "calls": 2.6666666666666665,
+          "invalid": 2,
+          "length_stops": 0,
+          "p95": 25.646624200046062,
+          "routes": {
+            "fallback": 6
+          },
+          "operations": {
+            "split": 6,
+            "reject_plan": 4,
+            "fallback": 6,
+            "leaf": 4,
+            "join": 2
+          },
+          "deep_joins": 0
+        },
+        "zero_memory": {
+          "n": 2,
+          "correct": 0,
+          "generated": 1672,
+          "input": 1480,
+          "processed": 1044.5,
+          "http_s": 32.235770849947585,
+          "calls": 6,
+          "invalid": 1,
+          "length_stops": 6,
+          "p95": 39.47916149988305,
+          "routes": {
+            "fallback": 2
+          },
+          "operations": {
+            "split": 3,
+            "split-retry": 2,
+            "leaf": 3,
+            "reject_cycle": 1,
+            "backtrack": 2,
+            "join": 2,
+            "reject_plan": 2,
+            "fallback": 2
+          },
+          "deep_joins": 0
+        },
+        "full_context": {
+          "n": 2,
+          "correct": 0,
+          "generated": 1672,
+          "input": 1480,
+          "processed": 1044.5,
+          "http_s": 32.235770849947585,
+          "calls": 6,
+          "invalid": 1,
+          "length_stops": 6,
+          "p95": 39.47916149988305,
+          "routes": {
+            "fallback": 2
+          },
+          "operations": {
+            "split": 3,
+            "split-retry": 2,
+            "leaf": 3,
+            "reject_cycle": 1,
+            "backtrack": 2,
+            "join": 2,
+            "reject_plan": 2,
+            "fallback": 2
+          },
+          "deep_joins": 0
+        }
+      },
+      "contrasts": {
+        "graph-direct2048": {
+          "n": 6,
+          "delta": -0.16666666666666666,
+          "wins": 0,
+          "losses": 1,
+          "bootstrap95": [
+            -0.5,
+            0.0
+          ],
+          "mcnemar_exact": 1,
+          "http_s_delta": -0.6257132333121262,
+          "output_delta": -39.166666666666664
+        },
+        "graph-sc3": {
+          "n": 6,
+          "delta": 0,
+          "wins": 0,
+          "losses": 0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "mcnemar_exact": 1,
+          "http_s_delta": -15.217081250001987,
+          "output_delta": -840.6666666666666
+        },
+        "graph-flat": {
+          "n": 6,
+          "delta": -0.16666666666666666,
+          "wins": 0,
+          "losses": 1,
+          "bootstrap95": [
+            -0.5,
+            0.0
+          ],
+          "mcnemar_exact": 1,
+          "http_s_delta": 1.6057967666420154,
+          "output_delta": 75
+        },
+        "graph-zero_memory": {
+          "n": 2,
+          "delta": 0,
+          "wins": 0,
+          "losses": 0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "mcnemar_exact": 1,
+          "http_s_delta": 0.0,
+          "output_delta": 0
+        },
+        "graph-full_context": {
+          "n": 2,
+          "delta": 0,
+          "wins": 0,
+          "losses": 0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "mcnemar_exact": 1,
+          "http_s_delta": 0.0,
+          "output_delta": 0
+        }
+      }
+    }
+  },
+  "paired_audit": {
+    "methods": {
+      "native2048": {
+        "n": 6,
+        "correct": 1,
+        "generated": 1780.3333333333333,
+        "input": 103.5,
+        "processed": 101,
+        "http_s": 34.76467956667572,
+        "calls": 1,
+        "invalid": 5,
+        "length_stops": 5,
+        "p95": 40.897429000004195,
+        "routes": {
+          "": 6
+        },
+        "operations": {},
+        "deep_joins": 0
+      },
+      "native6144": {
+        "n": 4,
+        "correct": 1,
+        "generated": 5875.25,
+        "input": 122,
+        "processed": 1,
+        "http_s": 129.00862975002383,
+        "calls": 1,
+        "invalid": 3,
+        "length_stops": 3,
+        "p95": 136.84360430005472,
+        "routes": {
+          "": 4
+        },
+        "operations": {},
+        "deep_joins": 0
+      },
+      "direct2048": {
+        "n": 6,
+        "correct": 1,
+        "generated": 1163.1666666666667,
+        "input": 108.5,
+        "processed": 26,
+        "http_s": 22.635858699989814,
+        "calls": 1,
+        "invalid": 2,
+        "length_stops": 2,
+        "p95": 40.52180539997062,
+        "routes": {
+          "direct": 6
+        },
+        "operations": {},
+        "deep_joins": 0
+      },
+      "sc3": {
+        "n": 6,
+        "correct": 1,
+        "generated": 1662.5,
+        "input": 325.5,
+        "processed": 94.5,
+        "http_s": 31.283047316644417,
+        "calls": 3,
+        "invalid": 3,
+        "length_stops": 11,
+        "p95": 38.802586899953894,
+        "routes": {
+          "vote": 6
+        },
+        "operations": {},
+        "deep_joins": 0
+      },
+      "graph": {
+        "n": 6,
+        "correct": 1,
+        "generated": 1295.6666666666667,
+        "input": 1697.3333333333333,
+        "processed": 1105.8333333333333,
+        "http_s": 25.054470650017418,
+        "calls": 6.333333333333333,
+        "invalid": 2,
+        "length_stops": 13,
+        "p95": 39.47916149988305,
+        "routes": {
+          "fallback": 5,
+          "joined": 1
+        },
+        "operations": {
+          "split": 11,
+          "split-retry": 9,
+          "leaf": 9,
+          "reject_plan": 7,
+          "backtrack": 4,
+          "join": 5,
+          "fallback": 5,
+          "reject_cycle": 1
+        },
+        "deep_joins": 0
+      },
+      "flat": {
+        "n": 6,
+        "correct": 2,
+        "generated": 826.3333333333334,
+        "input": 489,
+        "processed": 380.6666666666667,
+        "http_s": 16.045947200017206,
+        "calls": 2.1666666666666665,
+        "invalid": 1,
+        "length_stops": 0,
+        "p95": 28.220566599979065,
+        "routes": {
+          "fallback": 5,
+          "joined": 1
+        },
+        "operations": {
+          "split": 6,
+          "reject_plan": 5,
+          "fallback": 5,
+          "leaf": 2,
+          "join": 1
+        },
+        "deep_joins": 0
+      },
+      "zero_memory": {
+        "n": 6,
+        "correct": 1,
+        "generated": 1295.6666666666667,
+        "input": 1697.3333333333333,
+        "processed": 1105.8333333333333,
+        "http_s": 25.054470650017418,
+        "calls": 6.333333333333333,
+        "invalid": 2,
+        "length_stops": 13,
+        "p95": 39.47916149988305,
+        "routes": {
+          "fallback": 5,
+          "joined": 1
+        },
+        "operations": {
+          "split": 11,
+          "split-retry": 9,
+          "leaf": 9,
+          "reject_plan": 7,
+          "backtrack": 4,
+          "join": 5,
+          "fallback": 5,
+          "reject_cycle": 1
+        },
+        "deep_joins": 0
+      },
+      "full_context": {
+        "n": 6,
+        "correct": 1,
+        "generated": 1295.6666666666667,
+        "input": 1697.3333333333333,
+        "processed": 1105.8333333333333,
+        "http_s": 25.054470650017418,
+        "calls": 6.333333333333333,
+        "invalid": 2,
+        "length_stops": 13,
+        "p95": 39.47916149988305,
+        "routes": {
+          "fallback": 5,
+          "joined": 1
+        },
+        "operations": {
+          "split": 11,
+          "split-retry": 9,
+          "leaf": 9,
+          "reject_plan": 7,
+          "backtrack": 4,
+          "join": 5,
+          "fallback": 5,
+          "reject_cycle": 1
+        },
+        "deep_joins": 0
+      }
+    },
+    "contrasts": {
+      "graph-direct2048": {
+        "n": 6,
+        "delta": 0,
+        "wins": 0,
+        "losses": 0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "mcnemar_exact": 1,
+        "http_s_delta": 2.4186119500276013,
+        "output_delta": 132.5
+      },
+      "graph-sc3": {
+        "n": 6,
+        "delta": 0,
+        "wins": 0,
+        "losses": 0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "mcnemar_exact": 1,
+        "http_s_delta": -6.228576666627002,
+        "output_delta": -366.8333333333333
+      },
+      "graph-flat": {
+        "n": 6,
+        "delta": -0.16666666666666666,
+        "wins": 0,
+        "losses": 1,
+        "bootstrap95": [
+          -0.5,
+          0.0
+        ],
+        "mcnemar_exact": 1,
+        "http_s_delta": 9.008523450000212,
+        "output_delta": 469.3333333333333
+      },
+      "graph-zero_memory": {
+        "n": 6,
+        "delta": 0,
+        "wins": 0,
+        "losses": 0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "mcnemar_exact": 1,
+        "http_s_delta": 0.0,
+        "output_delta": 0
+      },
+      "graph-full_context": {
+        "n": 6,
+        "delta": 0,
+        "wins": 0,
+        "losses": 0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "mcnemar_exact": 1,
+        "http_s_delta": 0.0,
+        "output_delta": 0
+      },
+      "native2048-direct2048": {
+        "n": 6,
+        "delta": 0,
+        "wins": 0,
+        "losses": 0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "mcnemar_exact": 1,
+        "http_s_delta": 12.128820866685905,
+        "output_delta": 617.1666666666666
+      },
+      "native6144-native2048": {
+        "n": 4,
+        "delta": 0.25,
+        "wins": 1,
+        "losses": 0,
+        "bootstrap95": [
+          0.0,
+          0.75
+        ],
+        "mcnemar_exact": 1,
+        "http_s_delta": 88.93432697500975,
+        "output_delta": 3827.25
+      },
+      "native6144-direct2048": {
+        "n": 4,
+        "delta": 0.25,
+        "wins": 1,
+        "losses": 0,
+        "bootstrap95": [
+          0.0,
+          0.75
+        ],
+        "mcnemar_exact": 1,
+        "http_s_delta": 101.87465347502439,
+        "output_delta": 4486.75
+      }
+    }
+  },
+  "first_strategy": {
+    "selected": "generic",
+    "history": [
+      {
+        "candidate": "generic",
+        "incumbent": "generic"
+      },
+      {
+        "candidate": "invariants",
+        "incumbent": "generic"
+      },
+      {
+        "candidate": "dependencies",
+        "incumbent": "generic"
+      }
+    ],
+    "records": {
+      "generic": {
+        "correct": 2,
+        "tokens": 4715,
+        "joins": 0
+      },
+      "invariants": {
+        "correct": 2,
+        "tokens": 4735,
+        "joins": 0
+      },
+      "dependencies": {
+        "correct": 2,
+        "tokens": 4759,
+        "joins": 0
+      }
+    }
+  },
+  "strategy": {
+    "selected": "generic",
+    "development": {
+      "generic": {
+        "correct": 1,
+        "joins": 2,
+        "output": 2827
+      },
+      "invariants": {
+        "correct": 1,
+        "joins": 2,
+        "output": 2833
+      }
+    }
+  }
+}

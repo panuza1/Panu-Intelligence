@@ -56,3 +56,25 @@ The initial scoring discarded the symbolic source whenever both branches agreed 
 There were 411 physical requests, 39,801 generated tokens, and 32,610 newly evaluated input tokens. The ledger charged all prompt tokens and separately recorded prefix reuse. The server elapsed time was 781.9 seconds, with 3,218 MiB peak sampled device memory. The offline audit reproduced 792 decisions. The online-only implementation reproduced 288 route variants and their calls. [Router hardware evidence](../evidence/stage3/router-gpu)
 
 The matched-budget follow-up forced the native-thinking close after 768 internal tokens. At the same 1,024 total cap, it produced two parseable answers and solved 1/6. Four still truncated. Mean generated tokens were 974.8 and mean latency was 18.8 seconds. The difference from unrestricted native thinking at the same cap was one win, zero losses and exact p = 1.0. The pinned server logged activation and forced reasoning close. This test supports the possibility of reducing missing answers, with little evidence about accuracy at this sample size. [Thinking-reserve comparison](../evidence/stage3/reserve-analysis.json)
+
+## Held-out interactive reasoning on contest math
+
+The primary test paired three methods on 20 unused level-4/5 integer or rational MATH-500 questions and 12 text-only AIME 2025 questions. Each method had a total cap of 1,024 generated tokens. The tool and unavailable-tool arms shared their first responses. The calculator processed an intermediate command as it was produced and returned a result in a follow-up message. A second invocation was allowed inside the same cap.
+
+| Method | MATH level 4 | MATH level 5 | AIME | Total | Mean input / output tokens | Mean latency | Invalid / truncated finals |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Direct | 7/10 | 5/10 | 1/12 | 13/32 | 135 / 737 | 14.12 s | 13 / 14 |
+| Interactive execution | 5/10 | 4/10 | 2/12 | 11/32 | 820 / 649 | 12.74 s | 11 / 8 |
+| Tool result withheld | 6/10 | 4/10 | 2/12 | 12/32 | 810 / 709 | 13.89 s | 11 / 11 |
+
+The primary contrast was −6.25 percentage points (1 win, 3 losses, 95% paired interval −18.75 to +6.25 points, exact p = .625). Interactive execution saved 87.6 generated tokens and 1.37 seconds per item while adding 685.6 logical input tokens relative to direct. The tool withheld comparison showed one loss and zero gains from receiving calculator outputs, with exact p = 1.0. The extra AIME solve was present in both variants of the tool prompt. Interactive execution was used on 21/32 problems. Ten of 25 commands failed, and 14 items received at least one successful computation. In this setting, tool access reduced truncation and average decode cost without improving exact accuracy. [Complete results](../evidence/stage3/analysis.json) · [Tool-use diagnostics](../evidence/stage3/contest-diagnostics.json)
+
+![Accuracy by generated token cost on GSM8K, fresh constraints, and contest math](stage3-pareto.png)
+
+On the six matched audit problems, direct and interactive solved 3/6 under 1,024 tokens. Native solved 0/6 at the same ceiling and 2/6 at 3,072. Most of the extra reasoning time came from generation. Direct at 1,024 averaged 14.2 seconds, native at 1,024 averaged 19.9 seconds, and native at 3,072 averaged 51.7 seconds. Sampling settings differ by mode in these configuration comparisons.
+
+The larger calculator language was tested end to end on the two development items that exposed unsupported operations. It reused three existing requests and spent only two new requests and 135 output tokens. Correctness improved from 1/2 to 2/2. This supports the implementation fix and warrants a future unseen test of tool syntax coverage. It cannot establish a gain over the original held-out tool arm. [Extension follow-up](../evidence/stage3/extension-followup-analysis.json)
+
+## Aligned frontier reference
+
+We independently extracted the final boxed answers from all four released GPT-5.2 (high) responses per selected AIME item. All 48 answers were correct against the pinned MathArena key and matched the publisher's extraction. Local Qwen reached 2/12 at most in the 1,024-token contest study. MathArena published 7,758 tokens for this model on the full exam and used four responses per item. The comparison shares the 12 questions and exact numeric scoring. Inference effort and repetition differ. [MathArena AIME 2025](https://matharena.ai/?comp=aime--aime_2025) · [Trace-by-trace verification](../evidence/stage3/aime25-rescore.json)

@@ -1,0 +1,48 @@
+{
+  "items": {
+    "test/number_theory/483.json": {
+      "before": false,
+      "after": true,
+      "steps": [
+        {
+          "command": "fib(100) mod 4",
+          "result": "3"
+        }
+      ],
+      "reused": 1,
+      "actual": 1,
+      "output": 283
+    },
+    "test/algebra/907.json": {
+      "before": true,
+      "after": true,
+      "steps": [
+        {
+          "command": "roots(1,-1,-1)",
+          "result": "(-(-1) +/- sqrt(5))/(2)"
+        },
+        {
+          "command": "( (1 + sqrt(5))/2 )^3 - 2*( (1 + sqrt(5))/2 ) + 1",
+          "result": "2"
+        }
+      ],
+      "reused": 2,
+      "actual": 1,
+      "output": 313
+    }
+  },
+  "hardware": {
+    "calls": 2,
+    "input": 977,
+    "prefill": 974,
+    "output": 135,
+    "rate_median": 52.68358865986333,
+    "http_s": 3.148747099970933,
+    "wall_s": 3.4966421999852173,
+    "max_reserved": 1283,
+    "log_sha256": "975df77f8e93efc0762badb53ab2174bccdb94637c1856cf2f23c754bafc1627",
+    "peak_MiB": 3218,
+    "peak_C": 85,
+    "samples": 13
+  }
+}

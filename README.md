@@ -1,5 +1,7 @@
 # Panu Intelligence
 
+Stage 3 adds calibrated routing, interactive mathematical tools and a 4,096-token configuration with quantized KV cache. The research report includes the benchmark results, hardware measurements and audited frontier reference. [Stage 3 report](docs/STAGE3_REPORT.md) · [Replay and live commands](docs/STAGE3_REPLAY.md)
+
 **Research objective** — test whether an algorithmically augmented, frozen small language model can match or beat a specified frontier model on selected verifiable tasks.
 
 Panu is a standalone experimental framework for inference-time compute allocation, verifier-guided search and bounded controller evolution. It runs on an RTX 3050 Laptop GPU with 4 GB VRAM and 32 GB RAM. It uses Python's standard library and a local llama.cpp chat endpoint. No weight updates, GB10, external GPU or paid API are required. The optional AIME importer reads parquet with PyArrow.

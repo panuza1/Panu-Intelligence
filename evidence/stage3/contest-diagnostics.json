@@ -1,0 +1,238 @@
+{
+  "n": 32,
+  "counts": {
+    "tool_items": 21,
+    "successful_calls": 15,
+    "successful_tool_items": 14
+  },
+  "errors": {
+    "error: invalid syntax (<unknown>, line 1)": 4,
+    "error: unknown function": 1,
+    "error: unsupported expression characters": 4,
+    "error: end with ? followed by the target expression": 1
+  },
+  "asked_for_tool": {
+    "methods": {
+      "direct": {
+        "n": 21,
+        "correct": 11,
+        "accuracy": 0.5238095238095238,
+        "output": 666,
+        "input": 93.76190476190476,
+        "prefill": 54.523809523809526,
+        "seconds": 12.674877842854974,
+        "p95": 19.695499300025403,
+        "calls": 1,
+        "invalid": 6,
+        "truncated": 7,
+        "robust": 0,
+        "routes": {
+          "": 21
+        },
+        "formats": {
+          "boxed": 2,
+          "final": 13,
+          "invalid": 6
+        },
+        "tools": 0,
+        "tool_errors": 0
+      },
+      "interactive": {
+        "n": 21,
+        "correct": 8,
+        "accuracy": 0.38095238095238093,
+        "output": 515.9047619047619,
+        "input": 1068.7619047619048,
+        "prefill": 486.3809523809524,
+        "seconds": 10.142742290469219,
+        "p95": 19.28648989996873,
+        "calls": 2.1904761904761907,
+        "invalid": 5,
+        "truncated": 1,
+        "robust": 0,
+        "routes": {
+          "": 21
+        },
+        "formats": {
+          "final": 16,
+          "invalid": 5
+        },
+        "tools": 25,
+        "tool_errors": 10
+      },
+      "unavailable": {
+        "n": 21,
+        "correct": 9,
+        "accuracy": 0.42857142857142855,
+        "output": 606.7619047619048,
+        "input": 1053,
+        "prefill": 470.5238095238095,
+        "seconds": 11.888257980959246,
+        "p95": 20.328854400024284,
+        "calls": 2.0952380952380953,
+        "invalid": 5,
+        "truncated": 4,
+        "robust": 0,
+        "routes": {
+          "": 21
+        },
+        "formats": {
+          "final": 16,
+          "invalid": 5
+        },
+        "tools": 23,
+        "tool_errors": 0
+      }
+    },
+    "contrasts": {
+      "interactive-unavailable": {
+        "n": 21,
+        "delta": -0.047619047619047616,
+        "wins": 0,
+        "losses": 1,
+        "bootstrap95": [
+          -0.14285714285714285,
+          0.0
+        ],
+        "mcnemar_exact": 1,
+        "http_s_delta": -1.7455156904900269,
+        "output_delta": -90.85714285714286
+      },
+      "interactive-direct": {
+        "n": 21,
+        "delta": -0.14285714285714285,
+        "wins": 0,
+        "losses": 3,
+        "bootstrap95": [
+          -0.2857142857142857,
+          0.0
+        ],
+        "mcnemar_exact": 0.25,
+        "http_s_delta": -2.5321355523857556,
+        "output_delta": -150.0952380952381
+      }
+    },
+    "token_pareto": [
+      "direct",
+      "interactive",
+      "unavailable"
+    ],
+    "latency_pareto": [
+      "direct",
+      "interactive",
+      "unavailable"
+    ],
+    "calibration": {}
+  },
+  "any_successful_tool": {
+    "methods": {
+      "direct": {
+        "n": 14,
+        "correct": 7,
+        "accuracy": 0.5,
+        "output": 643.9285714285714,
+        "input": 90.85714285714286,
+        "prefill": 48.857142857142854,
+        "seconds": 12.232349378572378,
+        "p95": 19.695499300025403,
+        "calls": 1,
+        "invalid": 3,
+        "truncated": 4,
+        "robust": 0,
+        "routes": {
+          "": 14
+        },
+        "formats": {
+          "boxed": 2,
+          "final": 9,
+          "invalid": 3
+        },
+        "tools": 0,
+        "tool_errors": 0
+      },
+      "interactive": {
+        "n": 14,
+        "correct": 6,
+        "accuracy": 0.42857142857142855,
+        "output": 498.2857142857143,
+        "input": 1009.5,
+        "prefill": 441.5,
+        "seconds": 9.76278114286002,
+        "p95": 19.28648989996873,
+        "calls": 2.0714285714285716,
+        "invalid": 1,
+        "truncated": 0,
+        "robust": 0,
+        "routes": {
+          "": 14
+        },
+        "formats": {
+          "final": 13,
+          "invalid": 1
+        },
+        "tools": 15,
+        "tool_errors": 0
+      },
+      "unavailable": {
+        "n": 14,
+        "correct": 6,
+        "accuracy": 0.42857142857142855,
+        "output": 580.3571428571429,
+        "input": 1102.2142857142858,
+        "prefill": 520.5714285714286,
+        "seconds": 11.408634764304484,
+        "p95": 20.532520599954296,
+        "calls": 2.142857142857143,
+        "invalid": 3,
+        "truncated": 3,
+        "robust": 0,
+        "routes": {
+          "": 14
+        },
+        "formats": {
+          "final": 11,
+          "invalid": 3
+        },
+        "tools": 16,
+        "tool_errors": 0
+      }
+    },
+    "contrasts": {
+      "interactive-unavailable": {
+        "n": 14,
+        "delta": 0,
+        "wins": 0,
+        "losses": 0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "mcnemar_exact": 1,
+        "http_s_delta": -1.6458536214444652,
+        "output_delta": -82.07142857142857
+      },
+      "interactive-direct": {
+        "n": 14,
+        "delta": -0.07142857142857142,
+        "wins": 0,
+        "losses": 1,
+        "bootstrap95": [
+          -0.21428571428571427,
+          0.0
+        ],
+        "mcnemar_exact": 1,
+        "http_s_delta": -2.4695682357123587,
+        "output_delta": -145.64285714285714
+      }
+    },
+    "token_pareto": [
+      "direct",
+      "interactive"
+    ],
+    "latency_pareto": [
+      "direct",
+      "interactive"
+    ],
+    "calibration": {}
+  }
+}

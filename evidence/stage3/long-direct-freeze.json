@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-29T08:24:08.666329+00:00",
+  "plan": "Exploratory matched 3072-token maximum for both modes on the existing six-item audit. Reuse naturally stopped direct draws, extend only length-stopped direct via a fresh request. Mode-specific sampling preserved.",
+  "hashes": {
+    "stage3/long_direct.py": "ee20beaf031ebffaa6ce09d6988209660ae40180dd6a63954d41a804565e756d",
+    "stage3/client.py": "03254b366f73de422956dbb75c86f1940d606b2b53956810476835ef7905ec4a",
+    "evidence/stage3/native-freeze.json": "3e9bffd8ada1e1fb230a2e052244e3343bac8f6375c14bc849174ae89809f32f",
+    "evidence/stage3/contest-freeze.json": "38508e87255e2c7e93cc1e8391e86c153c79bf80512839c7f308b65d63fdc209"
+  }
+}

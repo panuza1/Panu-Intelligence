@@ -12,13 +12,14 @@ def create(root=ROOT, target=Path("docs/stage3-pareto.png")):
 
     summary=read_json(root/"analysis.json")
     fig, axes=plt.subplots(1,3,figsize=(13.5,4.4),sharey=False)
-    panels=[("GSM8K","router","gsm",["direct","symbol","adaptive","focused","sc3","long"]),
-            ("Fresh constraints","router","fresh",["direct","symbol","adaptive","focused","sc3","long"]),
+    panels=[("GSM8K","router","gsm",["static","symbol","adaptive","sc3","long"]),
+            ("Fresh constraints","router","fresh",["direct","static","adaptive","sc3","long"]),
             ("Hard mathematics and AIME","contest",None,["direct","interactive","unavailable"])]
     names=dict(direct="Direct",symbol="Symbolic",adaptive="Adaptive",focused="Correction",
-               sc3="Vote@3",long="Long direct",interactive="Interactive",unavailable="Tool withheld")
+               sc3="Vote@3",long="Long direct",interactive="Interactive",unavailable="Tool withheld",
+               static="Static route")
     colors=dict(direct="#314e78",symbol="#a7522d",adaptive="#00795f",focused="#7e4488",
-                sc3="#42566f",long="#85705b",interactive="#00795f",unavailable="#85705b")
+                sc3="#42566f",long="#85705b",interactive="#00795f",unavailable="#85705b",static="#8a3535")
     for ax,(title,phase,group,chosen) in zip(axes,panels,strict=True):
         data=summary[phase]["groups"][group] if group else summary[phase]["pooled"]
         pts={k:data["methods"][k] for k in chosen}
@@ -34,6 +35,7 @@ def create(root=ROOT, target=Path("docs/stage3-pareto.png")):
         ax.set_title(title,loc="left",fontsize=12,fontweight="bold")
         ax.set_xlabel("Generated tokens per problem")
         ax.set_ylabel("Exact accuracy (%)")
+        ax.set_ylim(0,105)
         ax.grid(alpha=.16)
         ax.legend(frameon=False,fontsize=8,loc="best")
         ax.spines[["top","right"]].set_visible(False)

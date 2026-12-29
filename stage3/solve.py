@@ -12,7 +12,7 @@ from stage3.router import (
 )
 
 
-def solve(client,uid,question,model,threshold=THRESHOLD,focus=True):
+def solve(client,uid,question,model,threshold=THRESHOLD,focus=True,preserve_model=False):
     """Prefer the first expected route and allocate calls only after checking its output."""
     group=stratum(question)
     probabilities={k:probability(model,k,group) for k in ("cot","symbol")}
@@ -41,6 +41,8 @@ def solve(client,uid,question,model,threshold=THRESHOLD,focus=True):
     winner=max(estimates,key=lambda k:estimates[k] if pairs[k][0]["answer"] else -1)
     record,expression=pairs[winner]
     answer=record["answer"]
+    if preserve_model and answer and answer==symbolic:
+        expression=pairs["symbol"][1]
     chosen=pack(answer,draws,rel+"_"+winner,estimates[winner] if answer else 0,expression)
     if not focus or rel!="disagree":
         return chosen
@@ -59,10 +61,13 @@ if __name__=="__main__":
     parser.add_argument("question_file",type=Path)
     parser.add_argument("--out",type=Path,required=True)
     parser.add_argument("--threshold",type=float,default=THRESHOLD)
+    parser.add_argument("--show-model",action="store_true")
     args=parser.parse_args()
     text=args.question_file.read_text(encoding="utf-8")
     args.out.parent.mkdir(exist_ok=True,parents=True)
-    response=solve(Client(args.out),"local",text,calibration(),args.threshold)
+    response=solve(Client(args.out),"local",text,calibration(),args.threshold,preserve_model=args.show_model)
     print("Answer",response["answer"])
     print("Route",response["route"],"confidence",response["confidence"])
     print("Requests",len(response["draws"]),"generated tokens",sum(d["generated"] for d in response["draws"]))
+    if args.show_model and response["source"]:
+        print("Model",response["source"])

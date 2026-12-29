@@ -1,0 +1,134 @@
+{
+  "rows": {
+    "test/counting_and_probability/25149.json": {
+      "direct": {
+        "correct": false,
+        "out": 391,
+        "tools": []
+      },
+      "interactive": {
+        "correct": true,
+        "out": 296,
+        "tools": [
+          {
+            "command": "9*7",
+            "result": "63"
+          }
+        ]
+      },
+      "unavailable": {
+        "correct": true,
+        "out": 303,
+        "tools": [
+          {
+            "command": "9*7",
+            "result": "Unavailable. Continue using your own arithmetic."
+          }
+        ]
+      }
+    },
+    "test/algebra/791.json": {
+      "unavailable": {
+        "correct": true,
+        "out": 554,
+        "tools": [
+          {
+            "command": "2009 / (7^2)",
+            "result": "Unavailable. Continue using your own arithmetic."
+          }
+        ]
+      },
+      "interactive": {
+        "correct": true,
+        "out": 483,
+        "tools": [
+          {
+            "command": "2009 / (7^2)",
+            "result": "41"
+          }
+        ]
+      },
+      "direct": {
+        "correct": true,
+        "out": 567,
+        "tools": []
+      }
+    },
+    "test/number_theory/483.json": {
+      "direct": {
+        "correct": true,
+        "out": 632,
+        "tools": []
+      },
+      "interactive": {
+        "correct": false,
+        "out": 325,
+        "tools": [
+          {
+            "command": "fib(100) mod 4",
+            "result": "error: invalid syntax (<unknown>, line 1)"
+          }
+        ]
+      },
+      "unavailable": {
+        "correct": false,
+        "out": 400,
+        "tools": [
+          {
+            "command": "fib(100) mod 4",
+            "result": "Unavailable. Continue using your own arithmetic."
+          }
+        ]
+      }
+    },
+    "test/algebra/907.json": {
+      "unavailable": {
+        "correct": true,
+        "out": 414,
+        "tools": [
+          {
+            "command": "roots(1,-1,-1)",
+            "result": "Unavailable. Continue using your own arithmetic."
+          },
+          {
+            "command": "roots(1,-1,-1)",
+            "result": "Unavailable. Continue using your own arithmetic."
+          }
+        ]
+      },
+      "interactive": {
+        "correct": true,
+        "out": 432,
+        "tools": [
+          {
+            "command": "roots(1,-1,-1)",
+            "result": "(-(-1) +/- sqrt(5))/(2)"
+          },
+          {
+            "command": "( (1 + sqrt(5))/2 )^3 - 2*( (1 + sqrt(5))/2 ) + 1",
+            "result": "error: negative or irrational square root"
+          }
+        ]
+      },
+      "direct": {
+        "correct": true,
+        "out": 265,
+        "tools": []
+      }
+    }
+  },
+  "hardware": {
+    "calls": 18,
+    "input": 6106,
+    "prefill": 2554,
+    "output": 4015,
+    "rate_median": 52.996636336082425,
+    "http_s": 76.95923740009312,
+    "wall_s": 77.85222679999424,
+    "max_reserved": 1289,
+    "log_sha256": "673fd37bf41b58d6aff1e97e8e91d5262f29641f2f084eb49369510e6856405e",
+    "peak_MiB": 3219,
+    "peak_C": 86,
+    "samples": 162
+  }
+}

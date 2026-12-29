@@ -1,0 +1,31 @@
+{
+  "independent_checks": 1432,
+  "pilot_commands": [
+    {
+      "command": "9*7",
+      "before": "63",
+      "after": "63"
+    },
+    {
+      "command": "2009 / (7^2)",
+      "before": "41",
+      "after": "41"
+    },
+    {
+      "command": "fib(100) mod 4",
+      "before": "error: invalid syntax (<unknown>, line 1)",
+      "after": "3"
+    },
+    {
+      "command": "roots(1,-1,-1)",
+      "before": "(-(-1) +/- sqrt(5))/(2)",
+      "after": "(-(-1) +/- sqrt(5))/(2)"
+    },
+    {
+      "command": "( (1 + sqrt(5))/2 )^3 - 2*( (1 + sqrt(5))/2 ) + 1",
+      "before": "error: negative or irrational square root",
+      "after": "2"
+    }
+  ],
+  "recovered": 2
+}

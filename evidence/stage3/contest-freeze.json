@@ -1,0 +1,22 @@
+{
+  "utc": "2026-12-29T07:56:06.041455+00:00",
+  "hashes": {
+    "data/stage3/contest.json": "83144493ed4e2ab794bf6f3dbbef10104fcf55530451279092c1a65bf211d239",
+    "data/stage3/key.json": "3759f9e6ee723496b71e38e8a865fd088c7a61891acbb78fb5cf9b84f31f568b",
+    "data/stage3/native.json": "9421d2efac26c7bfcd26049071bf3b76e336829f17d24759816b5931bd971ff6",
+    "data/stage3/public.json": "d4de285b6f06014330ff1ad1071cb7397dfa5f7e3e7b76236968d7d7a46c5f32",
+    "docs/STAGE3_PROTOCOL.md": "147aad2831366e48e4f0fa99f77f75ab019ae8e04885d36cbaadffe463559f0a",
+    "panu/benchmark.py": "aeb51d506727edd92c7b4006660ce7f8e0057a117a6e7c440a9ba36ae845b8cf",
+    "panu/tasks.py": "0982c5cbacff7d5ead553137617485f53c08480e3d2261fd6fa109a4455bc42b",
+    "semantics/run.py": "0405c0e92fc8a46c7a673c94c367a9d48fc885df7a00f5f219c1ad6a83f3328f",
+    "semantics/solver.py": "6e2f4e2069fb95a2c5fbcce453917c2cab75f057d56bcbf84b2417401ccd9847",
+    "semantics/translator.py": "069824a1003bb53138dcbb6e506c5df33d784549b4ad145ea8e84b24745dfef6",
+    "stage2/cm_nsv.py": "77dd8eecafa49602aed7771fdb3d1c6eef5340364be2f24e9890ec722c57cd7a",
+    "stage2/sandbox.py": "d8d86544b3f47ec816539d6d3a296db8067a7e8f9f45c55afb6711bc8114b0e8",
+    "stage3/client.py": "03254b366f73de422956dbb75c86f1940d606b2b53956810476835ef7905ec4a",
+    "stage3/contest.py": "61898ae7b06fd7145aeddfc7ad8963bcd6b149cdde792fb7b6c6bbab0a05946d",
+    "stage3/data.py": "5b3c1a02e1d8e2605288e85bf8c8fd42570d1e5b79554cccd7067b19c8cdbfa2",
+    "stage3/gpu.py": "3f8411e5bd3d13a0df5edb698666b92d365e19282d18e4f00facaf65f99f1cf3",
+    "stage3/math_tool.py": "a609c91ae6f99f1494111e7b1aeb87b1784406522e0a797c80b2a478998d2c2e"
+  }
+}

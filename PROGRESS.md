@@ -76,3 +76,7 @@
 
 - Completed the 4,096-context q8_0 native audit with 12 calls on six hard items. At 1,024 output tokens Qwen solved 0/6, all truncated. At 3,072 it solved 2/6, four truncated and mean latency reached 51.7 seconds. Paired exact p = .50. Peak VRAM was 3,224 MiB. The next hypothesis forces the reasoning close after 768 tokens within the same 1,024 total cap.
 - Leave-group-out confidence diagnosis on 168 archived development items showed 151 correct and four escalations at 0.85, 144 correct and 99 escalations at 0.88, and 144 correct and 168 escalations at 0.94. Retained the frozen comparison thresholds for new tasks.
+
+- Completed the four-item interactive pilot on the archived Stage 2 development split. Direct, real tools and withheld tools each solved 3/4. Mean completion was 463.8, 384.0 and 417.8 tokens respectively. Replayed the five interactive steps. Two were unsupported. Froze the 32-item contest study before held-out runs.
+- Added a separate bounded extension for arithmetic in one quadratic field and Fibonacci modulo an integer. It rescored both unsupported pilot commands successfully and passed 1,432 checks against independent recurrence or algebraic identities. It has no model-accuracy claim and is outside the frozen contest arm.
+- Clean-checkout replay regenerated all dataset digests, verified the native decisions against compressed logs, and reproduced cache telemetry. Started the held-out router benchmark on 72 problems.

@@ -1,0 +1,38 @@
+{
+  "q8_0": {
+    "calls": 1,
+    "input": 7609,
+    "prefill": 7609,
+    "output": 61,
+    "rate_median": 36.47097153805382,
+    "http_s": 7.319611499959137,
+    "wall_s": 7.633482599980198,
+    "max_reserved": 7673,
+    "log_sha256": "40810d3965a5be57f60d110cb61a78ea56569a9a0af073dc3f9646a9d1406066",
+    "peak_MiB": 3540,
+    "peak_C": 77,
+    "samples": 21,
+    "buffers": [
+      "0.01.634.158 I llama_kv_cache:      CUDA0 KV buffer size =   612.00 MiB"
+    ],
+    "answer": "893"
+  },
+  "q4_0": {
+    "calls": 1,
+    "input": 7609,
+    "prefill": 7609,
+    "output": 61,
+    "rate_median": 36.02805144085185,
+    "http_s": 7.3504139999859035,
+    "wall_s": 7.604365499981213,
+    "max_reserved": 7673,
+    "log_sha256": "ea14960592835823a3c42fb94dc6740d8a2b3f2cbeb4ceddcb69b46f282367ad",
+    "peak_MiB": 3252,
+    "peak_C": 79,
+    "samples": 21,
+    "buffers": [
+      "0.01.517.106 I llama_kv_cache:      CUDA0 KV buffer size =   324.00 MiB"
+    ],
+    "answer": "893"
+  }
+}

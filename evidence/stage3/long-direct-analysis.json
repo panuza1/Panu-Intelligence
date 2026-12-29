@@ -1,0 +1,87 @@
+{
+  "methods": {
+    "direct3072": {
+      "n": 6,
+      "correct": 3,
+      "accuracy": 0.5,
+      "output": 969.1666666666666,
+      "input": 203.33333333333334,
+      "prefill": 182.5,
+      "seconds": 18.895838766659534,
+      "p95": 44.390816600003745,
+      "calls": 1,
+      "invalid": 0,
+      "truncated": 0,
+      "robust": 0,
+      "routes": {
+        "": 6
+      },
+      "formats": {
+        "boxed": 1,
+        "final": 5
+      },
+      "tools": 0,
+      "tool_errors": 0
+    },
+    "native3072": {
+      "n": 6,
+      "correct": 2,
+      "accuracy": 0.3333333333333333,
+      "output": 2538,
+      "input": 198.33333333333334,
+      "prefill": 1,
+      "seconds": 51.677024399997514,
+      "p95": 65.62784869997995,
+      "calls": 1,
+      "invalid": 4,
+      "truncated": 4,
+      "robust": 0,
+      "routes": {
+        "": 6
+      },
+      "formats": {
+        "boxed": 2,
+        "missing": 4
+      },
+      "tools": 0,
+      "tool_errors": 0
+    }
+  },
+  "contrasts": {
+    "direct3072-native3072": {
+      "n": 6,
+      "delta": 0.16666666666666666,
+      "wins": 1,
+      "losses": 0,
+      "bootstrap95": [
+        0.0,
+        0.5
+      ],
+      "mcnemar_exact": 1,
+      "http_s_delta": -32.78118563333798,
+      "output_delta": -1568.8333333333333
+    }
+  },
+  "token_pareto": [
+    "direct3072"
+  ],
+  "latency_pareto": [
+    "direct3072"
+  ],
+  "calibration": {},
+  "reused": 4,
+  "hardware": {
+    "calls": 2,
+    "input": 914,
+    "prefill": 911,
+    "output": 3441,
+    "rate_median": 50.53351414511126,
+    "http_s": 68.62046020000707,
+    "wall_s": 68.92129069997463,
+    "max_reserved": 3874,
+    "log_sha256": "77b977e98d5e782269cc8c1fb1ca87ffb133edfa1f8526a0bdef2ef404bff3e5",
+    "peak_MiB": 3220,
+    "peak_C": 87,
+    "samples": 141
+  }
+}

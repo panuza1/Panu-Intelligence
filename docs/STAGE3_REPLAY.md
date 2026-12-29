@@ -60,3 +60,21 @@ python -m stage3.reserve replay
 ```
 
 To verify external responses, use `python -m stage3.frontier`. It downloads the observed MathArena traces for the selected item IDs when missing, checks the last boxed answer in each official final reply and compares against the pinned labels. The compact output stores hashes and extracted answers. The live service can change its trace format or availability.
+
+## Additional audits
+
+Rebuild the full hardware summary with `python -m stage3.account`. For an independent rerun of the later preflights and longer direct comparison, use new GPU and draw directories. Archive the logs with `python -m stage3.archive`.
+
+```powershell
+python -m stage3.gpu evidence/stage3/extension-followup-gpu stage3.extension_followup
+python -m stage3.extension_followup replay
+python -m stage3.gpu evidence/stage3/long-direct-gpu stage3.long_direct
+python -m stage3.long_direct replay
+python -m stage3.gpu --ctx 8192 --cache q8_0 evidence/stage3/cache8192-q8_0 stage3.preflight evidence/stage3/cache8192-q8_0/draw.jsonl 8192 840
+python -m stage3.gpu --ctx 8192 --cache q4_0 evidence/stage3/cache8192-q4_0 stage3.preflight evidence/stage3/cache8192-q4_0/draw.jsonl 8192 840
+python -m stage3.long_cache
+python -m stage3.contest_diagnostics
+python -m stage3.provenance
+```
+
+Recreate the research figure with `python -m stage3.figure` using Matplotlib. Only that plotting step requires Matplotlib. The numerical replay is independent of plotting.

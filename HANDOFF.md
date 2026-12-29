@@ -1,12 +1,12 @@
 # Panu Intelligence handoff
 
-**Stage 3 is underway.** Stage 1 and Stage 2 audits replayed successfully. The 4,096-token context fits with 37/37 offload and q8_0 KV at 3,223 MiB in the long-input preflight. The six-item native audit improved from 0/6 at 1,024 tokens to 2/6 at 3,072, with four remaining truncations. The interactive pilot solved 3/4 at 384 mean generated tokens. The calculator extension recovered two unsupported operations and passed 1,432 offline checks. Follow the [Stage 3 report](docs/STAGE3_REPORT.md), [protocol](docs/STAGE3_PROTOCOL.md) and [replay guide](docs/STAGE3_REPLAY.md). Excluding 440 of 1,319 GSM8K IDs leaves 879 before text deduplication.
+**Stage 3 complete, 2026-12-29.** The final campaign made 568 local requests and replayed 900 primary decisions. The 8,192-token preflight retained 37/37 CUDA offload at 3,540 MiB with q8_0 and 3,252 MiB with q4_0. Start with the [Stage 3 report](docs/STAGE3_REPORT.md), [replay guide](docs/STAGE3_REPLAY.md), [progress](PROGRESS.md) and [research log](RESEARCH_LOG.md).
 
 **Stage 1 & Stage 2 Research Complete, Verified & Committed — 2026-12-29.** Across four frozen, independently replay- and hardware-verified local RTX 3050 campaigns (`5,409` physical calls, `445,870` generated tokens, `8,482.9 s`, peak `3,054 MiB` / 4,096 MiB, `37/37` CUDA layers), we developed and validated **Dual-Paradigm Neuro-Symbolic Verification (`DP-NSV`)** and **Zero-Judge Cross-Modal Neuro-Symbolic Verification (`CM-NSV` / `PoT-CM-NSV` with AST-Sandboxed SymPy CAS)**. Start with the [Stage 2 Comprehensive Report](docs/STAGE2_REPORT.md), [Stage 1 Report](docs/SEMANTIC_RESULTS.md), [RTX Report](docs/LOCAL_RESULTS.md), [Research Log](RESEARCH_LOG.md), and [Progress Log](PROGRESS.md).
 
 ## Keep all frozen evidence intact
 
-- Stage 3 routing and contest studies completed. Static routing reached 60/72 at 123 tokens per item, matching the 0.88 gate at 183. Focused correction had no net gain. Contest direct solved 13/32, interactive 11/32 and tool withheld 12/32. The matched-cap thinking reserve produced one correct answer against zero for unrestricted native mode. The longer direct follow-up is finishing. Replay with `python -m stage3.analyze`, `python -m stage3.online_audit` and `python -m stage3.reserve replay`.
+- Stage 3 routing and contest studies completed. Static routing reached 60/72 at 123 tokens per item, matching the 0.88 gate at 183. Focused correction had no net gain. Contest direct solved 13/32, interactive 11/32 and tool withheld 12/32. The matched-cap thinking reserve produced one correct answer against zero for unrestricted native mode. At a matched 3,072-token ceiling direct solved 3/6 and native 2/6. The frontier trace audit verified 48/48 correct GPT-5.2 responses on the same twelve AIME items, where the best local arm solved 2/12. Replay with `python -m stage3.analyze`, `python -m stage3.online_audit` and `python -m stage3.reserve replay`.
 
 All four campaigns are cryptographically hash-bound and pass offline verification with zero model calls:
 1. **RTX baseline (`evidence/rtx/`)**: `python -m panu.audit`, `python -m panu.transfer replay`, `python -m panu.telemetry` (2,699 calls, 46,325 out tok, peak 2,956 MiB).
@@ -32,8 +32,12 @@ All four campaigns are cryptographically hash-bound and pass offline verificatio
 
 ## Exact continuation plan (Stage 3 — new module `stage3/`, brand-new unseen splits)
 
-Do NOT reuse any of the 440 seen GSM8K items (559 untouched remain in `data/public/gsm8k.jsonl`) or the 136 seen MATH-500 items (364 untouched remain in `data/public/math500.jsonl`).
+Exclude the 440 prior GSM8K IDs (879 remain before deduplication in `data/public/gsm8k.jsonl`) or the 136 seen MATH-500 items (364 untouched remain in `data/public/math500.jsonl`).
 
 1. **Interactive Step-Level REPL-in-the-Loop (`<<sympy>>` interleaved CoT) for Intermediate Algebra & AIME-level problems:** Study 2B's main remaining bottleneck was Intermediate Algebra (**2/14 = 14.3%**, where long algebraic derivations truncated at 1,024 tokens). Letting concise `/no_think` CoT call our sandboxed SymPy executor inline mid-derivation (stopping at `</exec>`, injecting exact output, continuing) should eliminate algebraic prose bloat and unlock AIME-class problems.
 2. **4 GB VRAM KV-Cache Quantization Preflight (`-c 4096 -ctk q8_0 -ctv q8_0`):** Test whether quantized KV cache fits 4,096 context with 37/37 GPU offload under 4 GB VRAM, enabling fair comparison of longer `/think` (`native3072`) vs interleaved REPL CoT.
 3. **Constraint-Complexity Adaptive Router:** Route explicitly constrained inequality/multi-equation tasks directly to `dp_nsv` priority while keeping `cm_nsv_no_judge` CoT-majority priority for open linguistic word problems, targeting >90% GSM8K and >95% Fresh simultaneously at ~180 mean tokens.
+
+## Next study boundary
+
+Use new held-out items for any confirmatory result. Compare constrained tool syntax on hard algebra against the original interleaving at a common cap. Measure long-context task accuracy separately from the 8,192-token memory preflight. The held-out comparison supports static routing for the tested question mixture, with confidence useful for reporting risk and no established benefit from extra routing calls.

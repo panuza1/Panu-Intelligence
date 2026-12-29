@@ -16,7 +16,12 @@ def calculate(command):
         args=[a.strip() for a in match[1].split(",")]
         if len(args)!=3 or any(len(a)>24 or not re.fullmatch(DECIMAL,a) for a in args):
             return "error: roots(a,b,c) requires three rational coefficients"
-        a,b,c=map(Fraction,args)
+        coefficients=[]
+        for token in args:
+            numerator, separator, denominator = token.partition("/")
+            value = Fraction(numerator)
+            coefficients.append(value / int(denominator) if separator else value)
+        a,b,c=coefficients
         if not a:
             if not b:
                 return "all real numbers" if not c else "no roots"

@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-29T07:56:06.041455+00:00",
+  "utc": "2026-12-29T08:10:56.442481+00:00",
   "hashes": {
     "data/stage3/contest.json": "83144493ed4e2ab794bf6f3dbbef10104fcf55530451279092c1a65bf211d239",
     "data/stage3/key.json": "3759f9e6ee723496b71e38e8a865fd088c7a61891acbb78fb5cf9b84f31f568b",
@@ -17,6 +17,6 @@
     "stage3/contest.py": "61898ae7b06fd7145aeddfc7ad8963bcd6b149cdde792fb7b6c6bbab0a05946d",
     "stage3/data.py": "5b3c1a02e1d8e2605288e85bf8c8fd42570d1e5b79554cccd7067b19c8cdbfa2",
     "stage3/gpu.py": "3f8411e5bd3d13a0df5edb698666b92d365e19282d18e4f00facaf65f99f1cf3",
-    "stage3/math_tool.py": "a609c91ae6f99f1494111e7b1aeb87b1784406522e0a797c80b2a478998d2c2e"
+    "stage3/math_tool.py": "9ac37784ca3fa9360ca5f4fb5051747dabb4741d44196973998313366b65f87c"
   }
 }

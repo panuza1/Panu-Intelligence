@@ -12,6 +12,7 @@ class MathToolTests(unittest.TestCase):
         self.assertEqual(calculate("roots(2,-3,-2)"),"-1/2, 2")
         self.assertEqual(calculate("roots(0,2,1)"),"-1/2")
         self.assertEqual(calculate("roots(1,0,1)"),"no real roots")
+        self.assertEqual(calculate("roots(1.25/2,0,-5/8)"),"-1, 1")
         self.assertTrue(calculate("9"*401).startswith("error:"))
         self.assertTrue(calculate("2^800").startswith("error:"))
 

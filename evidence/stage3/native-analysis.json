@@ -1,0 +1,309 @@
+{
+  "native": {
+    "pooled": {
+      "methods": {
+        "native1024": {
+          "n": 6,
+          "correct": 0,
+          "accuracy": 0,
+          "output": 1024,
+          "input": 198.33333333333334,
+          "prefill": 195.83333333333334,
+          "seconds": 19.88056448332888,
+          "p95": 21.245423800020944,
+          "calls": 1,
+          "invalid": 6,
+          "truncated": 6,
+          "robust": 0,
+          "routes": {
+            "": 6
+          },
+          "formats": {
+            "missing": 6
+          },
+          "tools": 0,
+          "tool_errors": 0
+        },
+        "native3072": {
+          "n": 6,
+          "correct": 2,
+          "accuracy": 0.3333333333333333,
+          "output": 2538,
+          "input": 198.33333333333334,
+          "prefill": 1,
+          "seconds": 51.677024399997514,
+          "p95": 65.62784869997995,
+          "calls": 1,
+          "invalid": 4,
+          "truncated": 4,
+          "robust": 0,
+          "routes": {
+            "": 6
+          },
+          "formats": {
+            "boxed": 2,
+            "missing": 4
+          },
+          "tools": 0,
+          "tool_errors": 0
+        }
+      },
+      "contrasts": {
+        "native3072-native1024": {
+          "n": 6,
+          "delta": 0.3333333333333333,
+          "wins": 2,
+          "losses": 0,
+          "bootstrap95": [
+            0.0,
+            0.6666666666666666
+          ],
+          "mcnemar_exact": 0.5,
+          "http_s_delta": 31.796459916668635,
+          "output_delta": 1514
+        }
+      },
+      "token_pareto": [
+        "native1024",
+        "native3072"
+      ],
+      "latency_pareto": [
+        "native1024",
+        "native3072"
+      ],
+      "calibration": {}
+    },
+    "groups": {
+      "aime": {
+        "methods": {
+          "native1024": {
+            "n": 2,
+            "correct": 0,
+            "accuracy": 0,
+            "output": 1024,
+            "input": 452,
+            "prefill": 449,
+            "seconds": 20.733846199989785,
+            "p95": 21.245423800020944,
+            "calls": 1,
+            "invalid": 2,
+            "truncated": 2,
+            "robust": 0,
+            "routes": {
+              "": 2
+            },
+            "formats": {
+              "missing": 2
+            },
+            "tools": 0,
+            "tool_errors": 0
+          },
+          "native3072": {
+            "n": 2,
+            "correct": 0,
+            "accuracy": 0,
+            "output": 3072,
+            "input": 452,
+            "prefill": 1,
+            "seconds": 64.46340764997876,
+            "p95": 65.62784869997995,
+            "calls": 1,
+            "invalid": 2,
+            "truncated": 2,
+            "robust": 0,
+            "routes": {
+              "": 2
+            },
+            "formats": {
+              "missing": 2
+            },
+            "tools": 0,
+            "tool_errors": 0
+          }
+        },
+        "contrasts": {
+          "native3072-native1024": {
+            "n": 2,
+            "delta": 0,
+            "wins": 0,
+            "losses": 0,
+            "bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mcnemar_exact": 1,
+            "http_s_delta": 43.72956144998898,
+            "output_delta": 2048
+          }
+        },
+        "token_pareto": [
+          "native1024"
+        ],
+        "latency_pareto": [
+          "native1024"
+        ],
+        "calibration": {}
+      },
+      "math4": {
+        "methods": {
+          "native1024": {
+            "n": 2,
+            "correct": 0,
+            "accuracy": 0,
+            "output": 1024,
+            "input": 79.5,
+            "prefill": 78,
+            "seconds": 19.32668064997415,
+            "p95": 19.362754000001587,
+            "calls": 1,
+            "invalid": 2,
+            "truncated": 2,
+            "robust": 0,
+            "routes": {
+              "": 2
+            },
+            "formats": {
+              "missing": 2
+            },
+            "tools": 0,
+            "tool_errors": 0
+          },
+          "native3072": {
+            "n": 2,
+            "correct": 1,
+            "accuracy": 0.5,
+            "output": 2076,
+            "input": 79.5,
+            "prefill": 1,
+            "seconds": 41.02245029999176,
+            "p95": 61.63244359998498,
+            "calls": 1,
+            "invalid": 1,
+            "truncated": 1,
+            "robust": 0,
+            "routes": {
+              "": 2
+            },
+            "formats": {
+              "boxed": 1,
+              "missing": 1
+            },
+            "tools": 0,
+            "tool_errors": 0
+          }
+        },
+        "contrasts": {
+          "native3072-native1024": {
+            "n": 2,
+            "delta": 0.5,
+            "wins": 1,
+            "losses": 0,
+            "bootstrap95": [
+              0.0,
+              1.0
+            ],
+            "mcnemar_exact": 1,
+            "http_s_delta": 21.69576965001761,
+            "output_delta": 1052
+          }
+        },
+        "token_pareto": [
+          "native1024",
+          "native3072"
+        ],
+        "latency_pareto": [
+          "native1024",
+          "native3072"
+        ],
+        "calibration": {}
+      },
+      "math5": {
+        "methods": {
+          "native1024": {
+            "n": 2,
+            "correct": 0,
+            "accuracy": 0,
+            "output": 1024,
+            "input": 63.5,
+            "prefill": 60.5,
+            "seconds": 19.581166600022698,
+            "p95": 19.805041900021024,
+            "calls": 1,
+            "invalid": 2,
+            "truncated": 2,
+            "robust": 0,
+            "routes": {
+              "": 2
+            },
+            "formats": {
+              "missing": 2
+            },
+            "tools": 0,
+            "tool_errors": 0
+          },
+          "native3072": {
+            "n": 2,
+            "correct": 1,
+            "accuracy": 0.5,
+            "output": 2466,
+            "input": 63.5,
+            "prefill": 1,
+            "seconds": 49.54521525002201,
+            "p95": 62.1000663000159,
+            "calls": 1,
+            "invalid": 1,
+            "truncated": 1,
+            "robust": 0,
+            "routes": {
+              "": 2
+            },
+            "formats": {
+              "boxed": 1,
+              "missing": 1
+            },
+            "tools": 0,
+            "tool_errors": 0
+          }
+        },
+        "contrasts": {
+          "native3072-native1024": {
+            "n": 2,
+            "delta": 0.5,
+            "wins": 1,
+            "losses": 0,
+            "bootstrap95": [
+              0.0,
+              1.0
+            ],
+            "mcnemar_exact": 1,
+            "http_s_delta": 29.964048649999313,
+            "output_delta": 1442
+          }
+        },
+        "token_pareto": [
+          "native1024",
+          "native3072"
+        ],
+        "latency_pareto": [
+          "native1024",
+          "native3072"
+        ],
+        "calibration": {}
+      }
+    },
+    "hardware": {
+      "calls": 12,
+      "input": 2380,
+      "prefill": 1181,
+      "output": 21372,
+      "rate_median": 50.71703147544481,
+      "http_s": 429.34553329995833,
+      "wall_s": 430.018421899993,
+      "max_reserved": 3869,
+      "log_sha256": "a7410a413fb7e014625ceb6386b19cc3678a567929368b1f003c294c1d49f4a9",
+      "peak_MiB": 3224,
+      "peak_C": 87,
+      "samples": 850
+    }
+  }
+}

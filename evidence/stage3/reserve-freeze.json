@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-29T07:55:13.325580+00:00",
+  "plan": "Same six items and seeds, 1024 total generated, 768 internal reasoning via LLAMA_ARG_THINK_BUDGET",
+  "files": {
+    "stage3/reserve.py": "856c79d5397fcd91f69174cc214873156ef75bc28d280359cbd294a5292027a8",
+    "stage3/client.py": "03254b366f73de422956dbb75c86f1940d606b2b53956810476835ef7905ec4a",
+    "stage3/gpu.py": "3f8411e5bd3d13a0df5edb698666b92d365e19282d18e4f00facaf65f99f1cf3",
+    "evidence/stage3/native-freeze.json": "3e9bffd8ada1e1fb230a2e052244e3343bac8f6375c14bc849174ae89809f32f",
+    "data/stage3/native.json": "9421d2efac26c7bfcd26049071bf3b76e336829f17d24759816b5931bd971ff6"
+  }
+}

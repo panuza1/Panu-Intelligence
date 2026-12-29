@@ -1,0 +1,12 @@
+# Preserve the byte-level line endings pinned by Stage 3.
+stage3/*.py text eol=lf
+stage3/gpu.py text eol=crlf
+docs/STAGE3*.md text eol=lf
+panu/benchmark.py text eol=lf
+panu/tasks.py text eol=lf
+stage2/cm_nsv.py text eol=lf
+stage2/sandbox.py text eol=lf
+semantics/run.py text eol=lf
+semantics/solver.py text eol=lf
+semantics/translator.py text eol=lf
+evidence/stage2a/scored.jsonl text eol=crlf

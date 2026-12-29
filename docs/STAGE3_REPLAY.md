@@ -38,3 +38,23 @@ python -m stage3.archive
 Freeze files in the tracked evidence are needed before inference. For an interrupted run, the draw cache reuses completed identities. Launch a fresh GPU telemetry folder and retain both sessions, since the one-session audit must then be reconciled across restarts.
 
 The sampled AIME labels and public questions are regenerated locally. The archive includes a small observed leaderboard extract. For provenance checks, retrieve the competition table directly from MathArena. See [MathArena](https://matharena.ai/?comp=aime--aime_2025) and the [pinned exam dataset](https://huggingface.co/datasets/MathArena/aime_2025/tree/c94da77eb22bbd6439e62a323bec18493a421302).
+
+## Use the calibrated router on a new question
+
+Put one public question in a UTF-8 text file. From the project root, use the same full offload and cache settings as the benchmark. The online entry point requests the first modality, checks its confidence, and calls the complementary modality only when needed. The final status includes the model-call count and generated tokens.
+
+```powershell
+python -m stage3.gpu runs/solve-gpu stage3.solve question.txt --out runs/solve/draws.jsonl
+python -m stage3.online_audit
+```
+
+Use a fresh output directory for each solve. The audit compares each online route's recorded decisions and calls against the all-branches benchmark. The benchmark measures actual model draws and simulates skipping unneeded ones. Prefix-cache hits can differ when a router runs online.
+
+For the exploratory thinking-reserve run, set the server environment only in the shell used to launch it.
+
+```powershell
+$env:LLAMA_ARG_THINK_BUDGET='768'
+python -m stage3.gpu --thinking evidence/stage3/reserve-gpu stage3.reserve
+Remove-Item Env:LLAMA_ARG_THINK_BUDGET
+python -m stage3.reserve replay
+```

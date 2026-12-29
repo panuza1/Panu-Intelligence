@@ -10,3 +10,5 @@ semantics/run.py text eol=lf
 semantics/solver.py text eol=lf
 semantics/translator.py text eol=lf
 evidence/stage2a/scored.jsonl text eol=crlf
+stage4/*.py text eol=lf
+docs/STAGE4*.md text eol=lf

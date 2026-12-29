@@ -1,0 +1,42 @@
+{
+  "hardware": {
+    "stress": {
+      "calls": 2,
+      "input": 13929,
+      "prefill": 13869,
+      "output": 436,
+      "rate_median": 38.11435010271944,
+      "http_s": 21.454310200060718,
+      "wall_s": 21.770715299993753,
+      "max_reserved": 7484,
+      "log_sha256": "34fae008adf0c942cf90df3d0d136f0ac7149c808b66c1a6ae60832dca98cce4",
+      "peak_MiB": 3543,
+      "peak_C": 68,
+      "samples": 48
+    }
+  },
+  "suites": {
+    "stress": {
+      "methods": {
+        "direct_long_input": {
+          "n": 2,
+          "correct": 0,
+          "generated": 218,
+          "input": 6964.5,
+          "processed": 6934.5,
+          "http_s": 10.727155100030359,
+          "calls": 1,
+          "invalid": 0,
+          "length_stops": 0,
+          "p95": 11.109579000039957,
+          "routes": {
+            "": 2
+          },
+          "operations": {},
+          "deep_joins": 0
+        }
+      },
+      "contrasts": {}
+    }
+  }
+}

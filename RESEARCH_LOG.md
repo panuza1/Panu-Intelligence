@@ -119,3 +119,13 @@ Chronological scientific record of hypotheses, experiments, ablations, negative 
 
 - Finished the matched 3,072-token audit with two new direct requests and four replayed natural stops. Direct solved 3/6 at 18.9 s/item, native 2/6 at 51.7 s/item, exact p=1.0. Both longer direct AIME attempts parsed and remained wrong.
 - Ran 8,192-context preflights with the same 7,609-token prompt. All 37 layers on CUDA. q8_0 held at 3,540 MiB and q4_0 at 3,252 MiB, both returned 893. Verified all 568 physical draws, 122,567 generated tokens and 12 sessions across Stage 3. Ran a clean-checkout replay and 43 tests. The GPU and sampler have exited.
+
+## Stage 4 long context, decomposition and exact search
+
+- Started from cd33c36 and replayed 900 Stage 3 decisions and all 568 physical calls. Built separate Stage 4 data: four MATH development problems, 20 unseen contest test problems (12 MATH L4/5 and eight AIME), six preselected audit items and two large public scheduling instances.
+- The first stress input tokenized to 8,265 before generation and was rejected. Kept its config and initial freeze. Reduced the number of scheduling shifts, rebuilt the stress inputs and froze their digests. The revised 6,972- and 6,957-token prompts completed at 8,192 context with 37/37 CUDA offload and 3,543 MiB peak. Both direct Qwen answers were wrong and untruncated. Independent CPU paths certified the correct fees 321 and 273.
+- Built recursive executable decomposition with numerical prerequisites, a typed arithmetic join, memoization, depth and token limits, backtracking, and a direct fallback. Froze the development tournament and matched-budget contrasts. Native audit is underway.
+- Resource-constrained CPU search on 72 new planning graphs at 128 node visits reached 30/72 with fee order, 56/72 with an order selected on 24 development graphs (29W/3L, McNemar p=2.56e-6), and 65/72 with dual lower bounds (9W/0L, p=.003906). At 512 visits the dual version certified all 72. Median elapsed time at 128 visits was 228 us learned, 380 us dual and 509 us exact dense reference. This is a classical control and a strategy transfer result, independent of Qwen accuracy.
+
+- Re-scored all four MathArena GPT-5.2 trials on each current AIME item, 32/32 correct across eight questions. Frozen model comparisons exclude all frontier trace material from prompts.
+- Added a finite-domain compiler and separate held-out constrained-search study. The DSL exposes domains, integer constraints and aggregates. Prefix interval pruning preserves exact solutions. Compare with single-pass Qwen at the same 512-token cap.

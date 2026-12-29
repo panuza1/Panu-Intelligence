@@ -1,0 +1,7234 @@
+{
+  "summary": {
+    "dense": {
+      "n": 360,
+      "median_us": 508.9,
+      "mean_us": 544.9661111111111
+    },
+    "learned": {
+      "n": 360,
+      "median_us": 227.65,
+      "mean_us": 232.74833333333333
+    },
+    "dual": {
+      "n": 360,
+      "median_us": 379.9,
+      "mean_us": 393.5230555555556
+    },
+    "fee_order": {
+      "n": 360,
+      "median_us": 222.75,
+      "mean_us": 229.13666666666666
+    }
+  },
+  "rows": {
+    "dense": [
+      {
+        "seed": 440500,
+        "repeat": 0,
+        "nanoseconds": 528000
+      },
+      {
+        "seed": 440501,
+        "repeat": 0,
+        "nanoseconds": 750000
+      },
+      {
+        "seed": 440502,
+        "repeat": 0,
+        "nanoseconds": 146000
+      },
+      {
+        "seed": 440503,
+        "repeat": 0,
+        "nanoseconds": 328900
+      },
+      {
+        "seed": 440504,
+        "repeat": 0,
+        "nanoseconds": 846000
+      },
+      {
+        "seed": 440505,
+        "repeat": 0,
+        "nanoseconds": 336700
+      },
+      {
+        "seed": 440506,
+        "repeat": 0,
+        "nanoseconds": 500400
+      },
+      {
+        "seed": 440507,
+        "repeat": 0,
+        "nanoseconds": 904600
+      },
+      {
+        "seed": 440508,
+        "repeat": 0,
+        "nanoseconds": 344700
+      },
+      {
+        "seed": 440509,
+        "repeat": 0,
+        "nanoseconds": 526300
+      },
+      {
+        "seed": 440510,
+        "repeat": 0,
+        "nanoseconds": 923000
+      },
+      {
+        "seed": 440511,
+        "repeat": 0,
+        "nanoseconds": 281200
+      },
+      {
+        "seed": 440512,
+        "repeat": 0,
+        "nanoseconds": 362500
+      },
+      {
+        "seed": 440513,
+        "repeat": 0,
+        "nanoseconds": 883200
+      },
+      {
+        "seed": 440514,
+        "repeat": 0,
+        "nanoseconds": 301500
+      },
+      {
+        "seed": 440515,
+        "repeat": 0,
+        "nanoseconds": 532300
+      },
+      {
+        "seed": 440516,
+        "repeat": 0,
+        "nanoseconds": 849300
+      },
+      {
+        "seed": 440517,
+        "repeat": 0,
+        "nanoseconds": 196900
+      },
+      {
+        "seed": 440518,
+        "repeat": 0,
+        "nanoseconds": 522600
+      },
+      {
+        "seed": 440519,
+        "repeat": 0,
+        "nanoseconds": 970900
+      },
+      {
+        "seed": 440520,
+        "repeat": 0,
+        "nanoseconds": 295500
+      },
+      {
+        "seed": 440521,
+        "repeat": 0,
+        "nanoseconds": 630500
+      },
+      {
+        "seed": 440522,
+        "repeat": 0,
+        "nanoseconds": 961800
+      },
+      {
+        "seed": 440523,
+        "repeat": 0,
+        "nanoseconds": 312400
+      },
+      {
+        "seed": 440524,
+        "repeat": 0,
+        "nanoseconds": 576900
+      },
+      {
+        "seed": 440525,
+        "repeat": 0,
+        "nanoseconds": 1143600
+      },
+      {
+        "seed": 440526,
+        "repeat": 0,
+        "nanoseconds": 496300
+      },
+      {
+        "seed": 440527,
+        "repeat": 0,
+        "nanoseconds": 519600
+      },
+      {
+        "seed": 440528,
+        "repeat": 0,
+        "nanoseconds": 778300
+      },
+      {
+        "seed": 440529,
+        "repeat": 0,
+        "nanoseconds": 322100
+      },
+      {
+        "seed": 440530,
+        "repeat": 0,
+        "nanoseconds": 527000
+      },
+      {
+        "seed": 440531,
+        "repeat": 0,
+        "nanoseconds": 744600
+      },
+      {
+        "seed": 440532,
+        "repeat": 0,
+        "nanoseconds": 351400
+      },
+      {
+        "seed": 440533,
+        "repeat": 0,
+        "nanoseconds": 562600
+      },
+      {
+        "seed": 440534,
+        "repeat": 0,
+        "nanoseconds": 965200
+      },
+      {
+        "seed": 440535,
+        "repeat": 0,
+        "nanoseconds": 174500
+      },
+      {
+        "seed": 440536,
+        "repeat": 0,
+        "nanoseconds": 406000
+      },
+      {
+        "seed": 440537,
+        "repeat": 0,
+        "nanoseconds": 693700
+      },
+      {
+        "seed": 440538,
+        "repeat": 0,
+        "nanoseconds": 277500
+      },
+      {
+        "seed": 440539,
+        "repeat": 0,
+        "nanoseconds": 349000
+      },
+      {
+        "seed": 440540,
+        "repeat": 0,
+        "nanoseconds": 780100
+      },
+      {
+        "seed": 440541,
+        "repeat": 0,
+        "nanoseconds": 381400
+      },
+      {
+        "seed": 440542,
+        "repeat": 0,
+        "nanoseconds": 568500
+      },
+      {
+        "seed": 440543,
+        "repeat": 0,
+        "nanoseconds": 900200
+      },
+      {
+        "seed": 440544,
+        "repeat": 0,
+        "nanoseconds": 246800
+      },
+      {
+        "seed": 440545,
+        "repeat": 0,
+        "nanoseconds": 733300
+      },
+      {
+        "seed": 440546,
+        "repeat": 0,
+        "nanoseconds": 730700
+      },
+      {
+        "seed": 440547,
+        "repeat": 0,
+        "nanoseconds": 218700
+      },
+      {
+        "seed": 440548,
+        "repeat": 0,
+        "nanoseconds": 538200
+      },
+      {
+        "seed": 440549,
+        "repeat": 0,
+        "nanoseconds": 782300
+      },
+      {
+        "seed": 440550,
+        "repeat": 0,
+        "nanoseconds": 296800
+      },
+      {
+        "seed": 440551,
+        "repeat": 0,
+        "nanoseconds": 472600
+      },
+      {
+        "seed": 440552,
+        "repeat": 0,
+        "nanoseconds": 989400
+      },
+      {
+        "seed": 440553,
+        "repeat": 0,
+        "nanoseconds": 242500
+      },
+      {
+        "seed": 440554,
+        "repeat": 0,
+        "nanoseconds": 597000
+      },
+      {
+        "seed": 440555,
+        "repeat": 0,
+        "nanoseconds": 859900
+      },
+      {
+        "seed": 440556,
+        "repeat": 0,
+        "nanoseconds": 275500
+      },
+      {
+        "seed": 440557,
+        "repeat": 0,
+        "nanoseconds": 498900
+      },
+      {
+        "seed": 440558,
+        "repeat": 0,
+        "nanoseconds": 808500
+      },
+      {
+        "seed": 440559,
+        "repeat": 0,
+        "nanoseconds": 324700
+      },
+      {
+        "seed": 440560,
+        "repeat": 0,
+        "nanoseconds": 454600
+      },
+      {
+        "seed": 440561,
+        "repeat": 0,
+        "nanoseconds": 765300
+      },
+      {
+        "seed": 440562,
+        "repeat": 0,
+        "nanoseconds": 201900
+      },
+      {
+        "seed": 440563,
+        "repeat": 0,
+        "nanoseconds": 578500
+      },
+      {
+        "seed": 440564,
+        "repeat": 0,
+        "nanoseconds": 589500
+      },
+      {
+        "seed": 440565,
+        "repeat": 0,
+        "nanoseconds": 227200
+      },
+      {
+        "seed": 440566,
+        "repeat": 0,
+        "nanoseconds": 517100
+      },
+      {
+        "seed": 440567,
+        "repeat": 0,
+        "nanoseconds": 1222900
+      },
+      {
+        "seed": 440568,
+        "repeat": 0,
+        "nanoseconds": 175300
+      },
+      {
+        "seed": 440569,
+        "repeat": 0,
+        "nanoseconds": 524300
+      },
+      {
+        "seed": 440570,
+        "repeat": 0,
+        "nanoseconds": 851000
+      },
+      {
+        "seed": 440571,
+        "repeat": 0,
+        "nanoseconds": 322000
+      },
+      {
+        "seed": 440500,
+        "repeat": 1,
+        "nanoseconds": 521100
+      },
+      {
+        "seed": 440501,
+        "repeat": 1,
+        "nanoseconds": 724500
+      },
+      {
+        "seed": 440502,
+        "repeat": 1,
+        "nanoseconds": 133100
+      },
+      {
+        "seed": 440503,
+        "repeat": 1,
+        "nanoseconds": 273700
+      },
+      {
+        "seed": 440504,
+        "repeat": 1,
+        "nanoseconds": 754000
+      },
+      {
+        "seed": 440505,
+        "repeat": 1,
+        "nanoseconds": 333200
+      },
+      {
+        "seed": 440506,
+        "repeat": 1,
+        "nanoseconds": 509300
+      },
+      {
+        "seed": 440507,
+        "repeat": 1,
+        "nanoseconds": 881000
+      },
+      {
+        "seed": 440508,
+        "repeat": 1,
+        "nanoseconds": 349100
+      },
+      {
+        "seed": 440509,
+        "repeat": 1,
+        "nanoseconds": 504000
+      },
+      {
+        "seed": 440510,
+        "repeat": 1,
+        "nanoseconds": 729300
+      },
+      {
+        "seed": 440511,
+        "repeat": 1,
+        "nanoseconds": 263100
+      },
+      {
+        "seed": 440512,
+        "repeat": 1,
+        "nanoseconds": 370400
+      },
+      {
+        "seed": 440513,
+        "repeat": 1,
+        "nanoseconds": 1236800
+      },
+      {
+        "seed": 440514,
+        "repeat": 1,
+        "nanoseconds": 322800
+      },
+      {
+        "seed": 440515,
+        "repeat": 1,
+        "nanoseconds": 540200
+      },
+      {
+        "seed": 440516,
+        "repeat": 1,
+        "nanoseconds": 1071900
+      },
+      {
+        "seed": 440517,
+        "repeat": 1,
+        "nanoseconds": 185800
+      },
+      {
+        "seed": 440518,
+        "repeat": 1,
+        "nanoseconds": 392700
+      },
+      {
+        "seed": 440519,
+        "repeat": 1,
+        "nanoseconds": 878700
+      },
+      {
+        "seed": 440520,
+        "repeat": 1,
+        "nanoseconds": 374800
+      },
+      {
+        "seed": 440521,
+        "repeat": 1,
+        "nanoseconds": 556900
+      },
+      {
+        "seed": 440522,
+        "repeat": 1,
+        "nanoseconds": 830400
+      },
+      {
+        "seed": 440523,
+        "repeat": 1,
+        "nanoseconds": 265000
+      },
+      {
+        "seed": 440524,
+        "repeat": 1,
+        "nanoseconds": 506600
+      },
+      {
+        "seed": 440525,
+        "repeat": 1,
+        "nanoseconds": 1051600
+      },
+      {
+        "seed": 440526,
+        "repeat": 1,
+        "nanoseconds": 334100
+      },
+      {
+        "seed": 440527,
+        "repeat": 1,
+        "nanoseconds": 495400
+      },
+      {
+        "seed": 440528,
+        "repeat": 1,
+        "nanoseconds": 769200
+      },
+      {
+        "seed": 440529,
+        "repeat": 1,
+        "nanoseconds": 332500
+      },
+      {
+        "seed": 440530,
+        "repeat": 1,
+        "nanoseconds": 614200
+      },
+      {
+        "seed": 440531,
+        "repeat": 1,
+        "nanoseconds": 718600
+      },
+      {
+        "seed": 440532,
+        "repeat": 1,
+        "nanoseconds": 336500
+      },
+      {
+        "seed": 440533,
+        "repeat": 1,
+        "nanoseconds": 534500
+      },
+      {
+        "seed": 440534,
+        "repeat": 1,
+        "nanoseconds": 755100
+      },
+      {
+        "seed": 440535,
+        "repeat": 1,
+        "nanoseconds": 165200
+      },
+      {
+        "seed": 440536,
+        "repeat": 1,
+        "nanoseconds": 414100
+      },
+      {
+        "seed": 440537,
+        "repeat": 1,
+        "nanoseconds": 755200
+      },
+      {
+        "seed": 440538,
+        "repeat": 1,
+        "nanoseconds": 297600
+      },
+      {
+        "seed": 440539,
+        "repeat": 1,
+        "nanoseconds": 378800
+      },
+      {
+        "seed": 440540,
+        "repeat": 1,
+        "nanoseconds": 830900
+      },
+      {
+        "seed": 440541,
+        "repeat": 1,
+        "nanoseconds": 420600
+      },
+      {
+        "seed": 440542,
+        "repeat": 1,
+        "nanoseconds": 645600
+      },
+      {
+        "seed": 440543,
+        "repeat": 1,
+        "nanoseconds": 906900
+      },
+      {
+        "seed": 440544,
+        "repeat": 1,
+        "nanoseconds": 195800
+      },
+      {
+        "seed": 440545,
+        "repeat": 1,
+        "nanoseconds": 953300
+      },
+      {
+        "seed": 440546,
+        "repeat": 1,
+        "nanoseconds": 1007900
+      },
+      {
+        "seed": 440547,
+        "repeat": 1,
+        "nanoseconds": 263700
+      },
+      {
+        "seed": 440548,
+        "repeat": 1,
+        "nanoseconds": 680900
+      },
+      {
+        "seed": 440549,
+        "repeat": 1,
+        "nanoseconds": 987600
+      },
+      {
+        "seed": 440550,
+        "repeat": 1,
+        "nanoseconds": 348300
+      },
+      {
+        "seed": 440551,
+        "repeat": 1,
+        "nanoseconds": 435800
+      },
+      {
+        "seed": 440552,
+        "repeat": 1,
+        "nanoseconds": 1225300
+      },
+      {
+        "seed": 440553,
+        "repeat": 1,
+        "nanoseconds": 278100
+      },
+      {
+        "seed": 440554,
+        "repeat": 1,
+        "nanoseconds": 573800
+      },
+      {
+        "seed": 440555,
+        "repeat": 1,
+        "nanoseconds": 1229800
+      },
+      {
+        "seed": 440556,
+        "repeat": 1,
+        "nanoseconds": 293400
+      },
+      {
+        "seed": 440557,
+        "repeat": 1,
+        "nanoseconds": 505600
+      },
+      {
+        "seed": 440558,
+        "repeat": 1,
+        "nanoseconds": 764500
+      },
+      {
+        "seed": 440559,
+        "repeat": 1,
+        "nanoseconds": 230900
+      },
+      {
+        "seed": 440560,
+        "repeat": 1,
+        "nanoseconds": 596700
+      },
+      {
+        "seed": 440561,
+        "repeat": 1,
+        "nanoseconds": 990600
+      },
+      {
+        "seed": 440562,
+        "repeat": 1,
+        "nanoseconds": 261300
+      },
+      {
+        "seed": 440563,
+        "repeat": 1,
+        "nanoseconds": 762500
+      },
+      {
+        "seed": 440564,
+        "repeat": 1,
+        "nanoseconds": 813200
+      },
+      {
+        "seed": 440565,
+        "repeat": 1,
+        "nanoseconds": 276700
+      },
+      {
+        "seed": 440566,
+        "repeat": 1,
+        "nanoseconds": 649000
+      },
+      {
+        "seed": 440567,
+        "repeat": 1,
+        "nanoseconds": 945500
+      },
+      {
+        "seed": 440568,
+        "repeat": 1,
+        "nanoseconds": 148600
+      },
+      {
+        "seed": 440569,
+        "repeat": 1,
+        "nanoseconds": 465200
+      },
+      {
+        "seed": 440570,
+        "repeat": 1,
+        "nanoseconds": 749600
+      },
+      {
+        "seed": 440571,
+        "repeat": 1,
+        "nanoseconds": 305900
+      },
+      {
+        "seed": 440500,
+        "repeat": 2,
+        "nanoseconds": 500000
+      },
+      {
+        "seed": 440501,
+        "repeat": 2,
+        "nanoseconds": 686300
+      },
+      {
+        "seed": 440502,
+        "repeat": 2,
+        "nanoseconds": 130700
+      },
+      {
+        "seed": 440503,
+        "repeat": 2,
+        "nanoseconds": 289100
+      },
+      {
+        "seed": 440504,
+        "repeat": 2,
+        "nanoseconds": 795800
+      },
+      {
+        "seed": 440505,
+        "repeat": 2,
+        "nanoseconds": 301500
+      },
+      {
+        "seed": 440506,
+        "repeat": 2,
+        "nanoseconds": 457600
+      },
+      {
+        "seed": 440507,
+        "repeat": 2,
+        "nanoseconds": 761300
+      },
+      {
+        "seed": 440508,
+        "repeat": 2,
+        "nanoseconds": 306100
+      },
+      {
+        "seed": 440509,
+        "repeat": 2,
+        "nanoseconds": 480300
+      },
+      {
+        "seed": 440510,
+        "repeat": 2,
+        "nanoseconds": 639600
+      },
+      {
+        "seed": 440511,
+        "repeat": 2,
+        "nanoseconds": 237300
+      },
+      {
+        "seed": 440512,
+        "repeat": 2,
+        "nanoseconds": 337700
+      },
+      {
+        "seed": 440513,
+        "repeat": 2,
+        "nanoseconds": 852100
+      },
+      {
+        "seed": 440514,
+        "repeat": 2,
+        "nanoseconds": 278600
+      },
+      {
+        "seed": 440515,
+        "repeat": 2,
+        "nanoseconds": 484200
+      },
+      {
+        "seed": 440516,
+        "repeat": 2,
+        "nanoseconds": 785600
+      },
+      {
+        "seed": 440517,
+        "repeat": 2,
+        "nanoseconds": 173300
+      },
+      {
+        "seed": 440518,
+        "repeat": 2,
+        "nanoseconds": 385400
+      },
+      {
+        "seed": 440519,
+        "repeat": 2,
+        "nanoseconds": 879700
+      },
+      {
+        "seed": 440520,
+        "repeat": 2,
+        "nanoseconds": 287300
+      },
+      {
+        "seed": 440521,
+        "repeat": 2,
+        "nanoseconds": 588200
+      },
+      {
+        "seed": 440522,
+        "repeat": 2,
+        "nanoseconds": 1090200
+      },
+      {
+        "seed": 440523,
+        "repeat": 2,
+        "nanoseconds": 265500
+      },
+      {
+        "seed": 440524,
+        "repeat": 2,
+        "nanoseconds": 488400
+      },
+      {
+        "seed": 440525,
+        "repeat": 2,
+        "nanoseconds": 968600
+      },
+      {
+        "seed": 440526,
+        "repeat": 2,
+        "nanoseconds": 301100
+      },
+      {
+        "seed": 440527,
+        "repeat": 2,
+        "nanoseconds": 462500
+      },
+      {
+        "seed": 440528,
+        "repeat": 2,
+        "nanoseconds": 721200
+      },
+      {
+        "seed": 440529,
+        "repeat": 2,
+        "nanoseconds": 305300
+      },
+      {
+        "seed": 440530,
+        "repeat": 2,
+        "nanoseconds": 542700
+      },
+      {
+        "seed": 440531,
+        "repeat": 2,
+        "nanoseconds": 834800
+      },
+      {
+        "seed": 440532,
+        "repeat": 2,
+        "nanoseconds": 1173600
+      },
+      {
+        "seed": 440533,
+        "repeat": 2,
+        "nanoseconds": 556200
+      },
+      {
+        "seed": 440534,
+        "repeat": 2,
+        "nanoseconds": 790000
+      },
+      {
+        "seed": 440535,
+        "repeat": 2,
+        "nanoseconds": 179600
+      },
+      {
+        "seed": 440536,
+        "repeat": 2,
+        "nanoseconds": 432300
+      },
+      {
+        "seed": 440537,
+        "repeat": 2,
+        "nanoseconds": 761100
+      },
+      {
+        "seed": 440538,
+        "repeat": 2,
+        "nanoseconds": 404400
+      },
+      {
+        "seed": 440539,
+        "repeat": 2,
+        "nanoseconds": 448200
+      },
+      {
+        "seed": 440540,
+        "repeat": 2,
+        "nanoseconds": 846800
+      },
+      {
+        "seed": 440541,
+        "repeat": 2,
+        "nanoseconds": 403900
+      },
+      {
+        "seed": 440542,
+        "repeat": 2,
+        "nanoseconds": 585600
+      },
+      {
+        "seed": 440543,
+        "repeat": 2,
+        "nanoseconds": 854600
+      },
+      {
+        "seed": 440544,
+        "repeat": 2,
+        "nanoseconds": 186200
+      },
+      {
+        "seed": 440545,
+        "repeat": 2,
+        "nanoseconds": 599100
+      },
+      {
+        "seed": 440546,
+        "repeat": 2,
+        "nanoseconds": 714400
+      },
+      {
+        "seed": 440547,
+        "repeat": 2,
+        "nanoseconds": 198900
+      },
+      {
+        "seed": 440548,
+        "repeat": 2,
+        "nanoseconds": 481400
+      },
+      {
+        "seed": 440549,
+        "repeat": 2,
+        "nanoseconds": 677600
+      },
+      {
+        "seed": 440550,
+        "repeat": 2,
+        "nanoseconds": 256400
+      },
+      {
+        "seed": 440551,
+        "repeat": 2,
+        "nanoseconds": 405300
+      },
+      {
+        "seed": 440552,
+        "repeat": 2,
+        "nanoseconds": 891500
+      },
+      {
+        "seed": 440553,
+        "repeat": 2,
+        "nanoseconds": 212700
+      },
+      {
+        "seed": 440554,
+        "repeat": 2,
+        "nanoseconds": 430000
+      },
+      {
+        "seed": 440555,
+        "repeat": 2,
+        "nanoseconds": 1007000
+      },
+      {
+        "seed": 440556,
+        "repeat": 2,
+        "nanoseconds": 288300
+      },
+      {
+        "seed": 440557,
+        "repeat": 2,
+        "nanoseconds": 495200
+      },
+      {
+        "seed": 440558,
+        "repeat": 2,
+        "nanoseconds": 764000
+      },
+      {
+        "seed": 440559,
+        "repeat": 2,
+        "nanoseconds": 227500
+      },
+      {
+        "seed": 440560,
+        "repeat": 2,
+        "nanoseconds": 452900
+      },
+      {
+        "seed": 440561,
+        "repeat": 2,
+        "nanoseconds": 774500
+      },
+      {
+        "seed": 440562,
+        "repeat": 2,
+        "nanoseconds": 215700
+      },
+      {
+        "seed": 440563,
+        "repeat": 2,
+        "nanoseconds": 637800
+      },
+      {
+        "seed": 440564,
+        "repeat": 2,
+        "nanoseconds": 817500
+      },
+      {
+        "seed": 440565,
+        "repeat": 2,
+        "nanoseconds": 228800
+      },
+      {
+        "seed": 440566,
+        "repeat": 2,
+        "nanoseconds": 510700
+      },
+      {
+        "seed": 440567,
+        "repeat": 2,
+        "nanoseconds": 883200
+      },
+      {
+        "seed": 440568,
+        "repeat": 2,
+        "nanoseconds": 149500
+      },
+      {
+        "seed": 440569,
+        "repeat": 2,
+        "nanoseconds": 472900
+      },
+      {
+        "seed": 440570,
+        "repeat": 2,
+        "nanoseconds": 779500
+      },
+      {
+        "seed": 440571,
+        "repeat": 2,
+        "nanoseconds": 326500
+      },
+      {
+        "seed": 440500,
+        "repeat": 3,
+        "nanoseconds": 508500
+      },
+      {
+        "seed": 440501,
+        "repeat": 3,
+        "nanoseconds": 740100
+      },
+      {
+        "seed": 440502,
+        "repeat": 3,
+        "nanoseconds": 189600
+      },
+      {
+        "seed": 440503,
+        "repeat": 3,
+        "nanoseconds": 387700
+      },
+      {
+        "seed": 440504,
+        "repeat": 3,
+        "nanoseconds": 1076100
+      },
+      {
+        "seed": 440505,
+        "repeat": 3,
+        "nanoseconds": 345200
+      },
+      {
+        "seed": 440506,
+        "repeat": 3,
+        "nanoseconds": 474400
+      },
+      {
+        "seed": 440507,
+        "repeat": 3,
+        "nanoseconds": 824300
+      },
+      {
+        "seed": 440508,
+        "repeat": 3,
+        "nanoseconds": 325900
+      },
+      {
+        "seed": 440509,
+        "repeat": 3,
+        "nanoseconds": 580500
+      },
+      {
+        "seed": 440510,
+        "repeat": 3,
+        "nanoseconds": 688200
+      },
+      {
+        "seed": 440511,
+        "repeat": 3,
+        "nanoseconds": 249300
+      },
+      {
+        "seed": 440512,
+        "repeat": 3,
+        "nanoseconds": 330400
+      },
+      {
+        "seed": 440513,
+        "repeat": 3,
+        "nanoseconds": 832100
+      },
+      {
+        "seed": 440514,
+        "repeat": 3,
+        "nanoseconds": 279700
+      },
+      {
+        "seed": 440515,
+        "repeat": 3,
+        "nanoseconds": 525200
+      },
+      {
+        "seed": 440516,
+        "repeat": 3,
+        "nanoseconds": 804100
+      },
+      {
+        "seed": 440517,
+        "repeat": 3,
+        "nanoseconds": 176400
+      },
+      {
+        "seed": 440518,
+        "repeat": 3,
+        "nanoseconds": 383500
+      },
+      {
+        "seed": 440519,
+        "repeat": 3,
+        "nanoseconds": 867200
+      },
+      {
+        "seed": 440520,
+        "repeat": 3,
+        "nanoseconds": 257300
+      },
+      {
+        "seed": 440521,
+        "repeat": 3,
+        "nanoseconds": 523900
+      },
+      {
+        "seed": 440522,
+        "repeat": 3,
+        "nanoseconds": 811500
+      },
+      {
+        "seed": 440523,
+        "repeat": 3,
+        "nanoseconds": 254400
+      },
+      {
+        "seed": 440524,
+        "repeat": 3,
+        "nanoseconds": 469600
+      },
+      {
+        "seed": 440525,
+        "repeat": 3,
+        "nanoseconds": 951500
+      },
+      {
+        "seed": 440526,
+        "repeat": 3,
+        "nanoseconds": 311300
+      },
+      {
+        "seed": 440527,
+        "repeat": 3,
+        "nanoseconds": 463800
+      },
+      {
+        "seed": 440528,
+        "repeat": 3,
+        "nanoseconds": 744900
+      },
+      {
+        "seed": 440529,
+        "repeat": 3,
+        "nanoseconds": 304900
+      },
+      {
+        "seed": 440530,
+        "repeat": 3,
+        "nanoseconds": 524000
+      },
+      {
+        "seed": 440531,
+        "repeat": 3,
+        "nanoseconds": 1000500
+      },
+      {
+        "seed": 440532,
+        "repeat": 3,
+        "nanoseconds": 343000
+      },
+      {
+        "seed": 440533,
+        "repeat": 3,
+        "nanoseconds": 588400
+      },
+      {
+        "seed": 440534,
+        "repeat": 3,
+        "nanoseconds": 769900
+      },
+      {
+        "seed": 440535,
+        "repeat": 3,
+        "nanoseconds": 150900
+      },
+      {
+        "seed": 440536,
+        "repeat": 3,
+        "nanoseconds": 399200
+      },
+      {
+        "seed": 440537,
+        "repeat": 3,
+        "nanoseconds": 660100
+      },
+      {
+        "seed": 440538,
+        "repeat": 3,
+        "nanoseconds": 268300
+      },
+      {
+        "seed": 440539,
+        "repeat": 3,
+        "nanoseconds": 340200
+      },
+      {
+        "seed": 440540,
+        "repeat": 3,
+        "nanoseconds": 817700
+      },
+      {
+        "seed": 440541,
+        "repeat": 3,
+        "nanoseconds": 405700
+      },
+      {
+        "seed": 440542,
+        "repeat": 3,
+        "nanoseconds": 603800
+      },
+      {
+        "seed": 440543,
+        "repeat": 3,
+        "nanoseconds": 905500
+      },
+      {
+        "seed": 440544,
+        "repeat": 3,
+        "nanoseconds": 323100
+      },
+      {
+        "seed": 440545,
+        "repeat": 3,
+        "nanoseconds": 647300
+      },
+      {
+        "seed": 440546,
+        "repeat": 3,
+        "nanoseconds": 771700
+      },
+      {
+        "seed": 440547,
+        "repeat": 3,
+        "nanoseconds": 212000
+      },
+      {
+        "seed": 440548,
+        "repeat": 3,
+        "nanoseconds": 523200
+      },
+      {
+        "seed": 440549,
+        "repeat": 3,
+        "nanoseconds": 766100
+      },
+      {
+        "seed": 440550,
+        "repeat": 3,
+        "nanoseconds": 287400
+      },
+      {
+        "seed": 440551,
+        "repeat": 3,
+        "nanoseconds": 451500
+      },
+      {
+        "seed": 440552,
+        "repeat": 3,
+        "nanoseconds": 956100
+      },
+      {
+        "seed": 440553,
+        "repeat": 3,
+        "nanoseconds": 230100
+      },
+      {
+        "seed": 440554,
+        "repeat": 3,
+        "nanoseconds": 460500
+      },
+      {
+        "seed": 440555,
+        "repeat": 3,
+        "nanoseconds": 946500
+      },
+      {
+        "seed": 440556,
+        "repeat": 3,
+        "nanoseconds": 306400
+      },
+      {
+        "seed": 440557,
+        "repeat": 3,
+        "nanoseconds": 554000
+      },
+      {
+        "seed": 440558,
+        "repeat": 3,
+        "nanoseconds": 874300
+      },
+      {
+        "seed": 440559,
+        "repeat": 3,
+        "nanoseconds": 258000
+      },
+      {
+        "seed": 440560,
+        "repeat": 3,
+        "nanoseconds": 517700
+      },
+      {
+        "seed": 440561,
+        "repeat": 3,
+        "nanoseconds": 863600
+      },
+      {
+        "seed": 440562,
+        "repeat": 3,
+        "nanoseconds": 224800
+      },
+      {
+        "seed": 440563,
+        "repeat": 3,
+        "nanoseconds": 597100
+      },
+      {
+        "seed": 440564,
+        "repeat": 3,
+        "nanoseconds": 597400
+      },
+      {
+        "seed": 440565,
+        "repeat": 3,
+        "nanoseconds": 209700
+      },
+      {
+        "seed": 440566,
+        "repeat": 3,
+        "nanoseconds": 467700
+      },
+      {
+        "seed": 440567,
+        "repeat": 3,
+        "nanoseconds": 893900
+      },
+      {
+        "seed": 440568,
+        "repeat": 3,
+        "nanoseconds": 152300
+      },
+      {
+        "seed": 440569,
+        "repeat": 3,
+        "nanoseconds": 483400
+      },
+      {
+        "seed": 440570,
+        "repeat": 3,
+        "nanoseconds": 762500
+      },
+      {
+        "seed": 440571,
+        "repeat": 3,
+        "nanoseconds": 314300
+      },
+      {
+        "seed": 440500,
+        "repeat": 4,
+        "nanoseconds": 502500
+      },
+      {
+        "seed": 440501,
+        "repeat": 4,
+        "nanoseconds": 723000
+      },
+      {
+        "seed": 440502,
+        "repeat": 4,
+        "nanoseconds": 128600
+      },
+      {
+        "seed": 440503,
+        "repeat": 4,
+        "nanoseconds": 298700
+      },
+      {
+        "seed": 440504,
+        "repeat": 4,
+        "nanoseconds": 941300
+      },
+      {
+        "seed": 440505,
+        "repeat": 4,
+        "nanoseconds": 303400
+      },
+      {
+        "seed": 440506,
+        "repeat": 4,
+        "nanoseconds": 463900
+      },
+      {
+        "seed": 440507,
+        "repeat": 4,
+        "nanoseconds": 792400
+      },
+      {
+        "seed": 440508,
+        "repeat": 4,
+        "nanoseconds": 303800
+      },
+      {
+        "seed": 440509,
+        "repeat": 4,
+        "nanoseconds": 484700
+      },
+      {
+        "seed": 440510,
+        "repeat": 4,
+        "nanoseconds": 699600
+      },
+      {
+        "seed": 440511,
+        "repeat": 4,
+        "nanoseconds": 271300
+      },
+      {
+        "seed": 440512,
+        "repeat": 4,
+        "nanoseconds": 365000
+      },
+      {
+        "seed": 440513,
+        "repeat": 4,
+        "nanoseconds": 964400
+      },
+      {
+        "seed": 440514,
+        "repeat": 4,
+        "nanoseconds": 322200
+      },
+      {
+        "seed": 440515,
+        "repeat": 4,
+        "nanoseconds": 554400
+      },
+      {
+        "seed": 440516,
+        "repeat": 4,
+        "nanoseconds": 799100
+      },
+      {
+        "seed": 440517,
+        "repeat": 4,
+        "nanoseconds": 178200
+      },
+      {
+        "seed": 440518,
+        "repeat": 4,
+        "nanoseconds": 379700
+      },
+      {
+        "seed": 440519,
+        "repeat": 4,
+        "nanoseconds": 879500
+      },
+      {
+        "seed": 440520,
+        "repeat": 4,
+        "nanoseconds": 267900
+      },
+      {
+        "seed": 440521,
+        "repeat": 4,
+        "nanoseconds": 614600
+      },
+      {
+        "seed": 440522,
+        "repeat": 4,
+        "nanoseconds": 843000
+      },
+      {
+        "seed": 440523,
+        "repeat": 4,
+        "nanoseconds": 351700
+      },
+      {
+        "seed": 440524,
+        "repeat": 4,
+        "nanoseconds": 501400
+      },
+      {
+        "seed": 440525,
+        "repeat": 4,
+        "nanoseconds": 969600
+      },
+      {
+        "seed": 440526,
+        "repeat": 4,
+        "nanoseconds": 310800
+      },
+      {
+        "seed": 440527,
+        "repeat": 4,
+        "nanoseconds": 497600
+      },
+      {
+        "seed": 440528,
+        "repeat": 4,
+        "nanoseconds": 710000
+      },
+      {
+        "seed": 440529,
+        "repeat": 4,
+        "nanoseconds": 301700
+      },
+      {
+        "seed": 440530,
+        "repeat": 4,
+        "nanoseconds": 536200
+      },
+      {
+        "seed": 440531,
+        "repeat": 4,
+        "nanoseconds": 764200
+      },
+      {
+        "seed": 440532,
+        "repeat": 4,
+        "nanoseconds": 387900
+      },
+      {
+        "seed": 440533,
+        "repeat": 4,
+        "nanoseconds": 554400
+      },
+      {
+        "seed": 440534,
+        "repeat": 4,
+        "nanoseconds": 776500
+      },
+      {
+        "seed": 440535,
+        "repeat": 4,
+        "nanoseconds": 167700
+      },
+      {
+        "seed": 440536,
+        "repeat": 4,
+        "nanoseconds": 420300
+      },
+      {
+        "seed": 440537,
+        "repeat": 4,
+        "nanoseconds": 760500
+      },
+      {
+        "seed": 440538,
+        "repeat": 4,
+        "nanoseconds": 305600
+      },
+      {
+        "seed": 440539,
+        "repeat": 4,
+        "nanoseconds": 395100
+      },
+      {
+        "seed": 440540,
+        "repeat": 4,
+        "nanoseconds": 892900
+      },
+      {
+        "seed": 440541,
+        "repeat": 4,
+        "nanoseconds": 555600
+      },
+      {
+        "seed": 440542,
+        "repeat": 4,
+        "nanoseconds": 635800
+      },
+      {
+        "seed": 440543,
+        "repeat": 4,
+        "nanoseconds": 877100
+      },
+      {
+        "seed": 440544,
+        "repeat": 4,
+        "nanoseconds": 188500
+      },
+      {
+        "seed": 440545,
+        "repeat": 4,
+        "nanoseconds": 596600
+      },
+      {
+        "seed": 440546,
+        "repeat": 4,
+        "nanoseconds": 714200
+      },
+      {
+        "seed": 440547,
+        "repeat": 4,
+        "nanoseconds": 198600
+      },
+      {
+        "seed": 440548,
+        "repeat": 4,
+        "nanoseconds": 490900
+      },
+      {
+        "seed": 440549,
+        "repeat": 4,
+        "nanoseconds": 684000
+      },
+      {
+        "seed": 440550,
+        "repeat": 4,
+        "nanoseconds": 347500
+      },
+      {
+        "seed": 440551,
+        "repeat": 4,
+        "nanoseconds": 528100
+      },
+      {
+        "seed": 440552,
+        "repeat": 4,
+        "nanoseconds": 1135800
+      },
+      {
+        "seed": 440553,
+        "repeat": 4,
+        "nanoseconds": 291800
+      },
+      {
+        "seed": 440554,
+        "repeat": 4,
+        "nanoseconds": 584200
+      },
+      {
+        "seed": 440555,
+        "repeat": 4,
+        "nanoseconds": 1016000
+      },
+      {
+        "seed": 440556,
+        "repeat": 4,
+        "nanoseconds": 271600
+      },
+      {
+        "seed": 440557,
+        "repeat": 4,
+        "nanoseconds": 683000
+      },
+      {
+        "seed": 440558,
+        "repeat": 4,
+        "nanoseconds": 1030200
+      },
+      {
+        "seed": 440559,
+        "repeat": 4,
+        "nanoseconds": 226000
+      },
+      {
+        "seed": 440560,
+        "repeat": 4,
+        "nanoseconds": 468000
+      },
+      {
+        "seed": 440561,
+        "repeat": 4,
+        "nanoseconds": 829000
+      },
+      {
+        "seed": 440562,
+        "repeat": 4,
+        "nanoseconds": 217500
+      },
+      {
+        "seed": 440563,
+        "repeat": 4,
+        "nanoseconds": 623800
+      },
+      {
+        "seed": 440564,
+        "repeat": 4,
+        "nanoseconds": 650600
+      },
+      {
+        "seed": 440565,
+        "repeat": 4,
+        "nanoseconds": 227400
+      },
+      {
+        "seed": 440566,
+        "repeat": 4,
+        "nanoseconds": 527700
+      },
+      {
+        "seed": 440567,
+        "repeat": 4,
+        "nanoseconds": 921800
+      },
+      {
+        "seed": 440568,
+        "repeat": 4,
+        "nanoseconds": 155800
+      },
+      {
+        "seed": 440569,
+        "repeat": 4,
+        "nanoseconds": 483900
+      },
+      {
+        "seed": 440570,
+        "repeat": 4,
+        "nanoseconds": 777200
+      },
+      {
+        "seed": 440571,
+        "repeat": 4,
+        "nanoseconds": 310100
+      }
+    ],
+    "learned": [
+      {
+        "seed": 440500,
+        "repeat": 0,
+        "nanoseconds": 247000
+      },
+      {
+        "seed": 440501,
+        "repeat": 0,
+        "nanoseconds": 328000
+      },
+      {
+        "seed": 440502,
+        "repeat": 0,
+        "nanoseconds": 193300
+      },
+      {
+        "seed": 440503,
+        "repeat": 0,
+        "nanoseconds": 240700
+      },
+      {
+        "seed": 440504,
+        "repeat": 0,
+        "nanoseconds": 258700
+      },
+      {
+        "seed": 440505,
+        "repeat": 0,
+        "nanoseconds": 222400
+      },
+      {
+        "seed": 440506,
+        "repeat": 0,
+        "nanoseconds": 246400
+      },
+      {
+        "seed": 440507,
+        "repeat": 0,
+        "nanoseconds": 262300
+      },
+      {
+        "seed": 440508,
+        "repeat": 0,
+        "nanoseconds": 217500
+      },
+      {
+        "seed": 440509,
+        "repeat": 0,
+        "nanoseconds": 252200
+      },
+      {
+        "seed": 440510,
+        "repeat": 0,
+        "nanoseconds": 247900
+      },
+      {
+        "seed": 440511,
+        "repeat": 0,
+        "nanoseconds": 203700
+      },
+      {
+        "seed": 440512,
+        "repeat": 0,
+        "nanoseconds": 243900
+      },
+      {
+        "seed": 440513,
+        "repeat": 0,
+        "nanoseconds": 234800
+      },
+      {
+        "seed": 440514,
+        "repeat": 0,
+        "nanoseconds": 184500
+      },
+      {
+        "seed": 440515,
+        "repeat": 0,
+        "nanoseconds": 251200
+      },
+      {
+        "seed": 440516,
+        "repeat": 0,
+        "nanoseconds": 261700
+      },
+      {
+        "seed": 440517,
+        "repeat": 0,
+        "nanoseconds": 229900
+      },
+      {
+        "seed": 440518,
+        "repeat": 0,
+        "nanoseconds": 238000
+      },
+      {
+        "seed": 440519,
+        "repeat": 0,
+        "nanoseconds": 261400
+      },
+      {
+        "seed": 440520,
+        "repeat": 0,
+        "nanoseconds": 246500
+      },
+      {
+        "seed": 440521,
+        "repeat": 0,
+        "nanoseconds": 254100
+      },
+      {
+        "seed": 440522,
+        "repeat": 0,
+        "nanoseconds": 286100
+      },
+      {
+        "seed": 440523,
+        "repeat": 0,
+        "nanoseconds": 196600
+      },
+      {
+        "seed": 440524,
+        "repeat": 0,
+        "nanoseconds": 241500
+      },
+      {
+        "seed": 440525,
+        "repeat": 0,
+        "nanoseconds": 264000
+      },
+      {
+        "seed": 440526,
+        "repeat": 0,
+        "nanoseconds": 417700
+      },
+      {
+        "seed": 440527,
+        "repeat": 0,
+        "nanoseconds": 267500
+      },
+      {
+        "seed": 440528,
+        "repeat": 0,
+        "nanoseconds": 244100
+      },
+      {
+        "seed": 440529,
+        "repeat": 0,
+        "nanoseconds": 248700
+      },
+      {
+        "seed": 440530,
+        "repeat": 0,
+        "nanoseconds": 231800
+      },
+      {
+        "seed": 440531,
+        "repeat": 0,
+        "nanoseconds": 232200
+      },
+      {
+        "seed": 440532,
+        "repeat": 0,
+        "nanoseconds": 221500
+      },
+      {
+        "seed": 440533,
+        "repeat": 0,
+        "nanoseconds": 235100
+      },
+      {
+        "seed": 440534,
+        "repeat": 0,
+        "nanoseconds": 238400
+      },
+      {
+        "seed": 440535,
+        "repeat": 0,
+        "nanoseconds": 197600
+      },
+      {
+        "seed": 440536,
+        "repeat": 0,
+        "nanoseconds": 226300
+      },
+      {
+        "seed": 440537,
+        "repeat": 0,
+        "nanoseconds": 214100
+      },
+      {
+        "seed": 440538,
+        "repeat": 0,
+        "nanoseconds": 205900
+      },
+      {
+        "seed": 440539,
+        "repeat": 0,
+        "nanoseconds": 206100
+      },
+      {
+        "seed": 440540,
+        "repeat": 0,
+        "nanoseconds": 216700
+      },
+      {
+        "seed": 440541,
+        "repeat": 0,
+        "nanoseconds": 170700
+      },
+      {
+        "seed": 440542,
+        "repeat": 0,
+        "nanoseconds": 215500
+      },
+      {
+        "seed": 440543,
+        "repeat": 0,
+        "nanoseconds": 363900
+      },
+      {
+        "seed": 440544,
+        "repeat": 0,
+        "nanoseconds": 288400
+      },
+      {
+        "seed": 440545,
+        "repeat": 0,
+        "nanoseconds": 290000
+      },
+      {
+        "seed": 440546,
+        "repeat": 0,
+        "nanoseconds": 218700
+      },
+      {
+        "seed": 440547,
+        "repeat": 0,
+        "nanoseconds": 175700
+      },
+      {
+        "seed": 440548,
+        "repeat": 0,
+        "nanoseconds": 249500
+      },
+      {
+        "seed": 440549,
+        "repeat": 0,
+        "nanoseconds": 257000
+      },
+      {
+        "seed": 440550,
+        "repeat": 0,
+        "nanoseconds": 259100
+      },
+      {
+        "seed": 440551,
+        "repeat": 0,
+        "nanoseconds": 331400
+      },
+      {
+        "seed": 440552,
+        "repeat": 0,
+        "nanoseconds": 260400
+      },
+      {
+        "seed": 440553,
+        "repeat": 0,
+        "nanoseconds": 224600
+      },
+      {
+        "seed": 440554,
+        "repeat": 0,
+        "nanoseconds": 230400
+      },
+      {
+        "seed": 440555,
+        "repeat": 0,
+        "nanoseconds": 228400
+      },
+      {
+        "seed": 440556,
+        "repeat": 0,
+        "nanoseconds": 210200
+      },
+      {
+        "seed": 440557,
+        "repeat": 0,
+        "nanoseconds": 231000
+      },
+      {
+        "seed": 440558,
+        "repeat": 0,
+        "nanoseconds": 229100
+      },
+      {
+        "seed": 440559,
+        "repeat": 0,
+        "nanoseconds": 215000
+      },
+      {
+        "seed": 440560,
+        "repeat": 0,
+        "nanoseconds": 412600
+      },
+      {
+        "seed": 440561,
+        "repeat": 0,
+        "nanoseconds": 215700
+      },
+      {
+        "seed": 440562,
+        "repeat": 0,
+        "nanoseconds": 166300
+      },
+      {
+        "seed": 440563,
+        "repeat": 0,
+        "nanoseconds": 212600
+      },
+      {
+        "seed": 440564,
+        "repeat": 0,
+        "nanoseconds": 241500
+      },
+      {
+        "seed": 440565,
+        "repeat": 0,
+        "nanoseconds": 173500
+      },
+      {
+        "seed": 440566,
+        "repeat": 0,
+        "nanoseconds": 244400
+      },
+      {
+        "seed": 440567,
+        "repeat": 0,
+        "nanoseconds": 265600
+      },
+      {
+        "seed": 440568,
+        "repeat": 0,
+        "nanoseconds": 181900
+      },
+      {
+        "seed": 440569,
+        "repeat": 0,
+        "nanoseconds": 240300
+      },
+      {
+        "seed": 440570,
+        "repeat": 0,
+        "nanoseconds": 200500
+      },
+      {
+        "seed": 440571,
+        "repeat": 0,
+        "nanoseconds": 216600
+      },
+      {
+        "seed": 440500,
+        "repeat": 1,
+        "nanoseconds": 223900
+      },
+      {
+        "seed": 440501,
+        "repeat": 1,
+        "nanoseconds": 216400
+      },
+      {
+        "seed": 440502,
+        "repeat": 1,
+        "nanoseconds": 171500
+      },
+      {
+        "seed": 440503,
+        "repeat": 1,
+        "nanoseconds": 218200
+      },
+      {
+        "seed": 440504,
+        "repeat": 1,
+        "nanoseconds": 231000
+      },
+      {
+        "seed": 440505,
+        "repeat": 1,
+        "nanoseconds": 210800
+      },
+      {
+        "seed": 440506,
+        "repeat": 1,
+        "nanoseconds": 250000
+      },
+      {
+        "seed": 440507,
+        "repeat": 1,
+        "nanoseconds": 238500
+      },
+      {
+        "seed": 440508,
+        "repeat": 1,
+        "nanoseconds": 213500
+      },
+      {
+        "seed": 440509,
+        "repeat": 1,
+        "nanoseconds": 265900
+      },
+      {
+        "seed": 440510,
+        "repeat": 1,
+        "nanoseconds": 242000
+      },
+      {
+        "seed": 440511,
+        "repeat": 1,
+        "nanoseconds": 200100
+      },
+      {
+        "seed": 440512,
+        "repeat": 1,
+        "nanoseconds": 279600
+      },
+      {
+        "seed": 440513,
+        "repeat": 1,
+        "nanoseconds": 374800
+      },
+      {
+        "seed": 440514,
+        "repeat": 1,
+        "nanoseconds": 207200
+      },
+      {
+        "seed": 440515,
+        "repeat": 1,
+        "nanoseconds": 240000
+      },
+      {
+        "seed": 440516,
+        "repeat": 1,
+        "nanoseconds": 243700
+      },
+      {
+        "seed": 440517,
+        "repeat": 1,
+        "nanoseconds": 211600
+      },
+      {
+        "seed": 440518,
+        "repeat": 1,
+        "nanoseconds": 242100
+      },
+      {
+        "seed": 440519,
+        "repeat": 1,
+        "nanoseconds": 226500
+      },
+      {
+        "seed": 440520,
+        "repeat": 1,
+        "nanoseconds": 218700
+      },
+      {
+        "seed": 440521,
+        "repeat": 1,
+        "nanoseconds": 220300
+      },
+      {
+        "seed": 440522,
+        "repeat": 1,
+        "nanoseconds": 217800
+      },
+      {
+        "seed": 440523,
+        "repeat": 1,
+        "nanoseconds": 166700
+      },
+      {
+        "seed": 440524,
+        "repeat": 1,
+        "nanoseconds": 218800
+      },
+      {
+        "seed": 440525,
+        "repeat": 1,
+        "nanoseconds": 241700
+      },
+      {
+        "seed": 440526,
+        "repeat": 1,
+        "nanoseconds": 242500
+      },
+      {
+        "seed": 440527,
+        "repeat": 1,
+        "nanoseconds": 233300
+      },
+      {
+        "seed": 440528,
+        "repeat": 1,
+        "nanoseconds": 393000
+      },
+      {
+        "seed": 440529,
+        "repeat": 1,
+        "nanoseconds": 243700
+      },
+      {
+        "seed": 440530,
+        "repeat": 1,
+        "nanoseconds": 221400
+      },
+      {
+        "seed": 440531,
+        "repeat": 1,
+        "nanoseconds": 269700
+      },
+      {
+        "seed": 440532,
+        "repeat": 1,
+        "nanoseconds": 219100
+      },
+      {
+        "seed": 440533,
+        "repeat": 1,
+        "nanoseconds": 228500
+      },
+      {
+        "seed": 440534,
+        "repeat": 1,
+        "nanoseconds": 233500
+      },
+      {
+        "seed": 440535,
+        "repeat": 1,
+        "nanoseconds": 194000
+      },
+      {
+        "seed": 440536,
+        "repeat": 1,
+        "nanoseconds": 236100
+      },
+      {
+        "seed": 440537,
+        "repeat": 1,
+        "nanoseconds": 246900
+      },
+      {
+        "seed": 440538,
+        "repeat": 1,
+        "nanoseconds": 229500
+      },
+      {
+        "seed": 440539,
+        "repeat": 1,
+        "nanoseconds": 228000
+      },
+      {
+        "seed": 440540,
+        "repeat": 1,
+        "nanoseconds": 227700
+      },
+      {
+        "seed": 440541,
+        "repeat": 1,
+        "nanoseconds": 180900
+      },
+      {
+        "seed": 440542,
+        "repeat": 1,
+        "nanoseconds": 244200
+      },
+      {
+        "seed": 440543,
+        "repeat": 1,
+        "nanoseconds": 235200
+      },
+      {
+        "seed": 440544,
+        "repeat": 1,
+        "nanoseconds": 231600
+      },
+      {
+        "seed": 440545,
+        "repeat": 1,
+        "nanoseconds": 237100
+      },
+      {
+        "seed": 440546,
+        "repeat": 1,
+        "nanoseconds": 304200
+      },
+      {
+        "seed": 440547,
+        "repeat": 1,
+        "nanoseconds": 217600
+      },
+      {
+        "seed": 440548,
+        "repeat": 1,
+        "nanoseconds": 305200
+      },
+      {
+        "seed": 440549,
+        "repeat": 1,
+        "nanoseconds": 299300
+      },
+      {
+        "seed": 440550,
+        "repeat": 1,
+        "nanoseconds": 299100
+      },
+      {
+        "seed": 440551,
+        "repeat": 1,
+        "nanoseconds": 314700
+      },
+      {
+        "seed": 440552,
+        "repeat": 1,
+        "nanoseconds": 310800
+      },
+      {
+        "seed": 440553,
+        "repeat": 1,
+        "nanoseconds": 275200
+      },
+      {
+        "seed": 440554,
+        "repeat": 1,
+        "nanoseconds": 291800
+      },
+      {
+        "seed": 440555,
+        "repeat": 1,
+        "nanoseconds": 315000
+      },
+      {
+        "seed": 440556,
+        "repeat": 1,
+        "nanoseconds": 218700
+      },
+      {
+        "seed": 440557,
+        "repeat": 1,
+        "nanoseconds": 220500
+      },
+      {
+        "seed": 440558,
+        "repeat": 1,
+        "nanoseconds": 235700
+      },
+      {
+        "seed": 440559,
+        "repeat": 1,
+        "nanoseconds": 216400
+      },
+      {
+        "seed": 440560,
+        "repeat": 1,
+        "nanoseconds": 316400
+      },
+      {
+        "seed": 440561,
+        "repeat": 1,
+        "nanoseconds": 272500
+      },
+      {
+        "seed": 440562,
+        "repeat": 1,
+        "nanoseconds": 218500
+      },
+      {
+        "seed": 440563,
+        "repeat": 1,
+        "nanoseconds": 274300
+      },
+      {
+        "seed": 440564,
+        "repeat": 1,
+        "nanoseconds": 298600
+      },
+      {
+        "seed": 440565,
+        "repeat": 1,
+        "nanoseconds": 217600
+      },
+      {
+        "seed": 440566,
+        "repeat": 1,
+        "nanoseconds": 222500
+      },
+      {
+        "seed": 440567,
+        "repeat": 1,
+        "nanoseconds": 215900
+      },
+      {
+        "seed": 440568,
+        "repeat": 1,
+        "nanoseconds": 166000
+      },
+      {
+        "seed": 440569,
+        "repeat": 1,
+        "nanoseconds": 249300
+      },
+      {
+        "seed": 440570,
+        "repeat": 1,
+        "nanoseconds": 170900
+      },
+      {
+        "seed": 440571,
+        "repeat": 1,
+        "nanoseconds": 199400
+      },
+      {
+        "seed": 440500,
+        "repeat": 2,
+        "nanoseconds": 219800
+      },
+      {
+        "seed": 440501,
+        "repeat": 2,
+        "nanoseconds": 218100
+      },
+      {
+        "seed": 440502,
+        "repeat": 2,
+        "nanoseconds": 175500
+      },
+      {
+        "seed": 440503,
+        "repeat": 2,
+        "nanoseconds": 226100
+      },
+      {
+        "seed": 440504,
+        "repeat": 2,
+        "nanoseconds": 415600
+      },
+      {
+        "seed": 440505,
+        "repeat": 2,
+        "nanoseconds": 201900
+      },
+      {
+        "seed": 440506,
+        "repeat": 2,
+        "nanoseconds": 216500
+      },
+      {
+        "seed": 440507,
+        "repeat": 2,
+        "nanoseconds": 206400
+      },
+      {
+        "seed": 440508,
+        "repeat": 2,
+        "nanoseconds": 195600
+      },
+      {
+        "seed": 440509,
+        "repeat": 2,
+        "nanoseconds": 216300
+      },
+      {
+        "seed": 440510,
+        "repeat": 2,
+        "nanoseconds": 212100
+      },
+      {
+        "seed": 440511,
+        "repeat": 2,
+        "nanoseconds": 176700
+      },
+      {
+        "seed": 440512,
+        "repeat": 2,
+        "nanoseconds": 256700
+      },
+      {
+        "seed": 440513,
+        "repeat": 2,
+        "nanoseconds": 217700
+      },
+      {
+        "seed": 440514,
+        "repeat": 2,
+        "nanoseconds": 175900
+      },
+      {
+        "seed": 440515,
+        "repeat": 2,
+        "nanoseconds": 213400
+      },
+      {
+        "seed": 440516,
+        "repeat": 2,
+        "nanoseconds": 235500
+      },
+      {
+        "seed": 440517,
+        "repeat": 2,
+        "nanoseconds": 193800
+      },
+      {
+        "seed": 440518,
+        "repeat": 2,
+        "nanoseconds": 216500
+      },
+      {
+        "seed": 440519,
+        "repeat": 2,
+        "nanoseconds": 230700
+      },
+      {
+        "seed": 440520,
+        "repeat": 2,
+        "nanoseconds": 265300
+      },
+      {
+        "seed": 440521,
+        "repeat": 2,
+        "nanoseconds": 226000
+      },
+      {
+        "seed": 440522,
+        "repeat": 2,
+        "nanoseconds": 233600
+      },
+      {
+        "seed": 440523,
+        "repeat": 2,
+        "nanoseconds": 187100
+      },
+      {
+        "seed": 440524,
+        "repeat": 2,
+        "nanoseconds": 205200
+      },
+      {
+        "seed": 440525,
+        "repeat": 2,
+        "nanoseconds": 229000
+      },
+      {
+        "seed": 440526,
+        "repeat": 2,
+        "nanoseconds": 212700
+      },
+      {
+        "seed": 440527,
+        "repeat": 2,
+        "nanoseconds": 229400
+      },
+      {
+        "seed": 440528,
+        "repeat": 2,
+        "nanoseconds": 240700
+      },
+      {
+        "seed": 440529,
+        "repeat": 2,
+        "nanoseconds": 233300
+      },
+      {
+        "seed": 440530,
+        "repeat": 2,
+        "nanoseconds": 231600
+      },
+      {
+        "seed": 440531,
+        "repeat": 2,
+        "nanoseconds": 237900
+      },
+      {
+        "seed": 440532,
+        "repeat": 2,
+        "nanoseconds": 223900
+      },
+      {
+        "seed": 440533,
+        "repeat": 2,
+        "nanoseconds": 247000
+      },
+      {
+        "seed": 440534,
+        "repeat": 2,
+        "nanoseconds": 242800
+      },
+      {
+        "seed": 440535,
+        "repeat": 2,
+        "nanoseconds": 214600
+      },
+      {
+        "seed": 440536,
+        "repeat": 2,
+        "nanoseconds": 240400
+      },
+      {
+        "seed": 440537,
+        "repeat": 2,
+        "nanoseconds": 281900
+      },
+      {
+        "seed": 440538,
+        "repeat": 2,
+        "nanoseconds": 373900
+      },
+      {
+        "seed": 440539,
+        "repeat": 2,
+        "nanoseconds": 232200
+      },
+      {
+        "seed": 440540,
+        "repeat": 2,
+        "nanoseconds": 239500
+      },
+      {
+        "seed": 440541,
+        "repeat": 2,
+        "nanoseconds": 175000
+      },
+      {
+        "seed": 440542,
+        "repeat": 2,
+        "nanoseconds": 216700
+      },
+      {
+        "seed": 440543,
+        "repeat": 2,
+        "nanoseconds": 226400
+      },
+      {
+        "seed": 440544,
+        "repeat": 2,
+        "nanoseconds": 218200
+      },
+      {
+        "seed": 440545,
+        "repeat": 2,
+        "nanoseconds": 214000
+      },
+      {
+        "seed": 440546,
+        "repeat": 2,
+        "nanoseconds": 215300
+      },
+      {
+        "seed": 440547,
+        "repeat": 2,
+        "nanoseconds": 163800
+      },
+      {
+        "seed": 440548,
+        "repeat": 2,
+        "nanoseconds": 218500
+      },
+      {
+        "seed": 440549,
+        "repeat": 2,
+        "nanoseconds": 216300
+      },
+      {
+        "seed": 440550,
+        "repeat": 2,
+        "nanoseconds": 216000
+      },
+      {
+        "seed": 440551,
+        "repeat": 2,
+        "nanoseconds": 223900
+      },
+      {
+        "seed": 440552,
+        "repeat": 2,
+        "nanoseconds": 232300
+      },
+      {
+        "seed": 440553,
+        "repeat": 2,
+        "nanoseconds": 208700
+      },
+      {
+        "seed": 440554,
+        "repeat": 2,
+        "nanoseconds": 223900
+      },
+      {
+        "seed": 440555,
+        "repeat": 2,
+        "nanoseconds": 282400
+      },
+      {
+        "seed": 440556,
+        "repeat": 2,
+        "nanoseconds": 212400
+      },
+      {
+        "seed": 440557,
+        "repeat": 2,
+        "nanoseconds": 236800
+      },
+      {
+        "seed": 440558,
+        "repeat": 2,
+        "nanoseconds": 221900
+      },
+      {
+        "seed": 440559,
+        "repeat": 2,
+        "nanoseconds": 216100
+      },
+      {
+        "seed": 440560,
+        "repeat": 2,
+        "nanoseconds": 217500
+      },
+      {
+        "seed": 440561,
+        "repeat": 2,
+        "nanoseconds": 233900
+      },
+      {
+        "seed": 440562,
+        "repeat": 2,
+        "nanoseconds": 171800
+      },
+      {
+        "seed": 440563,
+        "repeat": 2,
+        "nanoseconds": 241300
+      },
+      {
+        "seed": 440564,
+        "repeat": 2,
+        "nanoseconds": 255400
+      },
+      {
+        "seed": 440565,
+        "repeat": 2,
+        "nanoseconds": 178500
+      },
+      {
+        "seed": 440566,
+        "repeat": 2,
+        "nanoseconds": 222200
+      },
+      {
+        "seed": 440567,
+        "repeat": 2,
+        "nanoseconds": 216300
+      },
+      {
+        "seed": 440568,
+        "repeat": 2,
+        "nanoseconds": 162200
+      },
+      {
+        "seed": 440569,
+        "repeat": 2,
+        "nanoseconds": 217100
+      },
+      {
+        "seed": 440570,
+        "repeat": 2,
+        "nanoseconds": 181100
+      },
+      {
+        "seed": 440571,
+        "repeat": 2,
+        "nanoseconds": 209300
+      },
+      {
+        "seed": 440500,
+        "repeat": 3,
+        "nanoseconds": 224100
+      },
+      {
+        "seed": 440501,
+        "repeat": 3,
+        "nanoseconds": 216100
+      },
+      {
+        "seed": 440502,
+        "repeat": 3,
+        "nanoseconds": 232700
+      },
+      {
+        "seed": 440503,
+        "repeat": 3,
+        "nanoseconds": 297200
+      },
+      {
+        "seed": 440504,
+        "repeat": 3,
+        "nanoseconds": 316100
+      },
+      {
+        "seed": 440505,
+        "repeat": 3,
+        "nanoseconds": 277100
+      },
+      {
+        "seed": 440506,
+        "repeat": 3,
+        "nanoseconds": 229700
+      },
+      {
+        "seed": 440507,
+        "repeat": 3,
+        "nanoseconds": 228800
+      },
+      {
+        "seed": 440508,
+        "repeat": 3,
+        "nanoseconds": 208700
+      },
+      {
+        "seed": 440509,
+        "repeat": 3,
+        "nanoseconds": 296900
+      },
+      {
+        "seed": 440510,
+        "repeat": 3,
+        "nanoseconds": 239300
+      },
+      {
+        "seed": 440511,
+        "repeat": 3,
+        "nanoseconds": 178000
+      },
+      {
+        "seed": 440512,
+        "repeat": 3,
+        "nanoseconds": 222500
+      },
+      {
+        "seed": 440513,
+        "repeat": 3,
+        "nanoseconds": 225600
+      },
+      {
+        "seed": 440514,
+        "repeat": 3,
+        "nanoseconds": 173700
+      },
+      {
+        "seed": 440515,
+        "repeat": 3,
+        "nanoseconds": 211700
+      },
+      {
+        "seed": 440516,
+        "repeat": 3,
+        "nanoseconds": 248400
+      },
+      {
+        "seed": 440517,
+        "repeat": 3,
+        "nanoseconds": 200000
+      },
+      {
+        "seed": 440518,
+        "repeat": 3,
+        "nanoseconds": 337800
+      },
+      {
+        "seed": 440519,
+        "repeat": 3,
+        "nanoseconds": 228800
+      },
+      {
+        "seed": 440520,
+        "repeat": 3,
+        "nanoseconds": 210600
+      },
+      {
+        "seed": 440521,
+        "repeat": 3,
+        "nanoseconds": 210400
+      },
+      {
+        "seed": 440522,
+        "repeat": 3,
+        "nanoseconds": 224500
+      },
+      {
+        "seed": 440523,
+        "repeat": 3,
+        "nanoseconds": 168800
+      },
+      {
+        "seed": 440524,
+        "repeat": 3,
+        "nanoseconds": 196900
+      },
+      {
+        "seed": 440525,
+        "repeat": 3,
+        "nanoseconds": 218500
+      },
+      {
+        "seed": 440526,
+        "repeat": 3,
+        "nanoseconds": 226100
+      },
+      {
+        "seed": 440527,
+        "repeat": 3,
+        "nanoseconds": 218700
+      },
+      {
+        "seed": 440528,
+        "repeat": 3,
+        "nanoseconds": 246100
+      },
+      {
+        "seed": 440529,
+        "repeat": 3,
+        "nanoseconds": 239000
+      },
+      {
+        "seed": 440530,
+        "repeat": 3,
+        "nanoseconds": 228800
+      },
+      {
+        "seed": 440531,
+        "repeat": 3,
+        "nanoseconds": 242900
+      },
+      {
+        "seed": 440532,
+        "repeat": 3,
+        "nanoseconds": 222000
+      },
+      {
+        "seed": 440533,
+        "repeat": 3,
+        "nanoseconds": 229600
+      },
+      {
+        "seed": 440534,
+        "repeat": 3,
+        "nanoseconds": 236500
+      },
+      {
+        "seed": 440535,
+        "repeat": 3,
+        "nanoseconds": 189800
+      },
+      {
+        "seed": 440536,
+        "repeat": 3,
+        "nanoseconds": 227000
+      },
+      {
+        "seed": 440537,
+        "repeat": 3,
+        "nanoseconds": 208700
+      },
+      {
+        "seed": 440538,
+        "repeat": 3,
+        "nanoseconds": 200700
+      },
+      {
+        "seed": 440539,
+        "repeat": 3,
+        "nanoseconds": 203900
+      },
+      {
+        "seed": 440540,
+        "repeat": 3,
+        "nanoseconds": 220600
+      },
+      {
+        "seed": 440541,
+        "repeat": 3,
+        "nanoseconds": 175400
+      },
+      {
+        "seed": 440542,
+        "repeat": 3,
+        "nanoseconds": 227600
+      },
+      {
+        "seed": 440543,
+        "repeat": 3,
+        "nanoseconds": 262100
+      },
+      {
+        "seed": 440544,
+        "repeat": 3,
+        "nanoseconds": 246800
+      },
+      {
+        "seed": 440545,
+        "repeat": 3,
+        "nanoseconds": 244400
+      },
+      {
+        "seed": 440546,
+        "repeat": 3,
+        "nanoseconds": 239700
+      },
+      {
+        "seed": 440547,
+        "repeat": 3,
+        "nanoseconds": 190500
+      },
+      {
+        "seed": 440548,
+        "repeat": 3,
+        "nanoseconds": 236700
+      },
+      {
+        "seed": 440549,
+        "repeat": 3,
+        "nanoseconds": 235000
+      },
+      {
+        "seed": 440550,
+        "repeat": 3,
+        "nanoseconds": 247800
+      },
+      {
+        "seed": 440551,
+        "repeat": 3,
+        "nanoseconds": 255200
+      },
+      {
+        "seed": 440552,
+        "repeat": 3,
+        "nanoseconds": 253900
+      },
+      {
+        "seed": 440553,
+        "repeat": 3,
+        "nanoseconds": 226600
+      },
+      {
+        "seed": 440554,
+        "repeat": 3,
+        "nanoseconds": 233900
+      },
+      {
+        "seed": 440555,
+        "repeat": 3,
+        "nanoseconds": 260000
+      },
+      {
+        "seed": 440556,
+        "repeat": 3,
+        "nanoseconds": 226600
+      },
+      {
+        "seed": 440557,
+        "repeat": 3,
+        "nanoseconds": 257400
+      },
+      {
+        "seed": 440558,
+        "repeat": 3,
+        "nanoseconds": 256800
+      },
+      {
+        "seed": 440559,
+        "repeat": 3,
+        "nanoseconds": 236000
+      },
+      {
+        "seed": 440560,
+        "repeat": 3,
+        "nanoseconds": 249700
+      },
+      {
+        "seed": 440561,
+        "repeat": 3,
+        "nanoseconds": 249300
+      },
+      {
+        "seed": 440562,
+        "repeat": 3,
+        "nanoseconds": 175000
+      },
+      {
+        "seed": 440563,
+        "repeat": 3,
+        "nanoseconds": 216700
+      },
+      {
+        "seed": 440564,
+        "repeat": 3,
+        "nanoseconds": 222500
+      },
+      {
+        "seed": 440565,
+        "repeat": 3,
+        "nanoseconds": 159700
+      },
+      {
+        "seed": 440566,
+        "repeat": 3,
+        "nanoseconds": 217700
+      },
+      {
+        "seed": 440567,
+        "repeat": 3,
+        "nanoseconds": 221400
+      },
+      {
+        "seed": 440568,
+        "repeat": 3,
+        "nanoseconds": 168100
+      },
+      {
+        "seed": 440569,
+        "repeat": 3,
+        "nanoseconds": 429200
+      },
+      {
+        "seed": 440570,
+        "repeat": 3,
+        "nanoseconds": 177600
+      },
+      {
+        "seed": 440571,
+        "repeat": 3,
+        "nanoseconds": 202700
+      },
+      {
+        "seed": 440500,
+        "repeat": 4,
+        "nanoseconds": 216500
+      },
+      {
+        "seed": 440501,
+        "repeat": 4,
+        "nanoseconds": 215900
+      },
+      {
+        "seed": 440502,
+        "repeat": 4,
+        "nanoseconds": 177100
+      },
+      {
+        "seed": 440503,
+        "repeat": 4,
+        "nanoseconds": 219900
+      },
+      {
+        "seed": 440504,
+        "repeat": 4,
+        "nanoseconds": 248600
+      },
+      {
+        "seed": 440505,
+        "repeat": 4,
+        "nanoseconds": 198500
+      },
+      {
+        "seed": 440506,
+        "repeat": 4,
+        "nanoseconds": 225700
+      },
+      {
+        "seed": 440507,
+        "repeat": 4,
+        "nanoseconds": 225100
+      },
+      {
+        "seed": 440508,
+        "repeat": 4,
+        "nanoseconds": 200500
+      },
+      {
+        "seed": 440509,
+        "repeat": 4,
+        "nanoseconds": 235100
+      },
+      {
+        "seed": 440510,
+        "repeat": 4,
+        "nanoseconds": 267700
+      },
+      {
+        "seed": 440511,
+        "repeat": 4,
+        "nanoseconds": 194700
+      },
+      {
+        "seed": 440512,
+        "repeat": 4,
+        "nanoseconds": 260300
+      },
+      {
+        "seed": 440513,
+        "repeat": 4,
+        "nanoseconds": 252200
+      },
+      {
+        "seed": 440514,
+        "repeat": 4,
+        "nanoseconds": 201800
+      },
+      {
+        "seed": 440515,
+        "repeat": 4,
+        "nanoseconds": 236600
+      },
+      {
+        "seed": 440516,
+        "repeat": 4,
+        "nanoseconds": 238900
+      },
+      {
+        "seed": 440517,
+        "repeat": 4,
+        "nanoseconds": 205300
+      },
+      {
+        "seed": 440518,
+        "repeat": 4,
+        "nanoseconds": 229000
+      },
+      {
+        "seed": 440519,
+        "repeat": 4,
+        "nanoseconds": 221900
+      },
+      {
+        "seed": 440520,
+        "repeat": 4,
+        "nanoseconds": 223600
+      },
+      {
+        "seed": 440521,
+        "repeat": 4,
+        "nanoseconds": 228400
+      },
+      {
+        "seed": 440522,
+        "repeat": 4,
+        "nanoseconds": 227100
+      },
+      {
+        "seed": 440523,
+        "repeat": 4,
+        "nanoseconds": 167300
+      },
+      {
+        "seed": 440524,
+        "repeat": 4,
+        "nanoseconds": 203800
+      },
+      {
+        "seed": 440525,
+        "repeat": 4,
+        "nanoseconds": 223900
+      },
+      {
+        "seed": 440526,
+        "repeat": 4,
+        "nanoseconds": 220400
+      },
+      {
+        "seed": 440527,
+        "repeat": 4,
+        "nanoseconds": 221800
+      },
+      {
+        "seed": 440528,
+        "repeat": 4,
+        "nanoseconds": 232000
+      },
+      {
+        "seed": 440529,
+        "repeat": 4,
+        "nanoseconds": 231800
+      },
+      {
+        "seed": 440530,
+        "repeat": 4,
+        "nanoseconds": 234400
+      },
+      {
+        "seed": 440531,
+        "repeat": 4,
+        "nanoseconds": 236900
+      },
+      {
+        "seed": 440532,
+        "repeat": 4,
+        "nanoseconds": 234500
+      },
+      {
+        "seed": 440533,
+        "repeat": 4,
+        "nanoseconds": 234600
+      },
+      {
+        "seed": 440534,
+        "repeat": 4,
+        "nanoseconds": 238800
+      },
+      {
+        "seed": 440535,
+        "repeat": 4,
+        "nanoseconds": 206300
+      },
+      {
+        "seed": 440536,
+        "repeat": 4,
+        "nanoseconds": 246400
+      },
+      {
+        "seed": 440537,
+        "repeat": 4,
+        "nanoseconds": 237900
+      },
+      {
+        "seed": 440538,
+        "repeat": 4,
+        "nanoseconds": 233000
+      },
+      {
+        "seed": 440539,
+        "repeat": 4,
+        "nanoseconds": 233900
+      },
+      {
+        "seed": 440540,
+        "repeat": 4,
+        "nanoseconds": 237800
+      },
+      {
+        "seed": 440541,
+        "repeat": 4,
+        "nanoseconds": 217400
+      },
+      {
+        "seed": 440542,
+        "repeat": 4,
+        "nanoseconds": 234600
+      },
+      {
+        "seed": 440543,
+        "repeat": 4,
+        "nanoseconds": 218200
+      },
+      {
+        "seed": 440544,
+        "repeat": 4,
+        "nanoseconds": 211200
+      },
+      {
+        "seed": 440545,
+        "repeat": 4,
+        "nanoseconds": 224300
+      },
+      {
+        "seed": 440546,
+        "repeat": 4,
+        "nanoseconds": 217400
+      },
+      {
+        "seed": 440547,
+        "repeat": 4,
+        "nanoseconds": 162700
+      },
+      {
+        "seed": 440548,
+        "repeat": 4,
+        "nanoseconds": 222800
+      },
+      {
+        "seed": 440549,
+        "repeat": 4,
+        "nanoseconds": 211400
+      },
+      {
+        "seed": 440550,
+        "repeat": 4,
+        "nanoseconds": 285500
+      },
+      {
+        "seed": 440551,
+        "repeat": 4,
+        "nanoseconds": 284700
+      },
+      {
+        "seed": 440552,
+        "repeat": 4,
+        "nanoseconds": 285200
+      },
+      {
+        "seed": 440553,
+        "repeat": 4,
+        "nanoseconds": 273000
+      },
+      {
+        "seed": 440554,
+        "repeat": 4,
+        "nanoseconds": 291900
+      },
+      {
+        "seed": 440555,
+        "repeat": 4,
+        "nanoseconds": 253800
+      },
+      {
+        "seed": 440556,
+        "repeat": 4,
+        "nanoseconds": 210900
+      },
+      {
+        "seed": 440557,
+        "repeat": 4,
+        "nanoseconds": 224900
+      },
+      {
+        "seed": 440558,
+        "repeat": 4,
+        "nanoseconds": 225200
+      },
+      {
+        "seed": 440559,
+        "repeat": 4,
+        "nanoseconds": 205000
+      },
+      {
+        "seed": 440560,
+        "repeat": 4,
+        "nanoseconds": 224500
+      },
+      {
+        "seed": 440561,
+        "repeat": 4,
+        "nanoseconds": 240400
+      },
+      {
+        "seed": 440562,
+        "repeat": 4,
+        "nanoseconds": 174000
+      },
+      {
+        "seed": 440563,
+        "repeat": 4,
+        "nanoseconds": 234700
+      },
+      {
+        "seed": 440564,
+        "repeat": 4,
+        "nanoseconds": 248000
+      },
+      {
+        "seed": 440565,
+        "repeat": 4,
+        "nanoseconds": 299800
+      },
+      {
+        "seed": 440566,
+        "repeat": 4,
+        "nanoseconds": 235200
+      },
+      {
+        "seed": 440567,
+        "repeat": 4,
+        "nanoseconds": 240600
+      },
+      {
+        "seed": 440568,
+        "repeat": 4,
+        "nanoseconds": 170600
+      },
+      {
+        "seed": 440569,
+        "repeat": 4,
+        "nanoseconds": 221800
+      },
+      {
+        "seed": 440570,
+        "repeat": 4,
+        "nanoseconds": 192400
+      },
+      {
+        "seed": 440571,
+        "repeat": 4,
+        "nanoseconds": 210300
+      }
+    ],
+    "dual": [
+      {
+        "seed": 440500,
+        "repeat": 0,
+        "nanoseconds": 392800
+      },
+      {
+        "seed": 440501,
+        "repeat": 0,
+        "nanoseconds": 345000
+      },
+      {
+        "seed": 440502,
+        "repeat": 0,
+        "nanoseconds": 338100
+      },
+      {
+        "seed": 440503,
+        "repeat": 0,
+        "nanoseconds": 374300
+      },
+      {
+        "seed": 440504,
+        "repeat": 0,
+        "nanoseconds": 421500
+      },
+      {
+        "seed": 440505,
+        "repeat": 0,
+        "nanoseconds": 369100
+      },
+      {
+        "seed": 440506,
+        "repeat": 0,
+        "nanoseconds": 428300
+      },
+      {
+        "seed": 440507,
+        "repeat": 0,
+        "nanoseconds": 452300
+      },
+      {
+        "seed": 440508,
+        "repeat": 0,
+        "nanoseconds": 376200
+      },
+      {
+        "seed": 440509,
+        "repeat": 0,
+        "nanoseconds": 365500
+      },
+      {
+        "seed": 440510,
+        "repeat": 0,
+        "nanoseconds": 463900
+      },
+      {
+        "seed": 440511,
+        "repeat": 0,
+        "nanoseconds": 359200
+      },
+      {
+        "seed": 440512,
+        "repeat": 0,
+        "nanoseconds": 380700
+      },
+      {
+        "seed": 440513,
+        "repeat": 0,
+        "nanoseconds": 416500
+      },
+      {
+        "seed": 440514,
+        "repeat": 0,
+        "nanoseconds": 343200
+      },
+      {
+        "seed": 440515,
+        "repeat": 0,
+        "nanoseconds": 345400
+      },
+      {
+        "seed": 440516,
+        "repeat": 0,
+        "nanoseconds": 457800
+      },
+      {
+        "seed": 440517,
+        "repeat": 0,
+        "nanoseconds": 407800
+      },
+      {
+        "seed": 440518,
+        "repeat": 0,
+        "nanoseconds": 444900
+      },
+      {
+        "seed": 440519,
+        "repeat": 0,
+        "nanoseconds": 376000
+      },
+      {
+        "seed": 440520,
+        "repeat": 0,
+        "nanoseconds": 381300
+      },
+      {
+        "seed": 440521,
+        "repeat": 0,
+        "nanoseconds": 415300
+      },
+      {
+        "seed": 440522,
+        "repeat": 0,
+        "nanoseconds": 475400
+      },
+      {
+        "seed": 440523,
+        "repeat": 0,
+        "nanoseconds": 398300
+      },
+      {
+        "seed": 440524,
+        "repeat": 0,
+        "nanoseconds": 378500
+      },
+      {
+        "seed": 440525,
+        "repeat": 0,
+        "nanoseconds": 474500
+      },
+      {
+        "seed": 440526,
+        "repeat": 0,
+        "nanoseconds": 389200
+      },
+      {
+        "seed": 440527,
+        "repeat": 0,
+        "nanoseconds": 417900
+      },
+      {
+        "seed": 440528,
+        "repeat": 0,
+        "nanoseconds": 387600
+      },
+      {
+        "seed": 440529,
+        "repeat": 0,
+        "nanoseconds": 388800
+      },
+      {
+        "seed": 440530,
+        "repeat": 0,
+        "nanoseconds": 339500
+      },
+      {
+        "seed": 440531,
+        "repeat": 0,
+        "nanoseconds": 383900
+      },
+      {
+        "seed": 440532,
+        "repeat": 0,
+        "nanoseconds": 431100
+      },
+      {
+        "seed": 440533,
+        "repeat": 0,
+        "nanoseconds": 377400
+      },
+      {
+        "seed": 440534,
+        "repeat": 0,
+        "nanoseconds": 428300
+      },
+      {
+        "seed": 440535,
+        "repeat": 0,
+        "nanoseconds": 356900
+      },
+      {
+        "seed": 440536,
+        "repeat": 0,
+        "nanoseconds": 412100
+      },
+      {
+        "seed": 440537,
+        "repeat": 0,
+        "nanoseconds": 317500
+      },
+      {
+        "seed": 440538,
+        "repeat": 0,
+        "nanoseconds": 349300
+      },
+      {
+        "seed": 440539,
+        "repeat": 0,
+        "nanoseconds": 329300
+      },
+      {
+        "seed": 440540,
+        "repeat": 0,
+        "nanoseconds": 330200
+      },
+      {
+        "seed": 440541,
+        "repeat": 0,
+        "nanoseconds": 308200
+      },
+      {
+        "seed": 440542,
+        "repeat": 0,
+        "nanoseconds": 314900
+      },
+      {
+        "seed": 440543,
+        "repeat": 0,
+        "nanoseconds": 548100
+      },
+      {
+        "seed": 440544,
+        "repeat": 0,
+        "nanoseconds": 494400
+      },
+      {
+        "seed": 440545,
+        "repeat": 0,
+        "nanoseconds": 321200
+      },
+      {
+        "seed": 440546,
+        "repeat": 0,
+        "nanoseconds": 340500
+      },
+      {
+        "seed": 440547,
+        "repeat": 0,
+        "nanoseconds": 362600
+      },
+      {
+        "seed": 440548,
+        "repeat": 0,
+        "nanoseconds": 441700
+      },
+      {
+        "seed": 440549,
+        "repeat": 0,
+        "nanoseconds": 462700
+      },
+      {
+        "seed": 440550,
+        "repeat": 0,
+        "nanoseconds": 459600
+      },
+      {
+        "seed": 440551,
+        "repeat": 0,
+        "nanoseconds": 626800
+      },
+      {
+        "seed": 440552,
+        "repeat": 0,
+        "nanoseconds": 483900
+      },
+      {
+        "seed": 440553,
+        "repeat": 0,
+        "nanoseconds": 358300
+      },
+      {
+        "seed": 440554,
+        "repeat": 0,
+        "nanoseconds": 402300
+      },
+      {
+        "seed": 440555,
+        "repeat": 0,
+        "nanoseconds": 435700
+      },
+      {
+        "seed": 440556,
+        "repeat": 0,
+        "nanoseconds": 342700
+      },
+      {
+        "seed": 440557,
+        "repeat": 0,
+        "nanoseconds": 371200
+      },
+      {
+        "seed": 440558,
+        "repeat": 0,
+        "nanoseconds": 361500
+      },
+      {
+        "seed": 440559,
+        "repeat": 0,
+        "nanoseconds": 649600
+      },
+      {
+        "seed": 440560,
+        "repeat": 0,
+        "nanoseconds": 324900
+      },
+      {
+        "seed": 440561,
+        "repeat": 0,
+        "nanoseconds": 324400
+      },
+      {
+        "seed": 440562,
+        "repeat": 0,
+        "nanoseconds": 315300
+      },
+      {
+        "seed": 440563,
+        "repeat": 0,
+        "nanoseconds": 399400
+      },
+      {
+        "seed": 440564,
+        "repeat": 0,
+        "nanoseconds": 379400
+      },
+      {
+        "seed": 440565,
+        "repeat": 0,
+        "nanoseconds": 349200
+      },
+      {
+        "seed": 440566,
+        "repeat": 0,
+        "nanoseconds": 424000
+      },
+      {
+        "seed": 440567,
+        "repeat": 0,
+        "nanoseconds": 460400
+      },
+      {
+        "seed": 440568,
+        "repeat": 0,
+        "nanoseconds": 366100
+      },
+      {
+        "seed": 440569,
+        "repeat": 0,
+        "nanoseconds": 491000
+      },
+      {
+        "seed": 440570,
+        "repeat": 0,
+        "nanoseconds": 360900
+      },
+      {
+        "seed": 440571,
+        "repeat": 0,
+        "nanoseconds": 330000
+      },
+      {
+        "seed": 440500,
+        "repeat": 1,
+        "nanoseconds": 402800
+      },
+      {
+        "seed": 440501,
+        "repeat": 1,
+        "nanoseconds": 364100
+      },
+      {
+        "seed": 440502,
+        "repeat": 1,
+        "nanoseconds": 316400
+      },
+      {
+        "seed": 440503,
+        "repeat": 1,
+        "nanoseconds": 311100
+      },
+      {
+        "seed": 440504,
+        "repeat": 1,
+        "nanoseconds": 551900
+      },
+      {
+        "seed": 440505,
+        "repeat": 1,
+        "nanoseconds": 360000
+      },
+      {
+        "seed": 440506,
+        "repeat": 1,
+        "nanoseconds": 433100
+      },
+      {
+        "seed": 440507,
+        "repeat": 1,
+        "nanoseconds": 450600
+      },
+      {
+        "seed": 440508,
+        "repeat": 1,
+        "nanoseconds": 354100
+      },
+      {
+        "seed": 440509,
+        "repeat": 1,
+        "nanoseconds": 366300
+      },
+      {
+        "seed": 440510,
+        "repeat": 1,
+        "nanoseconds": 427800
+      },
+      {
+        "seed": 440511,
+        "repeat": 1,
+        "nanoseconds": 358800
+      },
+      {
+        "seed": 440512,
+        "repeat": 1,
+        "nanoseconds": 390700
+      },
+      {
+        "seed": 440513,
+        "repeat": 1,
+        "nanoseconds": 460400
+      },
+      {
+        "seed": 440514,
+        "repeat": 1,
+        "nanoseconds": 367400
+      },
+      {
+        "seed": 440515,
+        "repeat": 1,
+        "nanoseconds": 352600
+      },
+      {
+        "seed": 440516,
+        "repeat": 1,
+        "nanoseconds": 474300
+      },
+      {
+        "seed": 440517,
+        "repeat": 1,
+        "nanoseconds": 372100
+      },
+      {
+        "seed": 440518,
+        "repeat": 1,
+        "nanoseconds": 507800
+      },
+      {
+        "seed": 440519,
+        "repeat": 1,
+        "nanoseconds": 346200
+      },
+      {
+        "seed": 440520,
+        "repeat": 1,
+        "nanoseconds": 330800
+      },
+      {
+        "seed": 440521,
+        "repeat": 1,
+        "nanoseconds": 365400
+      },
+      {
+        "seed": 440522,
+        "repeat": 1,
+        "nanoseconds": 402900
+      },
+      {
+        "seed": 440523,
+        "repeat": 1,
+        "nanoseconds": 317500
+      },
+      {
+        "seed": 440524,
+        "repeat": 1,
+        "nanoseconds": 345100
+      },
+      {
+        "seed": 440525,
+        "repeat": 1,
+        "nanoseconds": 430000
+      },
+      {
+        "seed": 440526,
+        "repeat": 1,
+        "nanoseconds": 346500
+      },
+      {
+        "seed": 440527,
+        "repeat": 1,
+        "nanoseconds": 397900
+      },
+      {
+        "seed": 440528,
+        "repeat": 1,
+        "nanoseconds": 413300
+      },
+      {
+        "seed": 440529,
+        "repeat": 1,
+        "nanoseconds": 428900
+      },
+      {
+        "seed": 440530,
+        "repeat": 1,
+        "nanoseconds": 439700
+      },
+      {
+        "seed": 440531,
+        "repeat": 1,
+        "nanoseconds": 388700
+      },
+      {
+        "seed": 440532,
+        "repeat": 1,
+        "nanoseconds": 414100
+      },
+      {
+        "seed": 440533,
+        "repeat": 1,
+        "nanoseconds": 361000
+      },
+      {
+        "seed": 440534,
+        "repeat": 1,
+        "nanoseconds": 433100
+      },
+      {
+        "seed": 440535,
+        "repeat": 1,
+        "nanoseconds": 323600
+      },
+      {
+        "seed": 440536,
+        "repeat": 1,
+        "nanoseconds": 495300
+      },
+      {
+        "seed": 440537,
+        "repeat": 1,
+        "nanoseconds": 351000
+      },
+      {
+        "seed": 440538,
+        "repeat": 1,
+        "nanoseconds": 374800
+      },
+      {
+        "seed": 440539,
+        "repeat": 1,
+        "nanoseconds": 354500
+      },
+      {
+        "seed": 440540,
+        "repeat": 1,
+        "nanoseconds": 361500
+      },
+      {
+        "seed": 440541,
+        "repeat": 1,
+        "nanoseconds": 343600
+      },
+      {
+        "seed": 440542,
+        "repeat": 1,
+        "nanoseconds": 352000
+      },
+      {
+        "seed": 440543,
+        "repeat": 1,
+        "nanoseconds": 416600
+      },
+      {
+        "seed": 440544,
+        "repeat": 1,
+        "nanoseconds": 406800
+      },
+      {
+        "seed": 440545,
+        "repeat": 1,
+        "nanoseconds": 496100
+      },
+      {
+        "seed": 440546,
+        "repeat": 1,
+        "nanoseconds": 506600
+      },
+      {
+        "seed": 440547,
+        "repeat": 1,
+        "nanoseconds": 453200
+      },
+      {
+        "seed": 440548,
+        "repeat": 1,
+        "nanoseconds": 533200
+      },
+      {
+        "seed": 440549,
+        "repeat": 1,
+        "nanoseconds": 571500
+      },
+      {
+        "seed": 440550,
+        "repeat": 1,
+        "nanoseconds": 589900
+      },
+      {
+        "seed": 440551,
+        "repeat": 1,
+        "nanoseconds": 378200
+      },
+      {
+        "seed": 440552,
+        "repeat": 1,
+        "nanoseconds": 568800
+      },
+      {
+        "seed": 440553,
+        "repeat": 1,
+        "nanoseconds": 481900
+      },
+      {
+        "seed": 440554,
+        "repeat": 1,
+        "nanoseconds": 517800
+      },
+      {
+        "seed": 440555,
+        "repeat": 1,
+        "nanoseconds": 556100
+      },
+      {
+        "seed": 440556,
+        "repeat": 1,
+        "nanoseconds": 343400
+      },
+      {
+        "seed": 440557,
+        "repeat": 1,
+        "nanoseconds": 380600
+      },
+      {
+        "seed": 440558,
+        "repeat": 1,
+        "nanoseconds": 487800
+      },
+      {
+        "seed": 440559,
+        "repeat": 1,
+        "nanoseconds": 341400
+      },
+      {
+        "seed": 440560,
+        "repeat": 1,
+        "nanoseconds": 419700
+      },
+      {
+        "seed": 440561,
+        "repeat": 1,
+        "nanoseconds": 418700
+      },
+      {
+        "seed": 440562,
+        "repeat": 1,
+        "nanoseconds": 411200
+      },
+      {
+        "seed": 440563,
+        "repeat": 1,
+        "nanoseconds": 521900
+      },
+      {
+        "seed": 440564,
+        "repeat": 1,
+        "nanoseconds": 494500
+      },
+      {
+        "seed": 440565,
+        "repeat": 1,
+        "nanoseconds": 443000
+      },
+      {
+        "seed": 440566,
+        "repeat": 1,
+        "nanoseconds": 692800
+      },
+      {
+        "seed": 440567,
+        "repeat": 1,
+        "nanoseconds": 389300
+      },
+      {
+        "seed": 440568,
+        "repeat": 1,
+        "nanoseconds": 311100
+      },
+      {
+        "seed": 440569,
+        "repeat": 1,
+        "nanoseconds": 435900
+      },
+      {
+        "seed": 440570,
+        "repeat": 1,
+        "nanoseconds": 329700
+      },
+      {
+        "seed": 440571,
+        "repeat": 1,
+        "nanoseconds": 300400
+      },
+      {
+        "seed": 440500,
+        "repeat": 2,
+        "nanoseconds": 378100
+      },
+      {
+        "seed": 440501,
+        "repeat": 2,
+        "nanoseconds": 331800
+      },
+      {
+        "seed": 440502,
+        "repeat": 2,
+        "nanoseconds": 326200
+      },
+      {
+        "seed": 440503,
+        "repeat": 2,
+        "nanoseconds": 341100
+      },
+      {
+        "seed": 440504,
+        "repeat": 2,
+        "nanoseconds": 417700
+      },
+      {
+        "seed": 440505,
+        "repeat": 2,
+        "nanoseconds": 405800
+      },
+      {
+        "seed": 440506,
+        "repeat": 2,
+        "nanoseconds": 404100
+      },
+      {
+        "seed": 440507,
+        "repeat": 2,
+        "nanoseconds": 385200
+      },
+      {
+        "seed": 440508,
+        "repeat": 2,
+        "nanoseconds": 318400
+      },
+      {
+        "seed": 440509,
+        "repeat": 2,
+        "nanoseconds": 346300
+      },
+      {
+        "seed": 440510,
+        "repeat": 2,
+        "nanoseconds": 379700
+      },
+      {
+        "seed": 440511,
+        "repeat": 2,
+        "nanoseconds": 319200
+      },
+      {
+        "seed": 440512,
+        "repeat": 2,
+        "nanoseconds": 356700
+      },
+      {
+        "seed": 440513,
+        "repeat": 2,
+        "nanoseconds": 599500
+      },
+      {
+        "seed": 440514,
+        "repeat": 2,
+        "nanoseconds": 312300
+      },
+      {
+        "seed": 440515,
+        "repeat": 2,
+        "nanoseconds": 308500
+      },
+      {
+        "seed": 440516,
+        "repeat": 2,
+        "nanoseconds": 412800
+      },
+      {
+        "seed": 440517,
+        "repeat": 2,
+        "nanoseconds": 360300
+      },
+      {
+        "seed": 440518,
+        "repeat": 2,
+        "nanoseconds": 414300
+      },
+      {
+        "seed": 440519,
+        "repeat": 2,
+        "nanoseconds": 376300
+      },
+      {
+        "seed": 440520,
+        "repeat": 2,
+        "nanoseconds": 349000
+      },
+      {
+        "seed": 440521,
+        "repeat": 2,
+        "nanoseconds": 455700
+      },
+      {
+        "seed": 440522,
+        "repeat": 2,
+        "nanoseconds": 493500
+      },
+      {
+        "seed": 440523,
+        "repeat": 2,
+        "nanoseconds": 329700
+      },
+      {
+        "seed": 440524,
+        "repeat": 2,
+        "nanoseconds": 329300
+      },
+      {
+        "seed": 440525,
+        "repeat": 2,
+        "nanoseconds": 393300
+      },
+      {
+        "seed": 440526,
+        "repeat": 2,
+        "nanoseconds": 312400
+      },
+      {
+        "seed": 440527,
+        "repeat": 2,
+        "nanoseconds": 372900
+      },
+      {
+        "seed": 440528,
+        "repeat": 2,
+        "nanoseconds": 387400
+      },
+      {
+        "seed": 440529,
+        "repeat": 2,
+        "nanoseconds": 394700
+      },
+      {
+        "seed": 440530,
+        "repeat": 2,
+        "nanoseconds": 355600
+      },
+      {
+        "seed": 440531,
+        "repeat": 2,
+        "nanoseconds": 630700
+      },
+      {
+        "seed": 440532,
+        "repeat": 2,
+        "nanoseconds": 442900
+      },
+      {
+        "seed": 440533,
+        "repeat": 2,
+        "nanoseconds": 387700
+      },
+      {
+        "seed": 440534,
+        "repeat": 2,
+        "nanoseconds": 425500
+      },
+      {
+        "seed": 440535,
+        "repeat": 2,
+        "nanoseconds": 348000
+      },
+      {
+        "seed": 440536,
+        "repeat": 2,
+        "nanoseconds": 440300
+      },
+      {
+        "seed": 440537,
+        "repeat": 2,
+        "nanoseconds": 344100
+      },
+      {
+        "seed": 440538,
+        "repeat": 2,
+        "nanoseconds": 402700
+      },
+      {
+        "seed": 440539,
+        "repeat": 2,
+        "nanoseconds": 385200
+      },
+      {
+        "seed": 440540,
+        "repeat": 2,
+        "nanoseconds": 354200
+      },
+      {
+        "seed": 440541,
+        "repeat": 2,
+        "nanoseconds": 322000
+      },
+      {
+        "seed": 440542,
+        "repeat": 2,
+        "nanoseconds": 318700
+      },
+      {
+        "seed": 440543,
+        "repeat": 2,
+        "nanoseconds": 399600
+      },
+      {
+        "seed": 440544,
+        "repeat": 2,
+        "nanoseconds": 373200
+      },
+      {
+        "seed": 440545,
+        "repeat": 2,
+        "nanoseconds": 327500
+      },
+      {
+        "seed": 440546,
+        "repeat": 2,
+        "nanoseconds": 321200
+      },
+      {
+        "seed": 440547,
+        "repeat": 2,
+        "nanoseconds": 340700
+      },
+      {
+        "seed": 440548,
+        "repeat": 2,
+        "nanoseconds": 381900
+      },
+      {
+        "seed": 440549,
+        "repeat": 2,
+        "nanoseconds": 404400
+      },
+      {
+        "seed": 440550,
+        "repeat": 2,
+        "nanoseconds": 409300
+      },
+      {
+        "seed": 440551,
+        "repeat": 2,
+        "nanoseconds": 353200
+      },
+      {
+        "seed": 440552,
+        "repeat": 2,
+        "nanoseconds": 401100
+      },
+      {
+        "seed": 440553,
+        "repeat": 2,
+        "nanoseconds": 352700
+      },
+      {
+        "seed": 440554,
+        "repeat": 2,
+        "nanoseconds": 438300
+      },
+      {
+        "seed": 440555,
+        "repeat": 2,
+        "nanoseconds": 415700
+      },
+      {
+        "seed": 440556,
+        "repeat": 2,
+        "nanoseconds": 335600
+      },
+      {
+        "seed": 440557,
+        "repeat": 2,
+        "nanoseconds": 370800
+      },
+      {
+        "seed": 440558,
+        "repeat": 2,
+        "nanoseconds": 363200
+      },
+      {
+        "seed": 440559,
+        "repeat": 2,
+        "nanoseconds": 360500
+      },
+      {
+        "seed": 440560,
+        "repeat": 2,
+        "nanoseconds": 328400
+      },
+      {
+        "seed": 440561,
+        "repeat": 2,
+        "nanoseconds": 353100
+      },
+      {
+        "seed": 440562,
+        "repeat": 2,
+        "nanoseconds": 346300
+      },
+      {
+        "seed": 440563,
+        "repeat": 2,
+        "nanoseconds": 412400
+      },
+      {
+        "seed": 440564,
+        "repeat": 2,
+        "nanoseconds": 421400
+      },
+      {
+        "seed": 440565,
+        "repeat": 2,
+        "nanoseconds": 361400
+      },
+      {
+        "seed": 440566,
+        "repeat": 2,
+        "nanoseconds": 390000
+      },
+      {
+        "seed": 440567,
+        "repeat": 2,
+        "nanoseconds": 390400
+      },
+      {
+        "seed": 440568,
+        "repeat": 2,
+        "nanoseconds": 303200
+      },
+      {
+        "seed": 440569,
+        "repeat": 2,
+        "nanoseconds": 384400
+      },
+      {
+        "seed": 440570,
+        "repeat": 2,
+        "nanoseconds": 345400
+      },
+      {
+        "seed": 440571,
+        "repeat": 2,
+        "nanoseconds": 319500
+      },
+      {
+        "seed": 440500,
+        "repeat": 3,
+        "nanoseconds": 382100
+      },
+      {
+        "seed": 440501,
+        "repeat": 3,
+        "nanoseconds": 322200
+      },
+      {
+        "seed": 440502,
+        "repeat": 3,
+        "nanoseconds": 483800
+      },
+      {
+        "seed": 440503,
+        "repeat": 3,
+        "nanoseconds": 456000
+      },
+      {
+        "seed": 440504,
+        "repeat": 3,
+        "nanoseconds": 529600
+      },
+      {
+        "seed": 440505,
+        "repeat": 3,
+        "nanoseconds": 361600
+      },
+      {
+        "seed": 440506,
+        "repeat": 3,
+        "nanoseconds": 415200
+      },
+      {
+        "seed": 440507,
+        "repeat": 3,
+        "nanoseconds": 407100
+      },
+      {
+        "seed": 440508,
+        "repeat": 3,
+        "nanoseconds": 339400
+      },
+      {
+        "seed": 440509,
+        "repeat": 3,
+        "nanoseconds": 344500
+      },
+      {
+        "seed": 440510,
+        "repeat": 3,
+        "nanoseconds": 388800
+      },
+      {
+        "seed": 440511,
+        "repeat": 3,
+        "nanoseconds": 313200
+      },
+      {
+        "seed": 440512,
+        "repeat": 3,
+        "nanoseconds": 357300
+      },
+      {
+        "seed": 440513,
+        "repeat": 3,
+        "nanoseconds": 405100
+      },
+      {
+        "seed": 440514,
+        "repeat": 3,
+        "nanoseconds": 315300
+      },
+      {
+        "seed": 440515,
+        "repeat": 3,
+        "nanoseconds": 310000
+      },
+      {
+        "seed": 440516,
+        "repeat": 3,
+        "nanoseconds": 432400
+      },
+      {
+        "seed": 440517,
+        "repeat": 3,
+        "nanoseconds": 376300
+      },
+      {
+        "seed": 440518,
+        "repeat": 3,
+        "nanoseconds": 407600
+      },
+      {
+        "seed": 440519,
+        "repeat": 3,
+        "nanoseconds": 362900
+      },
+      {
+        "seed": 440520,
+        "repeat": 3,
+        "nanoseconds": 310400
+      },
+      {
+        "seed": 440521,
+        "repeat": 3,
+        "nanoseconds": 338500
+      },
+      {
+        "seed": 440522,
+        "repeat": 3,
+        "nanoseconds": 388200
+      },
+      {
+        "seed": 440523,
+        "repeat": 3,
+        "nanoseconds": 306000
+      },
+      {
+        "seed": 440524,
+        "repeat": 3,
+        "nanoseconds": 312000
+      },
+      {
+        "seed": 440525,
+        "repeat": 3,
+        "nanoseconds": 384300
+      },
+      {
+        "seed": 440526,
+        "repeat": 3,
+        "nanoseconds": 340800
+      },
+      {
+        "seed": 440527,
+        "repeat": 3,
+        "nanoseconds": 373600
+      },
+      {
+        "seed": 440528,
+        "repeat": 3,
+        "nanoseconds": 391700
+      },
+      {
+        "seed": 440529,
+        "repeat": 3,
+        "nanoseconds": 391200
+      },
+      {
+        "seed": 440530,
+        "repeat": 3,
+        "nanoseconds": 337000
+      },
+      {
+        "seed": 440531,
+        "repeat": 3,
+        "nanoseconds": 396600
+      },
+      {
+        "seed": 440532,
+        "repeat": 3,
+        "nanoseconds": 423500
+      },
+      {
+        "seed": 440533,
+        "repeat": 3,
+        "nanoseconds": 463300
+      },
+      {
+        "seed": 440534,
+        "repeat": 3,
+        "nanoseconds": 410800
+      },
+      {
+        "seed": 440535,
+        "repeat": 3,
+        "nanoseconds": 298000
+      },
+      {
+        "seed": 440536,
+        "repeat": 3,
+        "nanoseconds": 501500
+      },
+      {
+        "seed": 440537,
+        "repeat": 3,
+        "nanoseconds": 305500
+      },
+      {
+        "seed": 440538,
+        "repeat": 3,
+        "nanoseconds": 358100
+      },
+      {
+        "seed": 440539,
+        "repeat": 3,
+        "nanoseconds": 323700
+      },
+      {
+        "seed": 440540,
+        "repeat": 3,
+        "nanoseconds": 340000
+      },
+      {
+        "seed": 440541,
+        "repeat": 3,
+        "nanoseconds": 328800
+      },
+      {
+        "seed": 440542,
+        "repeat": 3,
+        "nanoseconds": 329800
+      },
+      {
+        "seed": 440543,
+        "repeat": 3,
+        "nanoseconds": 456300
+      },
+      {
+        "seed": 440544,
+        "repeat": 3,
+        "nanoseconds": 552400
+      },
+      {
+        "seed": 440545,
+        "repeat": 3,
+        "nanoseconds": 372900
+      },
+      {
+        "seed": 440546,
+        "repeat": 3,
+        "nanoseconds": 363300
+      },
+      {
+        "seed": 440547,
+        "repeat": 3,
+        "nanoseconds": 356300
+      },
+      {
+        "seed": 440548,
+        "repeat": 3,
+        "nanoseconds": 420200
+      },
+      {
+        "seed": 440549,
+        "repeat": 3,
+        "nanoseconds": 449400
+      },
+      {
+        "seed": 440550,
+        "repeat": 3,
+        "nanoseconds": 451300
+      },
+      {
+        "seed": 440551,
+        "repeat": 3,
+        "nanoseconds": 392000
+      },
+      {
+        "seed": 440552,
+        "repeat": 3,
+        "nanoseconds": 420400
+      },
+      {
+        "seed": 440553,
+        "repeat": 3,
+        "nanoseconds": 368900
+      },
+      {
+        "seed": 440554,
+        "repeat": 3,
+        "nanoseconds": 412800
+      },
+      {
+        "seed": 440555,
+        "repeat": 3,
+        "nanoseconds": 452900
+      },
+      {
+        "seed": 440556,
+        "repeat": 3,
+        "nanoseconds": 368500
+      },
+      {
+        "seed": 440557,
+        "repeat": 3,
+        "nanoseconds": 418000
+      },
+      {
+        "seed": 440558,
+        "repeat": 3,
+        "nanoseconds": 425900
+      },
+      {
+        "seed": 440559,
+        "repeat": 3,
+        "nanoseconds": 424500
+      },
+      {
+        "seed": 440560,
+        "repeat": 3,
+        "nanoseconds": 570400
+      },
+      {
+        "seed": 440561,
+        "repeat": 3,
+        "nanoseconds": 353900
+      },
+      {
+        "seed": 440562,
+        "repeat": 3,
+        "nanoseconds": 343000
+      },
+      {
+        "seed": 440563,
+        "repeat": 3,
+        "nanoseconds": 399900
+      },
+      {
+        "seed": 440564,
+        "repeat": 3,
+        "nanoseconds": 390400
+      },
+      {
+        "seed": 440565,
+        "repeat": 3,
+        "nanoseconds": 367100
+      },
+      {
+        "seed": 440566,
+        "repeat": 3,
+        "nanoseconds": 385100
+      },
+      {
+        "seed": 440567,
+        "repeat": 3,
+        "nanoseconds": 402900
+      },
+      {
+        "seed": 440568,
+        "repeat": 3,
+        "nanoseconds": 314700
+      },
+      {
+        "seed": 440569,
+        "repeat": 3,
+        "nanoseconds": 400500
+      },
+      {
+        "seed": 440570,
+        "repeat": 3,
+        "nanoseconds": 344900
+      },
+      {
+        "seed": 440571,
+        "repeat": 3,
+        "nanoseconds": 305900
+      },
+      {
+        "seed": 440500,
+        "repeat": 4,
+        "nanoseconds": 372600
+      },
+      {
+        "seed": 440501,
+        "repeat": 4,
+        "nanoseconds": 332800
+      },
+      {
+        "seed": 440502,
+        "repeat": 4,
+        "nanoseconds": 323600
+      },
+      {
+        "seed": 440503,
+        "repeat": 4,
+        "nanoseconds": 327700
+      },
+      {
+        "seed": 440504,
+        "repeat": 4,
+        "nanoseconds": 380100
+      },
+      {
+        "seed": 440505,
+        "repeat": 4,
+        "nanoseconds": 345300
+      },
+      {
+        "seed": 440506,
+        "repeat": 4,
+        "nanoseconds": 581900
+      },
+      {
+        "seed": 440507,
+        "repeat": 4,
+        "nanoseconds": 391800
+      },
+      {
+        "seed": 440508,
+        "repeat": 4,
+        "nanoseconds": 331800
+      },
+      {
+        "seed": 440509,
+        "repeat": 4,
+        "nanoseconds": 331000
+      },
+      {
+        "seed": 440510,
+        "repeat": 4,
+        "nanoseconds": 423700
+      },
+      {
+        "seed": 440511,
+        "repeat": 4,
+        "nanoseconds": 363500
+      },
+      {
+        "seed": 440512,
+        "repeat": 4,
+        "nanoseconds": 385500
+      },
+      {
+        "seed": 440513,
+        "repeat": 4,
+        "nanoseconds": 440900
+      },
+      {
+        "seed": 440514,
+        "repeat": 4,
+        "nanoseconds": 364200
+      },
+      {
+        "seed": 440515,
+        "repeat": 4,
+        "nanoseconds": 468800
+      },
+      {
+        "seed": 440516,
+        "repeat": 4,
+        "nanoseconds": 456700
+      },
+      {
+        "seed": 440517,
+        "repeat": 4,
+        "nanoseconds": 376200
+      },
+      {
+        "seed": 440518,
+        "repeat": 4,
+        "nanoseconds": 400700
+      },
+      {
+        "seed": 440519,
+        "repeat": 4,
+        "nanoseconds": 340400
+      },
+      {
+        "seed": 440520,
+        "repeat": 4,
+        "nanoseconds": 326700
+      },
+      {
+        "seed": 440521,
+        "repeat": 4,
+        "nanoseconds": 365200
+      },
+      {
+        "seed": 440522,
+        "repeat": 4,
+        "nanoseconds": 419500
+      },
+      {
+        "seed": 440523,
+        "repeat": 4,
+        "nanoseconds": 336900
+      },
+      {
+        "seed": 440524,
+        "repeat": 4,
+        "nanoseconds": 464200
+      },
+      {
+        "seed": 440525,
+        "repeat": 4,
+        "nanoseconds": 388500
+      },
+      {
+        "seed": 440526,
+        "repeat": 4,
+        "nanoseconds": 323500
+      },
+      {
+        "seed": 440527,
+        "repeat": 4,
+        "nanoseconds": 366100
+      },
+      {
+        "seed": 440528,
+        "repeat": 4,
+        "nanoseconds": 368700
+      },
+      {
+        "seed": 440529,
+        "repeat": 4,
+        "nanoseconds": 380700
+      },
+      {
+        "seed": 440530,
+        "repeat": 4,
+        "nanoseconds": 340100
+      },
+      {
+        "seed": 440531,
+        "repeat": 4,
+        "nanoseconds": 391200
+      },
+      {
+        "seed": 440532,
+        "repeat": 4,
+        "nanoseconds": 556800
+      },
+      {
+        "seed": 440533,
+        "repeat": 4,
+        "nanoseconds": 402900
+      },
+      {
+        "seed": 440534,
+        "repeat": 4,
+        "nanoseconds": 410900
+      },
+      {
+        "seed": 440535,
+        "repeat": 4,
+        "nanoseconds": 336000
+      },
+      {
+        "seed": 440536,
+        "repeat": 4,
+        "nanoseconds": 448200
+      },
+      {
+        "seed": 440537,
+        "repeat": 4,
+        "nanoseconds": 346600
+      },
+      {
+        "seed": 440538,
+        "repeat": 4,
+        "nanoseconds": 391000
+      },
+      {
+        "seed": 440539,
+        "repeat": 4,
+        "nanoseconds": 367500
+      },
+      {
+        "seed": 440540,
+        "repeat": 4,
+        "nanoseconds": 377500
+      },
+      {
+        "seed": 440541,
+        "repeat": 4,
+        "nanoseconds": 348000
+      },
+      {
+        "seed": 440542,
+        "repeat": 4,
+        "nanoseconds": 345300
+      },
+      {
+        "seed": 440543,
+        "repeat": 4,
+        "nanoseconds": 396600
+      },
+      {
+        "seed": 440544,
+        "repeat": 4,
+        "nanoseconds": 371000
+      },
+      {
+        "seed": 440545,
+        "repeat": 4,
+        "nanoseconds": 319600
+      },
+      {
+        "seed": 440546,
+        "repeat": 4,
+        "nanoseconds": 328800
+      },
+      {
+        "seed": 440547,
+        "repeat": 4,
+        "nanoseconds": 328800
+      },
+      {
+        "seed": 440548,
+        "repeat": 4,
+        "nanoseconds": 375000
+      },
+      {
+        "seed": 440549,
+        "repeat": 4,
+        "nanoseconds": 397500
+      },
+      {
+        "seed": 440550,
+        "repeat": 4,
+        "nanoseconds": 593100
+      },
+      {
+        "seed": 440551,
+        "repeat": 4,
+        "nanoseconds": 461100
+      },
+      {
+        "seed": 440552,
+        "repeat": 4,
+        "nanoseconds": 493700
+      },
+      {
+        "seed": 440553,
+        "repeat": 4,
+        "nanoseconds": 506400
+      },
+      {
+        "seed": 440554,
+        "repeat": 4,
+        "nanoseconds": 526600
+      },
+      {
+        "seed": 440555,
+        "repeat": 4,
+        "nanoseconds": 564000
+      },
+      {
+        "seed": 440556,
+        "repeat": 4,
+        "nanoseconds": 348700
+      },
+      {
+        "seed": 440557,
+        "repeat": 4,
+        "nanoseconds": 491400
+      },
+      {
+        "seed": 440558,
+        "repeat": 4,
+        "nanoseconds": 351900
+      },
+      {
+        "seed": 440559,
+        "repeat": 4,
+        "nanoseconds": 352600
+      },
+      {
+        "seed": 440560,
+        "repeat": 4,
+        "nanoseconds": 321900
+      },
+      {
+        "seed": 440561,
+        "repeat": 4,
+        "nanoseconds": 346700
+      },
+      {
+        "seed": 440562,
+        "repeat": 4,
+        "nanoseconds": 356100
+      },
+      {
+        "seed": 440563,
+        "repeat": 4,
+        "nanoseconds": 425200
+      },
+      {
+        "seed": 440564,
+        "repeat": 4,
+        "nanoseconds": 400800
+      },
+      {
+        "seed": 440565,
+        "repeat": 4,
+        "nanoseconds": 349600
+      },
+      {
+        "seed": 440566,
+        "repeat": 4,
+        "nanoseconds": 438800
+      },
+      {
+        "seed": 440567,
+        "repeat": 4,
+        "nanoseconds": 406000
+      },
+      {
+        "seed": 440568,
+        "repeat": 4,
+        "nanoseconds": 318200
+      },
+      {
+        "seed": 440569,
+        "repeat": 4,
+        "nanoseconds": 403800
+      },
+      {
+        "seed": 440570,
+        "repeat": 4,
+        "nanoseconds": 345400
+      },
+      {
+        "seed": 440571,
+        "repeat": 4,
+        "nanoseconds": 315300
+      }
+    ],
+    "fee_order": [
+      {
+        "seed": 440500,
+        "repeat": 0,
+        "nanoseconds": 211500
+      },
+      {
+        "seed": 440501,
+        "repeat": 0,
+        "nanoseconds": 223200
+      },
+      {
+        "seed": 440502,
+        "repeat": 0,
+        "nanoseconds": 184500
+      },
+      {
+        "seed": 440503,
+        "repeat": 0,
+        "nanoseconds": 229900
+      },
+      {
+        "seed": 440504,
+        "repeat": 0,
+        "nanoseconds": 240800
+      },
+      {
+        "seed": 440505,
+        "repeat": 0,
+        "nanoseconds": 199400
+      },
+      {
+        "seed": 440506,
+        "repeat": 0,
+        "nanoseconds": 237300
+      },
+      {
+        "seed": 440507,
+        "repeat": 0,
+        "nanoseconds": 246800
+      },
+      {
+        "seed": 440508,
+        "repeat": 0,
+        "nanoseconds": 216300
+      },
+      {
+        "seed": 440509,
+        "repeat": 0,
+        "nanoseconds": 252700
+      },
+      {
+        "seed": 440510,
+        "repeat": 0,
+        "nanoseconds": 238900
+      },
+      {
+        "seed": 440511,
+        "repeat": 0,
+        "nanoseconds": 236800
+      },
+      {
+        "seed": 440512,
+        "repeat": 0,
+        "nanoseconds": 314200
+      },
+      {
+        "seed": 440513,
+        "repeat": 0,
+        "nanoseconds": 227700
+      },
+      {
+        "seed": 440514,
+        "repeat": 0,
+        "nanoseconds": 187400
+      },
+      {
+        "seed": 440515,
+        "repeat": 0,
+        "nanoseconds": 227600
+      },
+      {
+        "seed": 440516,
+        "repeat": 0,
+        "nanoseconds": 245700
+      },
+      {
+        "seed": 440517,
+        "repeat": 0,
+        "nanoseconds": 227800
+      },
+      {
+        "seed": 440518,
+        "repeat": 0,
+        "nanoseconds": 248300
+      },
+      {
+        "seed": 440519,
+        "repeat": 0,
+        "nanoseconds": 248600
+      },
+      {
+        "seed": 440520,
+        "repeat": 0,
+        "nanoseconds": 251100
+      },
+      {
+        "seed": 440521,
+        "repeat": 0,
+        "nanoseconds": 254500
+      },
+      {
+        "seed": 440522,
+        "repeat": 0,
+        "nanoseconds": 242200
+      },
+      {
+        "seed": 440523,
+        "repeat": 0,
+        "nanoseconds": 230600
+      },
+      {
+        "seed": 440524,
+        "repeat": 0,
+        "nanoseconds": 259300
+      },
+      {
+        "seed": 440525,
+        "repeat": 0,
+        "nanoseconds": 253900
+      },
+      {
+        "seed": 440526,
+        "repeat": 0,
+        "nanoseconds": 261400
+      },
+      {
+        "seed": 440527,
+        "repeat": 0,
+        "nanoseconds": 259400
+      },
+      {
+        "seed": 440528,
+        "repeat": 0,
+        "nanoseconds": 239800
+      },
+      {
+        "seed": 440529,
+        "repeat": 0,
+        "nanoseconds": 233200
+      },
+      {
+        "seed": 440530,
+        "repeat": 0,
+        "nanoseconds": 220400
+      },
+      {
+        "seed": 440531,
+        "repeat": 0,
+        "nanoseconds": 221800
+      },
+      {
+        "seed": 440532,
+        "repeat": 0,
+        "nanoseconds": 215900
+      },
+      {
+        "seed": 440533,
+        "repeat": 0,
+        "nanoseconds": 224700
+      },
+      {
+        "seed": 440534,
+        "repeat": 0,
+        "nanoseconds": 225100
+      },
+      {
+        "seed": 440535,
+        "repeat": 0,
+        "nanoseconds": 200000
+      },
+      {
+        "seed": 440536,
+        "repeat": 0,
+        "nanoseconds": 227800
+      },
+      {
+        "seed": 440537,
+        "repeat": 0,
+        "nanoseconds": 213700
+      },
+      {
+        "seed": 440538,
+        "repeat": 0,
+        "nanoseconds": 204900
+      },
+      {
+        "seed": 440539,
+        "repeat": 0,
+        "nanoseconds": 200400
+      },
+      {
+        "seed": 440540,
+        "repeat": 0,
+        "nanoseconds": 217100
+      },
+      {
+        "seed": 440541,
+        "repeat": 0,
+        "nanoseconds": 195200
+      },
+      {
+        "seed": 440542,
+        "repeat": 0,
+        "nanoseconds": 224100
+      },
+      {
+        "seed": 440543,
+        "repeat": 0,
+        "nanoseconds": 310000
+      },
+      {
+        "seed": 440544,
+        "repeat": 0,
+        "nanoseconds": 270400
+      },
+      {
+        "seed": 440545,
+        "repeat": 0,
+        "nanoseconds": 214100
+      },
+      {
+        "seed": 440546,
+        "repeat": 0,
+        "nanoseconds": 222800
+      },
+      {
+        "seed": 440547,
+        "repeat": 0,
+        "nanoseconds": 173300
+      },
+      {
+        "seed": 440548,
+        "repeat": 0,
+        "nanoseconds": 250300
+      },
+      {
+        "seed": 440549,
+        "repeat": 0,
+        "nanoseconds": 257300
+      },
+      {
+        "seed": 440550,
+        "repeat": 0,
+        "nanoseconds": 252300
+      },
+      {
+        "seed": 440551,
+        "repeat": 0,
+        "nanoseconds": 252000
+      },
+      {
+        "seed": 440552,
+        "repeat": 0,
+        "nanoseconds": 338000
+      },
+      {
+        "seed": 440553,
+        "repeat": 0,
+        "nanoseconds": 234700
+      },
+      {
+        "seed": 440554,
+        "repeat": 0,
+        "nanoseconds": 218400
+      },
+      {
+        "seed": 440555,
+        "repeat": 0,
+        "nanoseconds": 214400
+      },
+      {
+        "seed": 440556,
+        "repeat": 0,
+        "nanoseconds": 214900
+      },
+      {
+        "seed": 440557,
+        "repeat": 0,
+        "nanoseconds": 221300
+      },
+      {
+        "seed": 440558,
+        "repeat": 0,
+        "nanoseconds": 227300
+      },
+      {
+        "seed": 440559,
+        "repeat": 0,
+        "nanoseconds": 287300
+      },
+      {
+        "seed": 440560,
+        "repeat": 0,
+        "nanoseconds": 220900
+      },
+      {
+        "seed": 440561,
+        "repeat": 0,
+        "nanoseconds": 211500
+      },
+      {
+        "seed": 440562,
+        "repeat": 0,
+        "nanoseconds": 166800
+      },
+      {
+        "seed": 440563,
+        "repeat": 0,
+        "nanoseconds": 214200
+      },
+      {
+        "seed": 440564,
+        "repeat": 0,
+        "nanoseconds": 219100
+      },
+      {
+        "seed": 440565,
+        "repeat": 0,
+        "nanoseconds": 170100
+      },
+      {
+        "seed": 440566,
+        "repeat": 0,
+        "nanoseconds": 235300
+      },
+      {
+        "seed": 440567,
+        "repeat": 0,
+        "nanoseconds": 247700
+      },
+      {
+        "seed": 440568,
+        "repeat": 0,
+        "nanoseconds": 183300
+      },
+      {
+        "seed": 440569,
+        "repeat": 0,
+        "nanoseconds": 232700
+      },
+      {
+        "seed": 440570,
+        "repeat": 0,
+        "nanoseconds": 212900
+      },
+      {
+        "seed": 440571,
+        "repeat": 0,
+        "nanoseconds": 212800
+      },
+      {
+        "seed": 440500,
+        "repeat": 1,
+        "nanoseconds": 208200
+      },
+      {
+        "seed": 440501,
+        "repeat": 1,
+        "nanoseconds": 242300
+      },
+      {
+        "seed": 440502,
+        "repeat": 1,
+        "nanoseconds": 185300
+      },
+      {
+        "seed": 440503,
+        "repeat": 1,
+        "nanoseconds": 215000
+      },
+      {
+        "seed": 440504,
+        "repeat": 1,
+        "nanoseconds": 221700
+      },
+      {
+        "seed": 440505,
+        "repeat": 1,
+        "nanoseconds": 204200
+      },
+      {
+        "seed": 440506,
+        "repeat": 1,
+        "nanoseconds": 270300
+      },
+      {
+        "seed": 440507,
+        "repeat": 1,
+        "nanoseconds": 245300
+      },
+      {
+        "seed": 440508,
+        "repeat": 1,
+        "nanoseconds": 212200
+      },
+      {
+        "seed": 440509,
+        "repeat": 1,
+        "nanoseconds": 244100
+      },
+      {
+        "seed": 440510,
+        "repeat": 1,
+        "nanoseconds": 238300
+      },
+      {
+        "seed": 440511,
+        "repeat": 1,
+        "nanoseconds": 214100
+      },
+      {
+        "seed": 440512,
+        "repeat": 1,
+        "nanoseconds": 241700
+      },
+      {
+        "seed": 440513,
+        "repeat": 1,
+        "nanoseconds": 657100
+      },
+      {
+        "seed": 440514,
+        "repeat": 1,
+        "nanoseconds": 190600
+      },
+      {
+        "seed": 440515,
+        "repeat": 1,
+        "nanoseconds": 232600
+      },
+      {
+        "seed": 440516,
+        "repeat": 1,
+        "nanoseconds": 220200
+      },
+      {
+        "seed": 440517,
+        "repeat": 1,
+        "nanoseconds": 203200
+      },
+      {
+        "seed": 440518,
+        "repeat": 1,
+        "nanoseconds": 272900
+      },
+      {
+        "seed": 440519,
+        "repeat": 1,
+        "nanoseconds": 222200
+      },
+      {
+        "seed": 440520,
+        "repeat": 1,
+        "nanoseconds": 213600
+      },
+      {
+        "seed": 440521,
+        "repeat": 1,
+        "nanoseconds": 227800
+      },
+      {
+        "seed": 440522,
+        "repeat": 1,
+        "nanoseconds": 222400
+      },
+      {
+        "seed": 440523,
+        "repeat": 1,
+        "nanoseconds": 178200
+      },
+      {
+        "seed": 440524,
+        "repeat": 1,
+        "nanoseconds": 235700
+      },
+      {
+        "seed": 440525,
+        "repeat": 1,
+        "nanoseconds": 241600
+      },
+      {
+        "seed": 440526,
+        "repeat": 1,
+        "nanoseconds": 237300
+      },
+      {
+        "seed": 440527,
+        "repeat": 1,
+        "nanoseconds": 228000
+      },
+      {
+        "seed": 440528,
+        "repeat": 1,
+        "nanoseconds": 233800
+      },
+      {
+        "seed": 440529,
+        "repeat": 1,
+        "nanoseconds": 238000
+      },
+      {
+        "seed": 440530,
+        "repeat": 1,
+        "nanoseconds": 223800
+      },
+      {
+        "seed": 440531,
+        "repeat": 1,
+        "nanoseconds": 224400
+      },
+      {
+        "seed": 440532,
+        "repeat": 1,
+        "nanoseconds": 219700
+      },
+      {
+        "seed": 440533,
+        "repeat": 1,
+        "nanoseconds": 214900
+      },
+      {
+        "seed": 440534,
+        "repeat": 1,
+        "nanoseconds": 216600
+      },
+      {
+        "seed": 440535,
+        "repeat": 1,
+        "nanoseconds": 189000
+      },
+      {
+        "seed": 440536,
+        "repeat": 1,
+        "nanoseconds": 222700
+      },
+      {
+        "seed": 440537,
+        "repeat": 1,
+        "nanoseconds": 229900
+      },
+      {
+        "seed": 440538,
+        "repeat": 1,
+        "nanoseconds": 216800
+      },
+      {
+        "seed": 440539,
+        "repeat": 1,
+        "nanoseconds": 219800
+      },
+      {
+        "seed": 440540,
+        "repeat": 1,
+        "nanoseconds": 232100
+      },
+      {
+        "seed": 440541,
+        "repeat": 1,
+        "nanoseconds": 211800
+      },
+      {
+        "seed": 440542,
+        "repeat": 1,
+        "nanoseconds": 231600
+      },
+      {
+        "seed": 440543,
+        "repeat": 1,
+        "nanoseconds": 233700
+      },
+      {
+        "seed": 440544,
+        "repeat": 1,
+        "nanoseconds": 224400
+      },
+      {
+        "seed": 440545,
+        "repeat": 1,
+        "nanoseconds": 235500
+      },
+      {
+        "seed": 440546,
+        "repeat": 1,
+        "nanoseconds": 291800
+      },
+      {
+        "seed": 440547,
+        "repeat": 1,
+        "nanoseconds": 208800
+      },
+      {
+        "seed": 440548,
+        "repeat": 1,
+        "nanoseconds": 289700
+      },
+      {
+        "seed": 440549,
+        "repeat": 1,
+        "nanoseconds": 293200
+      },
+      {
+        "seed": 440550,
+        "repeat": 1,
+        "nanoseconds": 302900
+      },
+      {
+        "seed": 440551,
+        "repeat": 1,
+        "nanoseconds": 235500
+      },
+      {
+        "seed": 440552,
+        "repeat": 1,
+        "nanoseconds": 307400
+      },
+      {
+        "seed": 440553,
+        "repeat": 1,
+        "nanoseconds": 299200
+      },
+      {
+        "seed": 440554,
+        "repeat": 1,
+        "nanoseconds": 296100
+      },
+      {
+        "seed": 440555,
+        "repeat": 1,
+        "nanoseconds": 297900
+      },
+      {
+        "seed": 440556,
+        "repeat": 1,
+        "nanoseconds": 235700
+      },
+      {
+        "seed": 440557,
+        "repeat": 1,
+        "nanoseconds": 236600
+      },
+      {
+        "seed": 440558,
+        "repeat": 1,
+        "nanoseconds": 267500
+      },
+      {
+        "seed": 440559,
+        "repeat": 1,
+        "nanoseconds": 202300
+      },
+      {
+        "seed": 440560,
+        "repeat": 1,
+        "nanoseconds": 321000
+      },
+      {
+        "seed": 440561,
+        "repeat": 1,
+        "nanoseconds": 274000
+      },
+      {
+        "seed": 440562,
+        "repeat": 1,
+        "nanoseconds": 204900
+      },
+      {
+        "seed": 440563,
+        "repeat": 1,
+        "nanoseconds": 287400
+      },
+      {
+        "seed": 440564,
+        "repeat": 1,
+        "nanoseconds": 279300
+      },
+      {
+        "seed": 440565,
+        "repeat": 1,
+        "nanoseconds": 222100
+      },
+      {
+        "seed": 440566,
+        "repeat": 1,
+        "nanoseconds": 217200
+      },
+      {
+        "seed": 440567,
+        "repeat": 1,
+        "nanoseconds": 220700
+      },
+      {
+        "seed": 440568,
+        "repeat": 1,
+        "nanoseconds": 154900
+      },
+      {
+        "seed": 440569,
+        "repeat": 1,
+        "nanoseconds": 226300
+      },
+      {
+        "seed": 440570,
+        "repeat": 1,
+        "nanoseconds": 183000
+      },
+      {
+        "seed": 440571,
+        "repeat": 1,
+        "nanoseconds": 198600
+      },
+      {
+        "seed": 440500,
+        "repeat": 2,
+        "nanoseconds": 206800
+      },
+      {
+        "seed": 440501,
+        "repeat": 2,
+        "nanoseconds": 211700
+      },
+      {
+        "seed": 440502,
+        "repeat": 2,
+        "nanoseconds": 169900
+      },
+      {
+        "seed": 440503,
+        "repeat": 2,
+        "nanoseconds": 220400
+      },
+      {
+        "seed": 440504,
+        "repeat": 2,
+        "nanoseconds": 231000
+      },
+      {
+        "seed": 440505,
+        "repeat": 2,
+        "nanoseconds": 193700
+      },
+      {
+        "seed": 440506,
+        "repeat": 2,
+        "nanoseconds": 251200
+      },
+      {
+        "seed": 440507,
+        "repeat": 2,
+        "nanoseconds": 212800
+      },
+      {
+        "seed": 440508,
+        "repeat": 2,
+        "nanoseconds": 189400
+      },
+      {
+        "seed": 440509,
+        "repeat": 2,
+        "nanoseconds": 215800
+      },
+      {
+        "seed": 440510,
+        "repeat": 2,
+        "nanoseconds": 209400
+      },
+      {
+        "seed": 440511,
+        "repeat": 2,
+        "nanoseconds": 198000
+      },
+      {
+        "seed": 440512,
+        "repeat": 2,
+        "nanoseconds": 205500
+      },
+      {
+        "seed": 440513,
+        "repeat": 2,
+        "nanoseconds": 224000
+      },
+      {
+        "seed": 440514,
+        "repeat": 2,
+        "nanoseconds": 163900
+      },
+      {
+        "seed": 440515,
+        "repeat": 2,
+        "nanoseconds": 196400
+      },
+      {
+        "seed": 440516,
+        "repeat": 2,
+        "nanoseconds": 218400
+      },
+      {
+        "seed": 440517,
+        "repeat": 2,
+        "nanoseconds": 195300
+      },
+      {
+        "seed": 440518,
+        "repeat": 2,
+        "nanoseconds": 223500
+      },
+      {
+        "seed": 440519,
+        "repeat": 2,
+        "nanoseconds": 236200
+      },
+      {
+        "seed": 440520,
+        "repeat": 2,
+        "nanoseconds": 250800
+      },
+      {
+        "seed": 440521,
+        "repeat": 2,
+        "nanoseconds": 234800
+      },
+      {
+        "seed": 440522,
+        "repeat": 2,
+        "nanoseconds": 396800
+      },
+      {
+        "seed": 440523,
+        "repeat": 2,
+        "nanoseconds": 188700
+      },
+      {
+        "seed": 440524,
+        "repeat": 2,
+        "nanoseconds": 208000
+      },
+      {
+        "seed": 440525,
+        "repeat": 2,
+        "nanoseconds": 206700
+      },
+      {
+        "seed": 440526,
+        "repeat": 2,
+        "nanoseconds": 219300
+      },
+      {
+        "seed": 440527,
+        "repeat": 2,
+        "nanoseconds": 216600
+      },
+      {
+        "seed": 440528,
+        "repeat": 2,
+        "nanoseconds": 219600
+      },
+      {
+        "seed": 440529,
+        "repeat": 2,
+        "nanoseconds": 230200
+      },
+      {
+        "seed": 440530,
+        "repeat": 2,
+        "nanoseconds": 329400
+      },
+      {
+        "seed": 440531,
+        "repeat": 2,
+        "nanoseconds": 352400
+      },
+      {
+        "seed": 440532,
+        "repeat": 2,
+        "nanoseconds": 228100
+      },
+      {
+        "seed": 440533,
+        "repeat": 2,
+        "nanoseconds": 246900
+      },
+      {
+        "seed": 440534,
+        "repeat": 2,
+        "nanoseconds": 245600
+      },
+      {
+        "seed": 440535,
+        "repeat": 2,
+        "nanoseconds": 197700
+      },
+      {
+        "seed": 440536,
+        "repeat": 2,
+        "nanoseconds": 245100
+      },
+      {
+        "seed": 440537,
+        "repeat": 2,
+        "nanoseconds": 236000
+      },
+      {
+        "seed": 440538,
+        "repeat": 2,
+        "nanoseconds": 231200
+      },
+      {
+        "seed": 440539,
+        "repeat": 2,
+        "nanoseconds": 236500
+      },
+      {
+        "seed": 440540,
+        "repeat": 2,
+        "nanoseconds": 226400
+      },
+      {
+        "seed": 440541,
+        "repeat": 2,
+        "nanoseconds": 198700
+      },
+      {
+        "seed": 440542,
+        "repeat": 2,
+        "nanoseconds": 216100
+      },
+      {
+        "seed": 440543,
+        "repeat": 2,
+        "nanoseconds": 215100
+      },
+      {
+        "seed": 440544,
+        "repeat": 2,
+        "nanoseconds": 211900
+      },
+      {
+        "seed": 440545,
+        "repeat": 2,
+        "nanoseconds": 216200
+      },
+      {
+        "seed": 440546,
+        "repeat": 2,
+        "nanoseconds": 213400
+      },
+      {
+        "seed": 440547,
+        "repeat": 2,
+        "nanoseconds": 158500
+      },
+      {
+        "seed": 440548,
+        "repeat": 2,
+        "nanoseconds": 224400
+      },
+      {
+        "seed": 440549,
+        "repeat": 2,
+        "nanoseconds": 210000
+      },
+      {
+        "seed": 440550,
+        "repeat": 2,
+        "nanoseconds": 219200
+      },
+      {
+        "seed": 440551,
+        "repeat": 2,
+        "nanoseconds": 217100
+      },
+      {
+        "seed": 440552,
+        "repeat": 2,
+        "nanoseconds": 235200
+      },
+      {
+        "seed": 440553,
+        "repeat": 2,
+        "nanoseconds": 227900
+      },
+      {
+        "seed": 440554,
+        "repeat": 2,
+        "nanoseconds": 227900
+      },
+      {
+        "seed": 440555,
+        "repeat": 2,
+        "nanoseconds": 227000
+      },
+      {
+        "seed": 440556,
+        "repeat": 2,
+        "nanoseconds": 237000
+      },
+      {
+        "seed": 440557,
+        "repeat": 2,
+        "nanoseconds": 215300
+      },
+      {
+        "seed": 440558,
+        "repeat": 2,
+        "nanoseconds": 216000
+      },
+      {
+        "seed": 440559,
+        "repeat": 2,
+        "nanoseconds": 204200
+      },
+      {
+        "seed": 440560,
+        "repeat": 2,
+        "nanoseconds": 204900
+      },
+      {
+        "seed": 440561,
+        "repeat": 2,
+        "nanoseconds": 228400
+      },
+      {
+        "seed": 440562,
+        "repeat": 2,
+        "nanoseconds": 189200
+      },
+      {
+        "seed": 440563,
+        "repeat": 2,
+        "nanoseconds": 228300
+      },
+      {
+        "seed": 440564,
+        "repeat": 2,
+        "nanoseconds": 228600
+      },
+      {
+        "seed": 440565,
+        "repeat": 2,
+        "nanoseconds": 174600
+      },
+      {
+        "seed": 440566,
+        "repeat": 2,
+        "nanoseconds": 219400
+      },
+      {
+        "seed": 440567,
+        "repeat": 2,
+        "nanoseconds": 209500
+      },
+      {
+        "seed": 440568,
+        "repeat": 2,
+        "nanoseconds": 154500
+      },
+      {
+        "seed": 440569,
+        "repeat": 2,
+        "nanoseconds": 208300
+      },
+      {
+        "seed": 440570,
+        "repeat": 2,
+        "nanoseconds": 194100
+      },
+      {
+        "seed": 440571,
+        "repeat": 2,
+        "nanoseconds": 207600
+      },
+      {
+        "seed": 440500,
+        "repeat": 3,
+        "nanoseconds": 216000
+      },
+      {
+        "seed": 440501,
+        "repeat": 3,
+        "nanoseconds": 219400
+      },
+      {
+        "seed": 440502,
+        "repeat": 3,
+        "nanoseconds": 243300
+      },
+      {
+        "seed": 440503,
+        "repeat": 3,
+        "nanoseconds": 290700
+      },
+      {
+        "seed": 440504,
+        "repeat": 3,
+        "nanoseconds": 300800
+      },
+      {
+        "seed": 440505,
+        "repeat": 3,
+        "nanoseconds": 197900
+      },
+      {
+        "seed": 440506,
+        "repeat": 3,
+        "nanoseconds": 234700
+      },
+      {
+        "seed": 440507,
+        "repeat": 3,
+        "nanoseconds": 224900
+      },
+      {
+        "seed": 440508,
+        "repeat": 3,
+        "nanoseconds": 205500
+      },
+      {
+        "seed": 440509,
+        "repeat": 3,
+        "nanoseconds": 230600
+      },
+      {
+        "seed": 440510,
+        "repeat": 3,
+        "nanoseconds": 221000
+      },
+      {
+        "seed": 440511,
+        "repeat": 3,
+        "nanoseconds": 201600
+      },
+      {
+        "seed": 440512,
+        "repeat": 3,
+        "nanoseconds": 216400
+      },
+      {
+        "seed": 440513,
+        "repeat": 3,
+        "nanoseconds": 214500
+      },
+      {
+        "seed": 440514,
+        "repeat": 3,
+        "nanoseconds": 171700
+      },
+      {
+        "seed": 440515,
+        "repeat": 3,
+        "nanoseconds": 203000
+      },
+      {
+        "seed": 440516,
+        "repeat": 3,
+        "nanoseconds": 216600
+      },
+      {
+        "seed": 440517,
+        "repeat": 3,
+        "nanoseconds": 197500
+      },
+      {
+        "seed": 440518,
+        "repeat": 3,
+        "nanoseconds": 224500
+      },
+      {
+        "seed": 440519,
+        "repeat": 3,
+        "nanoseconds": 211000
+      },
+      {
+        "seed": 440520,
+        "repeat": 3,
+        "nanoseconds": 208900
+      },
+      {
+        "seed": 440521,
+        "repeat": 3,
+        "nanoseconds": 215400
+      },
+      {
+        "seed": 440522,
+        "repeat": 3,
+        "nanoseconds": 203400
+      },
+      {
+        "seed": 440523,
+        "repeat": 3,
+        "nanoseconds": 172400
+      },
+      {
+        "seed": 440524,
+        "repeat": 3,
+        "nanoseconds": 203700
+      },
+      {
+        "seed": 440525,
+        "repeat": 3,
+        "nanoseconds": 215900
+      },
+      {
+        "seed": 440526,
+        "repeat": 3,
+        "nanoseconds": 217500
+      },
+      {
+        "seed": 440527,
+        "repeat": 3,
+        "nanoseconds": 294700
+      },
+      {
+        "seed": 440528,
+        "repeat": 3,
+        "nanoseconds": 221200
+      },
+      {
+        "seed": 440529,
+        "repeat": 3,
+        "nanoseconds": 228700
+      },
+      {
+        "seed": 440530,
+        "repeat": 3,
+        "nanoseconds": 228900
+      },
+      {
+        "seed": 440531,
+        "repeat": 3,
+        "nanoseconds": 355600
+      },
+      {
+        "seed": 440532,
+        "repeat": 3,
+        "nanoseconds": 221900
+      },
+      {
+        "seed": 440533,
+        "repeat": 3,
+        "nanoseconds": 224100
+      },
+      {
+        "seed": 440534,
+        "repeat": 3,
+        "nanoseconds": 210400
+      },
+      {
+        "seed": 440535,
+        "repeat": 3,
+        "nanoseconds": 181400
+      },
+      {
+        "seed": 440536,
+        "repeat": 3,
+        "nanoseconds": 211700
+      },
+      {
+        "seed": 440537,
+        "repeat": 3,
+        "nanoseconds": 213900
+      },
+      {
+        "seed": 440538,
+        "repeat": 3,
+        "nanoseconds": 193200
+      },
+      {
+        "seed": 440539,
+        "repeat": 3,
+        "nanoseconds": 209900
+      },
+      {
+        "seed": 440540,
+        "repeat": 3,
+        "nanoseconds": 240400
+      },
+      {
+        "seed": 440541,
+        "repeat": 3,
+        "nanoseconds": 197000
+      },
+      {
+        "seed": 440542,
+        "repeat": 3,
+        "nanoseconds": 223100
+      },
+      {
+        "seed": 440543,
+        "repeat": 3,
+        "nanoseconds": 224800
+      },
+      {
+        "seed": 440544,
+        "repeat": 3,
+        "nanoseconds": 236300
+      },
+      {
+        "seed": 440545,
+        "repeat": 3,
+        "nanoseconds": 245000
+      },
+      {
+        "seed": 440546,
+        "repeat": 3,
+        "nanoseconds": 248700
+      },
+      {
+        "seed": 440547,
+        "repeat": 3,
+        "nanoseconds": 177900
+      },
+      {
+        "seed": 440548,
+        "repeat": 3,
+        "nanoseconds": 227600
+      },
+      {
+        "seed": 440549,
+        "repeat": 3,
+        "nanoseconds": 235600
+      },
+      {
+        "seed": 440550,
+        "repeat": 3,
+        "nanoseconds": 239200
+      },
+      {
+        "seed": 440551,
+        "repeat": 3,
+        "nanoseconds": 254000
+      },
+      {
+        "seed": 440552,
+        "repeat": 3,
+        "nanoseconds": 546100
+      },
+      {
+        "seed": 440553,
+        "repeat": 3,
+        "nanoseconds": 245800
+      },
+      {
+        "seed": 440554,
+        "repeat": 3,
+        "nanoseconds": 233700
+      },
+      {
+        "seed": 440555,
+        "repeat": 3,
+        "nanoseconds": 246300
+      },
+      {
+        "seed": 440556,
+        "repeat": 3,
+        "nanoseconds": 230000
+      },
+      {
+        "seed": 440557,
+        "repeat": 3,
+        "nanoseconds": 242300
+      },
+      {
+        "seed": 440558,
+        "repeat": 3,
+        "nanoseconds": 264100
+      },
+      {
+        "seed": 440559,
+        "repeat": 3,
+        "nanoseconds": 228100
+      },
+      {
+        "seed": 440560,
+        "repeat": 3,
+        "nanoseconds": 236700
+      },
+      {
+        "seed": 440561,
+        "repeat": 3,
+        "nanoseconds": 242100
+      },
+      {
+        "seed": 440562,
+        "repeat": 3,
+        "nanoseconds": 179300
+      },
+      {
+        "seed": 440563,
+        "repeat": 3,
+        "nanoseconds": 225600
+      },
+      {
+        "seed": 440564,
+        "repeat": 3,
+        "nanoseconds": 215300
+      },
+      {
+        "seed": 440565,
+        "repeat": 3,
+        "nanoseconds": 163600
+      },
+      {
+        "seed": 440566,
+        "repeat": 3,
+        "nanoseconds": 217600
+      },
+      {
+        "seed": 440567,
+        "repeat": 3,
+        "nanoseconds": 213900
+      },
+      {
+        "seed": 440568,
+        "repeat": 3,
+        "nanoseconds": 161000
+      },
+      {
+        "seed": 440569,
+        "repeat": 3,
+        "nanoseconds": 216400
+      },
+      {
+        "seed": 440570,
+        "repeat": 3,
+        "nanoseconds": 211300
+      },
+      {
+        "seed": 440571,
+        "repeat": 3,
+        "nanoseconds": 206600
+      },
+      {
+        "seed": 440500,
+        "repeat": 4,
+        "nanoseconds": 204100
+      },
+      {
+        "seed": 440501,
+        "repeat": 4,
+        "nanoseconds": 218600
+      },
+      {
+        "seed": 440502,
+        "repeat": 4,
+        "nanoseconds": 177500
+      },
+      {
+        "seed": 440503,
+        "repeat": 4,
+        "nanoseconds": 224900
+      },
+      {
+        "seed": 440504,
+        "repeat": 4,
+        "nanoseconds": 219700
+      },
+      {
+        "seed": 440505,
+        "repeat": 4,
+        "nanoseconds": 184300
+      },
+      {
+        "seed": 440506,
+        "repeat": 4,
+        "nanoseconds": 220800
+      },
+      {
+        "seed": 440507,
+        "repeat": 4,
+        "nanoseconds": 229500
+      },
+      {
+        "seed": 440508,
+        "repeat": 4,
+        "nanoseconds": 200200
+      },
+      {
+        "seed": 440509,
+        "repeat": 4,
+        "nanoseconds": 225200
+      },
+      {
+        "seed": 440510,
+        "repeat": 4,
+        "nanoseconds": 243400
+      },
+      {
+        "seed": 440511,
+        "repeat": 4,
+        "nanoseconds": 210000
+      },
+      {
+        "seed": 440512,
+        "repeat": 4,
+        "nanoseconds": 243000
+      },
+      {
+        "seed": 440513,
+        "repeat": 4,
+        "nanoseconds": 253600
+      },
+      {
+        "seed": 440514,
+        "repeat": 4,
+        "nanoseconds": 191300
+      },
+      {
+        "seed": 440515,
+        "repeat": 4,
+        "nanoseconds": 233900
+      },
+      {
+        "seed": 440516,
+        "repeat": 4,
+        "nanoseconds": 235900
+      },
+      {
+        "seed": 440517,
+        "repeat": 4,
+        "nanoseconds": 201100
+      },
+      {
+        "seed": 440518,
+        "repeat": 4,
+        "nanoseconds": 231000
+      },
+      {
+        "seed": 440519,
+        "repeat": 4,
+        "nanoseconds": 222600
+      },
+      {
+        "seed": 440520,
+        "repeat": 4,
+        "nanoseconds": 241700
+      },
+      {
+        "seed": 440521,
+        "repeat": 4,
+        "nanoseconds": 230400
+      },
+      {
+        "seed": 440522,
+        "repeat": 4,
+        "nanoseconds": 214000
+      },
+      {
+        "seed": 440523,
+        "repeat": 4,
+        "nanoseconds": 187300
+      },
+      {
+        "seed": 440524,
+        "repeat": 4,
+        "nanoseconds": 273600
+      },
+      {
+        "seed": 440525,
+        "repeat": 4,
+        "nanoseconds": 213300
+      },
+      {
+        "seed": 440526,
+        "repeat": 4,
+        "nanoseconds": 217500
+      },
+      {
+        "seed": 440527,
+        "repeat": 4,
+        "nanoseconds": 218600
+      },
+      {
+        "seed": 440528,
+        "repeat": 4,
+        "nanoseconds": 214400
+      },
+      {
+        "seed": 440529,
+        "repeat": 4,
+        "nanoseconds": 225200
+      },
+      {
+        "seed": 440530,
+        "repeat": 4,
+        "nanoseconds": 226900
+      },
+      {
+        "seed": 440531,
+        "repeat": 4,
+        "nanoseconds": 234800
+      },
+      {
+        "seed": 440532,
+        "repeat": 4,
+        "nanoseconds": 361200
+      },
+      {
+        "seed": 440533,
+        "repeat": 4,
+        "nanoseconds": 231800
+      },
+      {
+        "seed": 440534,
+        "repeat": 4,
+        "nanoseconds": 219000
+      },
+      {
+        "seed": 440535,
+        "repeat": 4,
+        "nanoseconds": 196900
+      },
+      {
+        "seed": 440536,
+        "repeat": 4,
+        "nanoseconds": 232900
+      },
+      {
+        "seed": 440537,
+        "repeat": 4,
+        "nanoseconds": 235700
+      },
+      {
+        "seed": 440538,
+        "repeat": 4,
+        "nanoseconds": 223600
+      },
+      {
+        "seed": 440539,
+        "repeat": 4,
+        "nanoseconds": 228100
+      },
+      {
+        "seed": 440540,
+        "repeat": 4,
+        "nanoseconds": 252400
+      },
+      {
+        "seed": 440541,
+        "repeat": 4,
+        "nanoseconds": 218700
+      },
+      {
+        "seed": 440542,
+        "repeat": 4,
+        "nanoseconds": 216200
+      },
+      {
+        "seed": 440543,
+        "repeat": 4,
+        "nanoseconds": 222900
+      },
+      {
+        "seed": 440544,
+        "repeat": 4,
+        "nanoseconds": 215100
+      },
+      {
+        "seed": 440545,
+        "repeat": 4,
+        "nanoseconds": 213600
+      },
+      {
+        "seed": 440546,
+        "repeat": 4,
+        "nanoseconds": 217600
+      },
+      {
+        "seed": 440547,
+        "repeat": 4,
+        "nanoseconds": 153000
+      },
+      {
+        "seed": 440548,
+        "repeat": 4,
+        "nanoseconds": 209300
+      },
+      {
+        "seed": 440549,
+        "repeat": 4,
+        "nanoseconds": 203600
+      },
+      {
+        "seed": 440550,
+        "repeat": 4,
+        "nanoseconds": 288100
+      },
+      {
+        "seed": 440551,
+        "repeat": 4,
+        "nanoseconds": 283200
+      },
+      {
+        "seed": 440552,
+        "repeat": 4,
+        "nanoseconds": 282600
+      },
+      {
+        "seed": 440553,
+        "repeat": 4,
+        "nanoseconds": 285800
+      },
+      {
+        "seed": 440554,
+        "repeat": 4,
+        "nanoseconds": 291100
+      },
+      {
+        "seed": 440555,
+        "repeat": 4,
+        "nanoseconds": 242900
+      },
+      {
+        "seed": 440556,
+        "repeat": 4,
+        "nanoseconds": 206100
+      },
+      {
+        "seed": 440557,
+        "repeat": 4,
+        "nanoseconds": 293000
+      },
+      {
+        "seed": 440558,
+        "repeat": 4,
+        "nanoseconds": 340600
+      },
+      {
+        "seed": 440559,
+        "repeat": 4,
+        "nanoseconds": 206100
+      },
+      {
+        "seed": 440560,
+        "repeat": 4,
+        "nanoseconds": 209200
+      },
+      {
+        "seed": 440561,
+        "repeat": 4,
+        "nanoseconds": 234900
+      },
+      {
+        "seed": 440562,
+        "repeat": 4,
+        "nanoseconds": 175300
+      },
+      {
+        "seed": 440563,
+        "repeat": 4,
+        "nanoseconds": 229700
+      },
+      {
+        "seed": 440564,
+        "repeat": 4,
+        "nanoseconds": 251900
+      },
+      {
+        "seed": 440565,
+        "repeat": 4,
+        "nanoseconds": 181900
+      },
+      {
+        "seed": 440566,
+        "repeat": 4,
+        "nanoseconds": 241800
+      },
+      {
+        "seed": 440567,
+        "repeat": 4,
+        "nanoseconds": 220600
+      },
+      {
+        "seed": 440568,
+        "repeat": 4,
+        "nanoseconds": 170700
+      },
+      {
+        "seed": 440569,
+        "repeat": 4,
+        "nanoseconds": 221300
+      },
+      {
+        "seed": 440570,
+        "repeat": 4,
+        "nanoseconds": 189900
+      },
+      {
+        "seed": 440571,
+        "repeat": 4,
+        "nanoseconds": 207600
+      }
+    ]
+  }
+}

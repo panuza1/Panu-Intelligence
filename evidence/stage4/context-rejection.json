@@ -1,0 +1,8 @@
+{
+  "prompt_tokens": 8265,
+  "reserved_generation": 512,
+  "context": 8192,
+  "generation_requests": 0,
+  "reason": "Local template/tokenizer preflight rejected the initial input",
+  "settings": "37/37 CUDA with q8_0 KV"
+}

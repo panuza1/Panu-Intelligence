@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-29T08:42:07.652242+00:00",
+  "hashes": {
+    "docs/STAGE4_PROTOCOL.md": "8dfb66d70d9347965eeb3d7908a78b79151360c15e32dc606479c3c0802d52f5",
+    "stage4/data.py": "fc0f26483331efa7a10d2d7ba2e62bc8e29ffc431a46be2c19cf671331c5636d",
+    "stage4/stress.py": "fadcedd9e05c9d0b1421d6c46815ee1fa46b052658344af2d2e319d161c9732e",
+    "stage4/baseline.py": "92e906c58c5fd56692e9a62d0e8894f85d13f03f2e1b3c51bfa8eae10ce272d0",
+    "stage3/client.py": "03254b366f73de422956dbb75c86f1940d606b2b53956810476835ef7905ec4a",
+    "stage3/gpu.py": "3f8411e5bd3d13a0df5edb698666b92d365e19282d18e4f00facaf65f99f1cf3",
+    "data/stage4/key.json": "fdf5bc3ae70b4d727c1dcb1ab384512064aed780cb869d35c9ab382395d3b329",
+    "data/stage4/public.json": "94a4f9ef1fa4ae095855a98752ff2f0e8befc3f8f9f08a71561a7bf2a7e07337",
+    "data/stage4/splits.json": "e600cbaa1f9628d6ae62e41ed837745f91742f029a8150ad16b6267e6f491e71"
+  }
+}

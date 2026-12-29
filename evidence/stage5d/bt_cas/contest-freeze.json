@@ -1,0 +1,9 @@
+{
+  "utc": "2026-12-29T17:13:37.571329+00:00",
+  "hashes": {
+    "stage5/bt_cas.py": "8142cb20ef0fcf4903e1622f2865e339c244bbf385ce3f57a61e84a56bf9ed41",
+    "stage2/sandbox.py": "d8d86544b3f47ec816539d6d3a296db8067a7e8f9f45c55afb6711bc8114b0e8",
+    "data/stage4b/contest_public.json": "8313a9661dbbb6146cb504481cae8ee293bbc83cdcf57d766e7c69e55baedf6c",
+    "data/stage4b/contest_key.json": "116f0f54ee0c8a0c9c4641417a22f644b750e56c5cb58bbd63ca31133cd758d8"
+  }
+}

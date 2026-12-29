@@ -1,0 +1,12 @@
+{
+  "utc": "2026-12-29T16:08:46.987833+00:00",
+  "hashes": {
+    "stage5/hybrid.py": "c49b8264563511ea28a0760b3c0f512b310d7b3c2de19b3e9548cd7fca65caa1",
+    "stage5/hybrid_data.py": "029c3892ea44c3c774511e1c200533a50e258d5d2767ee9716428887a02a178f",
+    "stage5/ir.py": "b85cffe7d1ec3ed6a57f930cc2b625560d141e7215e060dae9635506a3ac759a",
+    "stage5/parc.py": "8562e6647754503061bd1ddc48df3213f9ca15a92bb71a4b6de7f7d3aab79d04",
+    "stage4b/contest.py": "a1f3ec899e324857a841ac57aae623428cac4e5f9d151e7ee7b410d4b4f8313e",
+    "data/stage5b/test_public.json": "29b0bfd15fb186d6e796af85dd065cc5c8998e9ea810280c2d6413927b9e77a0",
+    "data/stage5b/test_key.json": "ba7e29aa3c4177def7f2969ff7b47be7e681641738eb2456af02c4f95a05df70"
+  }
+}

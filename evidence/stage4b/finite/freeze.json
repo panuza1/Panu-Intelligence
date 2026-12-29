@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-29T10:08:12.365412+00:00",
+  "hashes": {
+    "stage4b/exact_engine.py": "b0cc870edb407bb059dc40ddaa125d836b9c302fd21f2e5faeabab8cfd6281b7",
+    "stage4b/fds_repair.py": "e7f1365d06db18970a6fde1aa6507e607e3b2bf69706383c4a379da434a17fdb",
+    "stage4b/data.py": "15c4c1bc2853c49139f7453b967cd0896b84add9643b36845e6550ab2b6f046d",
+    "stage3/client.py": "03254b366f73de422956dbb75c86f1940d606b2b53956810476835ef7905ec4a",
+    "data/stage4b/finite_public.json": "ba6d0684848397c0534c198639ca839ab0fe43520b594db63fcd7fcb0fd911b9",
+    "data/stage4b/finite_key.json": "adaaf44e29d10829933d284f8f5fb6af29ed2f36fb7659fa5a370c4361e7f064"
+  }
+}

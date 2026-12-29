@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-29T16:57:06.215877+00:00",
+  "hashes": {
+    "stage5/hybrid_gates.py": "45817e3b7a79c512e854ea25f4a192ca675006308fa2e631b22e0e0ca89e4aed",
+    "stage5/hybrid.py": "c49b8264563511ea28a0760b3c0f512b310d7b3c2de19b3e9548cd7fca65caa1",
+    "stage5/ir.py": "b85cffe7d1ec3ed6a57f930cc2b625560d141e7215e060dae9635506a3ac759a",
+    "stage5/parc.py": "8562e6647754503061bd1ddc48df3213f9ca15a92bb71a4b6de7f7d3aab79d04",
+    "data/stage5b_fresh/fresh_public.json": "5c2eb846453f6cbf2779efdc4ba791fd322607da203bb4d47c105b8124619379",
+    "data/stage5b_fresh/fresh_key.json": "9a6f415e39bf4d3b230491ff666ce5861cf85447413122e32a9ead2b3c32ca13"
+  }
+}

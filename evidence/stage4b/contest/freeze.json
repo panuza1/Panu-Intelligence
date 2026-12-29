@@ -1,0 +1,12 @@
+{
+  "utc": "2026-12-29T14:04:39.270356+00:00",
+  "hashes": {
+    "stage4b/contest.py": "a1f3ec899e324857a841ac57aae623428cac4e5f9d151e7ee7b410d4b4f8313e",
+    "stage4b/memory.py": "f64a6d5058aa6b15940083afb7a184982cc8bc5ff3daf4d04889b4126f4ecd41",
+    "stage4b/data.py": "15c4c1bc2853c49139f7453b967cd0896b84add9643b36845e6550ab2b6f046d",
+    "stage4b/gpu.py": "3b9ff5052d3cf11bb2260fed3ee0319c6c7264cbd28840d5ac65ff6ac9ad4f32",
+    "stage3/client.py": "03254b366f73de422956dbb75c86f1940d606b2b53956810476835ef7905ec4a",
+    "data/stage4b/contest_public.json": "8313a9661dbbb6146cb504481cae8ee293bbc83cdcf57d766e7c69e55baedf6c",
+    "data/stage4b/contest_key.json": "116f0f54ee0c8a0c9c4641417a22f644b750e56c5cb58bbd63ca31133cd758d8"
+  }
+}

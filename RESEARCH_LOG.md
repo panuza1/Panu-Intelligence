@@ -133,3 +133,43 @@ Chronological scientific record of hypotheses, experiments, ablations, negative 
 - Replayed the original resource search after converting it to a resumable state. On 72 additional fresh planning graphs, the fixed and round-robin policies both solved 58/72 and certified 49/72 using exactly 6,761 total visits. Prioritizing small unresolved frontiers solved and certified 61/72 at the same actual node count (exact p=.549 for the accuracy change). The method shifted work toward certification and left some harder items with less compute.
 
 - Reconciled ten native draws at 8,192 context. At 2,048 output tokens, one of six answers was correct and five truncated. Four preselected items got 6,144 tokens, recovering one correct answer with three continued truncations. The larger cap averaged 129 seconds on those four and peak sampled VRAM was 3,533 MiB. The paired difference has exact p=1.0.
+
+
+---
+
+## Entry 4 — Stage 4B: Budgeted Native Thinking & `FDS-Repair` (`evidence/stage4b/`)
+
+- **Study 4B-2 (`evidence/stage4b/finite/`, n=24 unseen across 4 combinatorial families, 8,192 ctx `q8_0`)**:
+  - `direct2048` 1/24 (4.2%, 1,410 tok, 27.4 s) | `reserve_think_2048` 2/24 (8.3%, 1,957 tok, 38.6 s) | `finite_1shot` 16/24 (66.7%, 73.5 tok, 1.48 s) | **`fds_repair` 17/24 (70.8%, 98.8 tok, 1.99 s)** — +66.67 pp vs `direct2048` ($p = 3.05 \times 10^{-5}$, 13.8× faster), +62.50 pp vs `reserve_think_2048` ($p = 0.000275$, 19.4× faster). All 7 failures diagnosed (5/7 `mod` vs `%`, 1/7 `expr; MIN`, 1/7 contradictory constraints) → direct catalyst for Stage 5 PARC.
+- **Study 4B-1 (`evidence/stage4b/contest/`, n=29 brand-new contest items: 9 AIME 2025 + 6 MATH-5 + 2 MATH-4 + 12 MATH-3)**:
+  - **Runtime discovery**: `llama-server.exe b13758` ignores JSON `reasoning_budget` and enforces budgets exclusively via startup CLI flags `--reasoning-budget` and `--reasoning-budget-message`.
+  - **Dev rejection (`runs/stage4b_pilot2/`, n=12)**: Rejected `cct4096` (5/12, 3,874 tok), `sd_sc3` (5/12, 5,993 tok), `reserve4096` (3/12, 3,914 tok), and `4096` checkpoint arms (6/12, 3,663–3,790 tok, 6/12 len stops) early; promoted clean 2×2 matched-seed factorial at `--think-budget 1536` (cap 2,048).
+  - **Held-out results**: `native2048` **9/29 (31.0%)** | `sc3_2048` **14/29 (48.3%)** | `mem_reserve2048` **15/29 (51.7%)** | `mem_only_2048` **17/29 (58.6%)** | `ckpt_only_2048` **17/29 (58.6%, len stops 7/29)** | `reserve2048` **18/29 (62.1%, 1,870 tok)** | `direct2048` **18/29 (62.1%, 856 tok, 16.7 s)**.
+  - **Key findings**: (1) Server-enforced `--reasoning-budget 1536` is statistically validated (**+31.03 pp**, 9W/0L, $p = 0.00391$); (2) budgeted thinking only ties `/no_think` `direct2048` at 2.2× token cost; (3) generic prose Experience Memory degrades open-ended competition thinking (−3.45 to −10.34 pp); (4) all 7 pure-neural arms scored **0/9** on untouched AIME 2025 vs verified **GPT-5.2 (high) 36/36 (100%)**. Report: `docs/STAGE4B_REPORT.md`.
+
+---
+
+## Entry 5 — Stage 5A: Panu Adaptive Reasoning Compiler (`PARC`, `evidence/stage5/parc/`)
+
+- **Dev Pilot Discovery (`runs/stage5_dev` vs `runs/stage5_dev_v2`, n=12)**:
+  - `llama-server.exe b13758` requires hyphenated GBNF rule identifiers (`[a-z0-9-]`, rejecting underscores).
+  - Over-strict GBNF blocking parser-valid idioms (`==`, chained `a<=x<=b`, 3-arg `pow`) caused **syntax-forced semantic drift** (6/12 vs 7/12 raw). Widening GBNF to accept all parser-valid idioms jumped `s5_dev_v2` to **12/12 (100%)**.
+- **Held-Out Confirmatory Campaign (`s5_test`, n=60 unseen across 6 families × 10, 420 decisions, frozen in `test-freeze.json`)**:
+  - `reserve_think_2048` **3/60 (5.0%, 1,971 tok, 39.38 s)** | `direct1024` **5/60 (8.3%, 958 tok, 18.25 s)** | `fds_repair` **27/60 (45.0%, 98.8 tok, 1.98 s)** | `parc_raw` **41/60 (68.3%, 62.2 tok, 1.30 s)** | `parc_gbnf` **47/60 (78.3%, 62.9 tok, 1.24 s)** | `parc_gbnf_cegar` **52/60 (86.7%, +5/−0, 75.6 tok, 1.51 s)** | **`parc_full` 59/60 (98.3%, +3/−0, 68.6 tok, 1.45 s, 17.7 ms CPU)**.
+  - Paired contrasts: `parc_full - reserve_think_2048` **+93.33 pp** ($p = 4.09 \times 10^{-16}$, 28.7× fewer tokens, 27.2× faster); `parc_full - direct1024` **+90.00 pp** ($p = 1.58 \times 10^{-15}$); `parc_full - fds_repair` **+53.33 pp** ($p = 4.66 \times 10^{-10}$); `parc_full - parc_gbnf_cegar` (formal Experience Memory) **+11.67 pp** ($p = 0.0391$, −7.0 tok). 50/50 exhaustive vs interval-pruned equivalence (2.08× mean node reduction). Report: `docs/STAGE5_PARC_REPORT.md`.
+
+---
+
+## Entry 6 — Stage 5B–5D: `PARC-Hybrid`, Zero-Shot OOD + HiGHS MILP, and AIME `BT-CAS`
+
+- **Stage 5B `PARC-Hybrid` (`evidence/stage5b/`, zero-regex `Compile-or-Defer GBNF` + CEGAR Semantic Gate)**:
+  - Dev pilot `s5b_dev_v2` (n=8): `parc_hybrid_fast` **8/8 (100%)** vs 4/8 each for `direct2048`, `parc_only`, `ckpt_think_2048`.
+  - Frozen `s5b_test` (n=32: 16 untouched MATH-500 L3–L5 + 16 paraphrased exact): **`parc_hybrid_fast` 24/32 (75.0%, 386.4 tok, 7.76 s)** vs `direct2048` 14/32 (**+31.25 pp**, $p = 0.0213$, 2.6× faster), `ckpt_think_2048` 13/32 (**+34.38 pp**, $p = 0.0266$, 4.7× faster), `parc_only` 18/32 (+18.75 pp); **16/16 (100%)** zero-regex paraphrased exact accuracy.
+  - Semantic-gate guards (`stage5/hybrid_gates.py`: `literal_fidelity` + `zero_output_count`): 8/8 on `s5b_dev_v2`; **27/32 (84.4%)** clearly labeled post-hoc ablation on frozen `s5b_test` (3/3 false-accepts caught, 0 routing losses); **13/16 (81.2%)** prospective fresh held-out check (`s5b_fresh`, 8/8 exact + 5/8 freeform, 308.6 tok / 6.64 s, 0 regressions).
+- **Stage 5C Zero-Shot OOD & HiGHS MILP (`evidence/stage5c/ood/`, n=30 unseen across 3 unseen families)**:
+  - Strictly frozen PARC (zero OOD examples/memory cards, `UNIFIED_PARC_GBNF` only): `direct1024` **3/30 (10.0%)** → `parc_raw_ood` **22/30 (73.3%)** → `parc_gbnf_ood` **25/30 (83.3%, 3W/0L)** → **`parc_cegar_ood` 26/30 (86.7%, 8/10 graph coloring, 10/10 precedence job scheduling, 8/10 totient/divisor/Fibonacci NT; +76.67 pp vs `direct1024`, $p = 1.55 \times 10^{-6}$, 5.7× faster)**.
+  - Failure split (4/30, preserved frozen): 2/4 DSL/GBNF naming (`sigma` vs `sumdiv`), 2/4 zero-shot semantic compilation slips (`s5cood-0-05/07`).
+  - HiGHS MILP (`scipy.optimize.milp`) cross-benchmark: **19/19 (100% exact match)** across `s5_test` `vendor_mincost` (9) + `s5c_ood` `job_scheduling` (10) (`PARC = 6.23 ms` vs `HiGHS = 3.40 ms`).
+- **Stage 5D AIME 2025 `BT-CAS` (`evidence/stage5d/bt_cas/`, n=9 untouched AIME 2025)**:
+  - Dev pilot (`dev_hard` AIME n=6): `pot2048` solved `aime25-05` (`279`); `bt_cas_1pass` solved `aime25-16` (`468`).
+  - Held-out `contest` AIME (`n=9`, AIME `[0, 999]` invariant, 4 s timeout, 0 `%1000` hacks): `pot2048` **0/9** (1,029 tok, 22.9 s), `bt_cas_1pass` **0/9** (1,941 tok, 40.3 s), `bt_cas_repair` **0/9** (3,498 tok, 73.7 s, 11 len stops) — **rejected** due to Olympiad derivation truncation and unconstrained Python/SymPy API/timeout failures. Report: `docs/STAGE5_HYBRID_OOD_REPORT.md`.

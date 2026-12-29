@@ -1,0 +1,336 @@
+{
+  "sections": {
+    "all": {
+      "metrics": {
+        "direct2048": {
+          "n": 16,
+          "correct": 8,
+          "accuracy": 0.5,
+          "generated": 989,
+          "http_s": 20.964981124994665,
+          "routes": {
+            "final": 9,
+            "answer_line": 1,
+            "boxed": 5,
+            "invalid": 1
+          }
+        },
+        "parc_only": {
+          "n": 16,
+          "correct": 9,
+          "accuracy": 0.5625,
+          "generated": 85.4375,
+          "http_s": 2.0990433624865545,
+          "routes": {
+            "nt_loop": 9,
+            "linear_rref": 1,
+            "finite_csp": 6
+          }
+        },
+        "hybrid_base": {
+          "n": 16,
+          "correct": 13,
+          "accuracy": 0.8125,
+          "generated": 308.5625,
+          "http_s": 6.636435168747994,
+          "routes": {
+            "escalate_defer": 6,
+            "escalate_nt_loop": 1,
+            "parc_nt_loop": 3,
+            "parc_finite_csp": 6
+          }
+        },
+        "hybrid_guarded": {
+          "n": 16,
+          "correct": 13,
+          "accuracy": 0.8125,
+          "generated": 308.5625,
+          "http_s": 6.636435168747994,
+          "routes": {
+            "escalate_defer": 6,
+            "escalate_nt_loop": 1,
+            "parc_nt_loop": 3,
+            "parc_finite_csp": 6
+          }
+        }
+      },
+      "contrasts": {
+        "hybrid_guarded-hybrid_base": {
+          "n": 16,
+          "delta": 0,
+          "wins": 0,
+          "losses": 0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "mcnemar_exact": 1.0,
+          "output_delta": 0,
+          "http_s_delta": 0.0
+        },
+        "hybrid_guarded-direct2048": {
+          "n": 16,
+          "delta": 0.3125,
+          "wins": 6,
+          "losses": 1,
+          "bootstrap95": [
+            0.0625,
+            0.5625
+          ],
+          "mcnemar_exact": 0.125,
+          "output_delta": -680.4375,
+          "http_s_delta": -14.328545956246671
+        },
+        "hybrid_guarded-parc_only": {
+          "n": 16,
+          "delta": 0.25,
+          "wins": 5,
+          "losses": 1,
+          "bootstrap95": [
+            0.0,
+            0.5
+          ],
+          "mcnemar_exact": 0.21875,
+          "output_delta": 223.125,
+          "http_s_delta": 4.537391806261439
+        },
+        "hybrid_base-direct2048": {
+          "n": 16,
+          "delta": 0.3125,
+          "wins": 6,
+          "losses": 1,
+          "bootstrap95": [
+            0.0625,
+            0.5625
+          ],
+          "mcnemar_exact": 0.125,
+          "output_delta": -680.4375,
+          "http_s_delta": -14.328545956246671
+        }
+      }
+    },
+    "freeform_math": {
+      "metrics": {
+        "direct2048": {
+          "n": 8,
+          "correct": 6,
+          "accuracy": 0.75,
+          "generated": 552.25,
+          "http_s": 11.572825287497835,
+          "routes": {
+            "final": 4,
+            "answer_line": 1,
+            "boxed": 3
+          }
+        },
+        "parc_only": {
+          "n": 8,
+          "correct": 1,
+          "accuracy": 0.125,
+          "generated": 111.5,
+          "http_s": 2.7961836374743143,
+          "routes": {
+            "nt_loop": 7,
+            "linear_rref": 1
+          }
+        },
+        "hybrid_base": {
+          "n": 8,
+          "correct": 5,
+          "accuracy": 0.625,
+          "generated": 557.75,
+          "http_s": 11.840494137490168,
+          "routes": {
+            "escalate_defer": 6,
+            "escalate_nt_loop": 1,
+            "parc_nt_loop": 1
+          }
+        },
+        "hybrid_guarded": {
+          "n": 8,
+          "correct": 5,
+          "accuracy": 0.625,
+          "generated": 557.75,
+          "http_s": 11.840494137490168,
+          "routes": {
+            "escalate_defer": 6,
+            "escalate_nt_loop": 1,
+            "parc_nt_loop": 1
+          }
+        }
+      },
+      "contrasts": {
+        "hybrid_guarded-hybrid_base": {
+          "n": 8,
+          "delta": 0,
+          "wins": 0,
+          "losses": 0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "mcnemar_exact": 1.0,
+          "output_delta": 0,
+          "http_s_delta": 0.0
+        },
+        "hybrid_guarded-direct2048": {
+          "n": 8,
+          "delta": -0.125,
+          "wins": 0,
+          "losses": 1,
+          "bootstrap95": [
+            -0.375,
+            0.0
+          ],
+          "mcnemar_exact": 1.0,
+          "output_delta": 5.5,
+          "http_s_delta": 0.267668849992333
+        },
+        "hybrid_guarded-parc_only": {
+          "n": 8,
+          "delta": 0.5,
+          "wins": 5,
+          "losses": 1,
+          "bootstrap95": [
+            0.0,
+            0.875
+          ],
+          "mcnemar_exact": 0.21875,
+          "output_delta": 446.25,
+          "http_s_delta": 9.044310500015854
+        },
+        "hybrid_base-direct2048": {
+          "n": 8,
+          "delta": -0.125,
+          "wins": 0,
+          "losses": 1,
+          "bootstrap95": [
+            -0.375,
+            0.0
+          ],
+          "mcnemar_exact": 1.0,
+          "output_delta": 5.5,
+          "http_s_delta": 0.267668849992333
+        }
+      }
+    },
+    "exact_para": {
+      "metrics": {
+        "direct2048": {
+          "n": 8,
+          "correct": 2,
+          "accuracy": 0.25,
+          "generated": 1425.75,
+          "http_s": 30.357136962491495,
+          "routes": {
+            "invalid": 1,
+            "final": 5,
+            "boxed": 2
+          }
+        },
+        "parc_only": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1,
+          "generated": 59.375,
+          "http_s": 1.4019030874987948,
+          "routes": {
+            "finite_csp": 6,
+            "nt_loop": 2
+          }
+        },
+        "hybrid_base": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1,
+          "generated": 59.375,
+          "http_s": 1.4323762000058196,
+          "routes": {
+            "parc_finite_csp": 6,
+            "parc_nt_loop": 2
+          }
+        },
+        "hybrid_guarded": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1,
+          "generated": 59.375,
+          "http_s": 1.4323762000058196,
+          "routes": {
+            "parc_finite_csp": 6,
+            "parc_nt_loop": 2
+          }
+        }
+      },
+      "contrasts": {
+        "hybrid_guarded-hybrid_base": {
+          "n": 8,
+          "delta": 0,
+          "wins": 0,
+          "losses": 0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "mcnemar_exact": 1.0,
+          "output_delta": 0,
+          "http_s_delta": 0.0
+        },
+        "hybrid_guarded-direct2048": {
+          "n": 8,
+          "delta": 0.75,
+          "wins": 6,
+          "losses": 0,
+          "bootstrap95": [
+            0.375,
+            1.0
+          ],
+          "mcnemar_exact": 0.03125,
+          "output_delta": -1366.375,
+          "http_s_delta": -28.924760762485676
+        },
+        "hybrid_guarded-parc_only": {
+          "n": 8,
+          "delta": 0,
+          "wins": 0,
+          "losses": 0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "mcnemar_exact": 1.0,
+          "output_delta": 0,
+          "http_s_delta": 0.03047311250702478
+        },
+        "hybrid_base-direct2048": {
+          "n": 8,
+          "delta": 0.75,
+          "wins": 6,
+          "losses": 0,
+          "bootstrap95": [
+            0.375,
+            1.0
+          ],
+          "mcnemar_exact": 0.03125,
+          "output_delta": -1366.375,
+          "http_s_delta": -28.924760762485676
+        }
+      }
+    }
+  },
+  "guard_events": [],
+  "hardware": {
+    "calls": 57,
+    "input": 39692,
+    "prefill": 7185,
+    "output": 17808,
+    "rate_median": 46.39188108086058,
+    "http_s": 384.84857109969016,
+    "wall_s": 385.36916789994575,
+    "max_reserved": 2194,
+    "log_sha256": "3caa3f8a064b47724b70264cbcf31fd74cf658e40e253bef64fedae3b5a03c7f",
+    "peak_MiB": 3674,
+    "peak_C": 85,
+    "samples": 763
+  }
+}

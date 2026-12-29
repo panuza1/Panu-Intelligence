@@ -131,3 +131,5 @@ Chronological scientific record of hypotheses, experiments, ablations, negative 
 - Added a finite-domain compiler and separate held-out constrained-search study. The DSL exposes domains, integer constraints and aggregates. Prefix interval pruning preserves exact solutions. Compare with single-pass Qwen at the same 512-token cap.
 
 - Replayed the original resource search after converting it to a resumable state. On 72 additional fresh planning graphs, the fixed and round-robin policies both solved 58/72 and certified 49/72 using exactly 6,761 total visits. Prioritizing small unresolved frontiers solved and certified 61/72 at the same actual node count (exact p=.549 for the accuracy change). The method shifted work toward certification and left some harder items with less compute.
+
+- Reconciled ten native draws at 8,192 context. At 2,048 output tokens, one of six answers was correct and five truncated. Four preselected items got 6,144 tokens, recovering one correct answer with three continued truncations. The larger cap averaged 129 seconds on those four and peak sampled VRAM was 3,533 MiB. The paired difference has exact p=1.0.

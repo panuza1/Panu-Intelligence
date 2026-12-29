@@ -1,6 +1,6 @@
 # Panu Intelligence handoff
 
-**Stage 4 underway from cd33c36.** Real near-7,000-token scheduling inputs fit at 8,192 context with 37/37 CUDA and 3,543 MiB peak. Native-thinking and recursive-decomposition studies use new frozen splits in `data/stage4`. CPU resource-search experiments already show a material effect from learned branch ordering and valid lower bounds. See [protocol](docs/STAGE4_PROTOCOL.md), [graph experiment](docs/STAGE4_SEARCH.md) and [resource search](docs/STAGE4_RESOURCE.md).
+**Stage 4 underway from cd33c36.** Real near-7,000-token scheduling inputs fit at 8,192 context with 37/37 CUDA and 3,543 MiB peak. The completed native audit scored 1/6 at 2,048 output tokens and 1/4 at 6,144, with eight length stops across ten requests. Recursive decomposition and finite-model studies use new frozen splits in `data/stage4`. See [report](docs/STAGE4_REPORT.md), [replay](docs/STAGE4_REPLAY.md), [graph experiment](docs/STAGE4_SEARCH.md) and [resource search](docs/STAGE4_RESOURCE.md).
 
 **Stage 3 complete, 2026-12-29.** The final campaign made 568 local requests and replayed 900 primary decisions. The 8,192-token preflight retained 37/37 CUDA offload at 3,540 MiB with q8_0 and 3,252 MiB with q4_0. Start with the [Stage 3 report](docs/STAGE3_REPORT.md), [replay guide](docs/STAGE3_REPLAY.md), [progress](PROGRESS.md) and [research log](RESEARCH_LOG.md).
 

@@ -1,0 +1,73 @@
+{
+  "hardware": {
+    "native": {
+      "calls": 10,
+      "input": 1109,
+      "prefill": 610,
+      "output": 34183,
+      "rate_median": 50.73682672420784,
+      "http_s": 724.6225964001496,
+      "wall_s": 725.1148382999818,
+      "max_reserved": 6313,
+      "log_sha256": "dc613c72a5d4551179f3a4e4a40e26441f41cf152a21e5128da75a34ebcf0415",
+      "peak_MiB": 3533,
+      "peak_C": 87,
+      "samples": 1426
+    }
+  },
+  "suites": {
+    "native": {
+      "methods": {
+        "native2048": {
+          "n": 6,
+          "correct": 1,
+          "generated": 1780.3333333333333,
+          "input": 103.5,
+          "processed": 101,
+          "http_s": 34.76467956667572,
+          "calls": 1,
+          "invalid": 5,
+          "length_stops": 5,
+          "p95": 40.897429000004195,
+          "routes": {
+            "": 6
+          },
+          "operations": {},
+          "deep_joins": 0
+        },
+        "native6144": {
+          "n": 4,
+          "correct": 1,
+          "generated": 5875.25,
+          "input": 122,
+          "processed": 1,
+          "http_s": 129.00862975002383,
+          "calls": 1,
+          "invalid": 3,
+          "length_stops": 3,
+          "p95": 136.84360430005472,
+          "routes": {
+            "": 4
+          },
+          "operations": {},
+          "deep_joins": 0
+        }
+      },
+      "contrasts": {
+        "native6144-native2048": {
+          "n": 4,
+          "delta": 0.25,
+          "wins": 1,
+          "losses": 0,
+          "bootstrap95": [
+            0.0,
+            0.75
+          ],
+          "mcnemar_exact": 1,
+          "http_s_delta": 88.93432697500975,
+          "output_delta": 3827.25
+        }
+      }
+    }
+  }
+}

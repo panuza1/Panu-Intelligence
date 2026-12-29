@@ -1,5 +1,7 @@
 # Panu Intelligence handoff
 
+**Stage 3 is underway.** Stage 1 and Stage 2 audits replayed successfully. The 4,096-token context fits with 37/37 offload and q8_0 KV at 3,223 MiB in the long-input preflight. Stage 3 uses new code and evidence in `stage3/` and `evidence/stage3/`. See [protocol](docs/STAGE3_PROTOCOL.md) and the latest entries in RESEARCH_LOG.md. The historical plan below contains an arithmetic typo. Excluding 440 of 1,319 GSM8K IDs leaves 879 before text deduplication.
+
 **Stage 1 & Stage 2 Research Complete, Verified & Committed — 2026-12-29.** Across four frozen, independently replay- and hardware-verified local RTX 3050 campaigns (`5,409` physical calls, `445,870` generated tokens, `8,482.9 s`, peak `3,054 MiB` / 4,096 MiB, `37/37` CUDA layers), we developed and validated **Dual-Paradigm Neuro-Symbolic Verification (`DP-NSV`)** and **Zero-Judge Cross-Modal Neuro-Symbolic Verification (`CM-NSV` / `PoT-CM-NSV` with AST-Sandboxed SymPy CAS)**. Start with the [Stage 2 Comprehensive Report](docs/STAGE2_REPORT.md), [Stage 1 Report](docs/SEMANTIC_RESULTS.md), [RTX Report](docs/LOCAL_RESULTS.md), [Research Log](RESEARCH_LOG.md), and [Progress Log](PROGRESS.md).
 
 ## Keep all frozen evidence intact

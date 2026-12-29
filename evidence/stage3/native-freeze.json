@@ -1,0 +1,11 @@
+{
+  "data/stage3/contest.json": "83144493ed4e2ab794bf6f3dbbef10104fcf55530451279092c1a65bf211d239",
+  "data/stage3/key.json": "3759f9e6ee723496b71e38e8a865fd088c7a61891acbb78fb5cf9b84f31f568b",
+  "data/stage3/native.json": "9421d2efac26c7bfcd26049071bf3b76e336829f17d24759816b5931bd971ff6",
+  "data/stage3/public.json": "d4de285b6f06014330ff1ad1071cb7397dfa5f7e3e7b76236968d7d7a46c5f32",
+  "stage3/native.py": "bb5c8e064113336cf199dc16848e47d8b915f7fdb1786714cd4d1cdab7b4fd34",
+  "stage3/gpu.py": "3f8411e5bd3d13a0df5edb698666b92d365e19282d18e4f00facaf65f99f1cf3",
+  "stage3/client.py": "03254b366f73de422956dbb75c86f1940d606b2b53956810476835ef7905ec4a",
+  "stage3/data.py": "5b3c1a02e1d8e2605288e85bf8c8fd42570d1e5b79554cccd7067b19c8cdbfa2",
+  "docs/STAGE3_PROTOCOL.md": "147aad2831366e48e4f0fa99f77f75ab019ae8e04885d36cbaadffe463559f0a"
+}

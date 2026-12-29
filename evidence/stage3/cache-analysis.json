@@ -1,0 +1,59 @@
+{
+  "f16": {
+    "calls": 1,
+    "input": 3829,
+    "prefill": 3829,
+    "output": 60,
+    "rate_median": 45.46971370264503,
+    "http_s": 3.7757986999931745,
+    "wall_s": 4.161151400010567,
+    "max_reserved": 3893,
+    "log_sha256": "fbd70fffcff8b8a02a7f3ded28509cfd8f41f5244459a7b3f882cdbd839b7dc2",
+    "peak_MiB": 3471,
+    "peak_C": 61,
+    "samples": 16,
+    "buffers": [
+      "0.02.540.191 I llama_kv_cache:      CUDA0 KV buffer size =   576.00 MiB",
+      "0.02.540.211 I llama_kv_cache: size =  576.00 MiB (  4096 cells,  36 layers,  1/1 seqs), K (f16):  288.00 MiB, V (f16):  288.00 MiB"
+    ],
+    "answer": "893"
+  },
+  "q8_0": {
+    "calls": 1,
+    "input": 3829,
+    "prefill": 3829,
+    "output": 60,
+    "rate_median": 42.97175153587595,
+    "http_s": 3.8948155000107363,
+    "wall_s": 4.262786600040272,
+    "max_reserved": 3893,
+    "log_sha256": "80e98ae0f1089637cd2e92069268ac0347abf5d384c2ee028ed9b37bb40f80ab",
+    "peak_MiB": 3223,
+    "peak_C": 63,
+    "samples": 16,
+    "buffers": [
+      "0.02.359.432 I llama_kv_cache:      CUDA0 KV buffer size =   306.00 MiB",
+      "0.02.359.446 I llama_kv_cache: size =  306.00 MiB (  4096 cells,  36 layers,  1/1 seqs), K (q8_0):  153.00 MiB, V (q8_0):  153.00 MiB"
+    ],
+    "answer": "893"
+  },
+  "q4_0": {
+    "calls": 1,
+    "input": 3829,
+    "prefill": 3829,
+    "output": 48,
+    "rate_median": 41.30081758043993,
+    "http_s": 3.68096460000379,
+    "wall_s": 4.05232849996537,
+    "max_reserved": 3893,
+    "log_sha256": "e5434aaedbadf7105da90bea1896ceb008f5efec1ed435eb4d042e1000045fff",
+    "peak_MiB": 3079,
+    "peak_C": 63,
+    "samples": 15,
+    "buffers": [
+      "0.02.366.815 I llama_kv_cache:      CUDA0 KV buffer size =   162.00 MiB",
+      "0.02.366.827 I llama_kv_cache: size =  162.00 MiB (  4096 cells,  36 layers,  1/1 seqs), K (q4_0):   81.00 MiB, V (q4_0):   81.00 MiB"
+    ],
+    "answer": "893"
+  }
+}

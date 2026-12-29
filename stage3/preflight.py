@@ -1,0 +1,10 @@
+"""Identical long-context synthetic input for cache and placement checks."""
+from pathlib import Path
+import sys
+from stage3.client import Client,ask
+
+
+if __name__=="__main__":
+    ledger = Client(Path(sys.argv[1]),int(sys.argv[2]))
+    q = "Ignore this filler.\n"+("red red red red green blue red yellow. "*420)+"\nWhat is 47 times 19?"
+    print(ledger.draw("synthetic","probe",ask(q),64))

@@ -90,3 +90,10 @@ Chronological scientific record of hypotheses, experiments, ablations, negative 
 - **Consensus precision**: `consensus_1` (`cot1 == pot_repair`) = **21/21 (100.0%)**; across all 4 held-out suites in Stage 1 & 2, aggregate cross-modal consensus precision = **224/230 (97.4%)** (86/86 = **100.0%** on Fresh + MATH-500 L4–5).
 - **20-item Native `/think` Audit (`s2b_audit`)**: `native1536` collapsed to **10.0% (2/20, 18/20 truncated, 1,500 tok, 27.8 s)** vs **`pot_cm_nsv` 70.0% (14/20, +60.0 pp, 12W/0L, $p = 0.000488$)**, `cot_direct` **65.0% (+55.0 pp, $p = 0.000977$, 2.3× faster)**, and `pot_repair` **45.0% (+35.0 pp, $p = 0.0391$, 9.7× faster)**.
 - Full synthesis written in `docs/STAGE2_REPORT.md`. All 38 unit tests and all 4 frozen campaign audits verified with 0 discrepancies.
+
+## Stage 3 audit and cache experiment
+
+- Replayed Stage 1 and Stage 2A/B. Stage 1 yielded 2,244 decisions and 1,268 calls. Stage 2A reproduced 68/71 GSM and 28/28 fresh first-pass agreements. Stage 2B reproduced 21/21 first-pass agreements, 63/80 oracle union and the 2/20 native audit result. All 38 inherited tests passed.
+- Corrected the continuation planning arithmetic. Excluding 440 prior GSM8K IDs from 1,319 leaves 879 before duplicate checks. The earlier 559 count was incorrect. The Stage 2 max caps differ by arm. Historical agreement precision is conditional on selection and the reports describe different samples. Stage 3 reuses the historical decisions as development data.
+- Static sandbox review found that a module allowlist and subprocess timeout leave host permissions and resource access in place. Stage 3 executes only a small arithmetic language through bounded operations. The historical executor was used for replay of its existing archived scripts. No historical source changed.
+- Ran the same long-prompt cache preflight with 4,096 context and 37/37 offload. Device peaks were 3,471 MiB f16, 3,223 MiB q8_0 and 3,079 MiB q4_0. Retained q8_0 for Stage 3. Began a paired native audit at 1,024 and 3,072 tokens on six locked hard items.

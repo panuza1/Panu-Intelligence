@@ -58,3 +58,5 @@ python -m stage3.gpu --thinking evidence/stage3/reserve-gpu stage3.reserve
 Remove-Item Env:LLAMA_ARG_THINK_BUDGET
 python -m stage3.reserve replay
 ```
+
+To verify external responses, use `python -m stage3.frontier`. It downloads the observed MathArena traces for the selected item IDs when missing, checks the last boxed answer in each official final reply and compares against the pinned labels. The compact output stores hashes and extracted answers. The live service can change its trace format or availability.

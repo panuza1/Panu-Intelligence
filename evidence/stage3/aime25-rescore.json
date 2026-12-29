@@ -1,0 +1,384 @@
+{
+  "model": "GPT-5.2 (high)",
+  "source": "https://matharena.ai/trace",
+  "verified_utc": "2026-12-29T08:13:05.558369+00:00",
+  "n_problems": 12,
+  "n_draws": 48,
+  "numeric_answers": 48,
+  "correct": 48,
+  "matches_publisher": 48,
+  "records": [
+    {
+      "uid": "aime25-21",
+      "source": "https://matharena.ai/trace?comp=aime--aime_2025&model=GPT-5.2+%28high%29&problem_index=20&run=1&problem_name=21&model_name=GPT-5.2+%28high%29",
+      "html_sha256": "64458d9c34cf067799aef13639cc2f8b9861789b98fa920ab3cf15d0862e6957",
+      "runs": [
+        {
+          "answer": "293",
+          "publisher_answer": "293",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "293",
+          "publisher_answer": "293",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "293",
+          "publisher_answer": "293",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "293",
+          "publisher_answer": "293",
+          "correct": true,
+          "parsed": true
+        }
+      ]
+    },
+    {
+      "uid": "aime25-05",
+      "source": "https://matharena.ai/trace?comp=aime--aime_2025&model=GPT-5.2+%28high%29&problem_index=4&run=1&problem_name=5&model_name=GPT-5.2+%28high%29",
+      "html_sha256": "0a22eab7a125ccce63f637e8de52805c5df1ae9d40eac801daaca92a54e60c48",
+      "runs": [
+        {
+          "answer": "279",
+          "publisher_answer": "279",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "279",
+          "publisher_answer": "279",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "279",
+          "publisher_answer": "279",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "279",
+          "publisher_answer": "279",
+          "correct": true,
+          "parsed": true
+        }
+      ]
+    },
+    {
+      "uid": "aime25-04",
+      "source": "https://matharena.ai/trace?comp=aime--aime_2025&model=GPT-5.2+%28high%29&problem_index=3&run=1&problem_name=4&model_name=GPT-5.2+%28high%29",
+      "html_sha256": "25bddeb4dfb429b16fda0bf9bd3986c1e2b091be749105f2b594a213a7966f1e",
+      "runs": [
+        {
+          "answer": "117",
+          "publisher_answer": "117",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "117",
+          "publisher_answer": "117",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "117",
+          "publisher_answer": "117",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "117",
+          "publisher_answer": "117",
+          "correct": true,
+          "parsed": true
+        }
+      ]
+    },
+    {
+      "uid": "aime25-01",
+      "source": "https://matharena.ai/trace?comp=aime--aime_2025&model=GPT-5.2+%28high%29&problem_index=0&run=1&problem_name=1&model_name=GPT-5.2+%28high%29",
+      "html_sha256": "685371952cd04e53494a5895f8fa1fae274236547e473500849a9b4a8f8a211b",
+      "runs": [
+        {
+          "answer": "70",
+          "publisher_answer": "70",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "70",
+          "publisher_answer": "70",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "70",
+          "publisher_answer": "70",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "70",
+          "publisher_answer": "70",
+          "correct": true,
+          "parsed": true
+        }
+      ]
+    },
+    {
+      "uid": "aime25-16",
+      "source": "https://matharena.ai/trace?comp=aime--aime_2025&model=GPT-5.2+%28high%29&problem_index=15&run=1&problem_name=16&model_name=GPT-5.2+%28high%29",
+      "html_sha256": "a64cfd37a3c51db88e4c2d8d7f08cfd55e45590a5f1c63c8a5363e53cf09ab9d",
+      "runs": [
+        {
+          "answer": "468",
+          "publisher_answer": "468",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "468",
+          "publisher_answer": "468",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "468",
+          "publisher_answer": "468",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "468",
+          "publisher_answer": "468",
+          "correct": true,
+          "parsed": true
+        }
+      ]
+    },
+    {
+      "uid": "aime25-08",
+      "source": "https://matharena.ai/trace?comp=aime--aime_2025&model=GPT-5.2+%28high%29&problem_index=7&run=1&problem_name=8&model_name=GPT-5.2+%28high%29",
+      "html_sha256": "e487c532cef901fc9ddbbc1c6165aa7eaedd588d1c96bbcea82f76c7693e6c5f",
+      "runs": [
+        {
+          "answer": "77",
+          "publisher_answer": "77",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "77",
+          "publisher_answer": "77",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "77",
+          "publisher_answer": "77",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "77",
+          "publisher_answer": "77",
+          "correct": true,
+          "parsed": true
+        }
+      ]
+    },
+    {
+      "uid": "aime25-24",
+      "source": "https://matharena.ai/trace?comp=aime--aime_2025&model=GPT-5.2+%28high%29&problem_index=23&run=1&problem_name=24&model_name=GPT-5.2+%28high%29",
+      "html_sha256": "04a0269fc470975b8cb91abcf37fd816bbd21fa664a0e19f03ce49ef272e0d10",
+      "runs": [
+        {
+          "answer": "149",
+          "publisher_answer": "149",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "149",
+          "publisher_answer": "149",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "149",
+          "publisher_answer": "149",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "149",
+          "publisher_answer": "149",
+          "correct": true,
+          "parsed": true
+        }
+      ]
+    },
+    {
+      "uid": "aime25-06",
+      "source": "https://matharena.ai/trace?comp=aime--aime_2025&model=GPT-5.2+%28high%29&problem_index=5&run=1&problem_name=6&model_name=GPT-5.2+%28high%29",
+      "html_sha256": "2383355477622ac9efbf75e751c1ba2a6216ee4281d815ac99f9757fa6a6a7ac",
+      "runs": [
+        {
+          "answer": "504",
+          "publisher_answer": "504",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "504",
+          "publisher_answer": "504",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "504",
+          "publisher_answer": "504",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "504",
+          "publisher_answer": "504",
+          "correct": true,
+          "parsed": true
+        }
+      ]
+    },
+    {
+      "uid": "aime25-10",
+      "source": "https://matharena.ai/trace?comp=aime--aime_2025&model=GPT-5.2+%28high%29&problem_index=9&run=1&problem_name=10&model_name=GPT-5.2+%28high%29",
+      "html_sha256": "d1cf40132cda6cd7d9b5f99c071af2f0c3017e47e25c3cbea8fb41a584ceb1fa",
+      "runs": [
+        {
+          "answer": "81",
+          "publisher_answer": "81",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "81",
+          "publisher_answer": "81",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "81",
+          "publisher_answer": "81",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "81",
+          "publisher_answer": "81",
+          "correct": true,
+          "parsed": true
+        }
+      ]
+    },
+    {
+      "uid": "aime25-29",
+      "source": "https://matharena.ai/trace?comp=aime--aime_2025&model=GPT-5.2+%28high%29&problem_index=28&run=1&problem_name=29&model_name=GPT-5.2+%28high%29",
+      "html_sha256": "21fa575a9daacf536e9dae91443ba989c4b6b22f1851d3d5aeb249109898e446",
+      "runs": [
+        {
+          "answer": "104",
+          "publisher_answer": "104",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "104",
+          "publisher_answer": "104",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "104",
+          "publisher_answer": "104",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "104",
+          "publisher_answer": "104",
+          "correct": true,
+          "parsed": true
+        }
+      ]
+    },
+    {
+      "uid": "aime25-03",
+      "source": "https://matharena.ai/trace?comp=aime--aime_2025&model=GPT-5.2+%28high%29&problem_index=2&run=1&problem_name=3&model_name=GPT-5.2+%28high%29",
+      "html_sha256": "13e78affb997b1d06dbf261e9a595d7a471f555f6a74ab9b5af10a0f8b8a79af",
+      "runs": [
+        {
+          "answer": "16",
+          "publisher_answer": "16",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "16",
+          "publisher_answer": "16",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "16",
+          "publisher_answer": "16",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "16",
+          "publisher_answer": "16",
+          "correct": true,
+          "parsed": true
+        }
+      ]
+    },
+    {
+      "uid": "aime25-19",
+      "source": "https://matharena.ai/trace?comp=aime--aime_2025&model=GPT-5.2+%28high%29&problem_index=18&run=1&problem_name=19&model_name=GPT-5.2+%28high%29",
+      "html_sha256": "1806c0210cedfc1c2e009be451b8b0369838064fe51d00d565364e36fe895bb3",
+      "runs": [
+        {
+          "answer": "106",
+          "publisher_answer": "106",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "106",
+          "publisher_answer": "106",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "106",
+          "publisher_answer": "106",
+          "correct": true,
+          "parsed": true
+        },
+        {
+          "answer": "106",
+          "publisher_answer": "106",
+          "correct": true,
+          "parsed": true
+        }
+      ]
+    }
+  ]
+}

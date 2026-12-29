@@ -87,3 +87,5 @@
 - Before contest inference, fixed a roots parser edge case for a decimal numerator followed by division. A closed test now checks `roots(1.25/2,0,-5/8)`. Kept the initial source digest in contest-freeze-before-validation.json and recalculated the contest freeze. The original five pilot results and command fingerprints are unchanged.
 
 - Thinking-reserve comparison completed at a matched 1,024-token maximum. With forced end after 768 internal tokens, two of six answers parsed, four truncated, one was correct, and mean latency was 18.8 seconds. Unrestricted native at the same cap returned zero valid finals. Exact paired p = 1.0. The server log confirms the reasoning budget activation and forced end. The 32-item contest test is now running.
+
+- Retrieved all four published MathArena GPT-5.2 (high) traces for each of the twelve selected AIME 2025 problems. Independently extracted the last boxed numeric answer and matched all 48 labels and all 48 publisher parses. Preserved URLs and raw-file hashes without republishing solution text. Published frontier effort and local token caps differ.

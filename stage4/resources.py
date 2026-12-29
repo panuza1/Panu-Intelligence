@@ -94,44 +94,64 @@ def witness(job,path):
     return fees+job.exit_fees[path[-1]]
 
 
-def search(job,visit_cap,price=0,bound=True,dominance=True,dual=False):
-    """Depth-first branch and bound with bounded work and a verifiable incumbent."""
-    lower=potential(job)
-    weighted=potential(job,price)
-    minimum=resource_minima(job)
-    relaxations=[(penalty,potential(job,penalty)) for penalty in (1,2,4,8)] if dual else []
-    stack=[(0,0,0,0,(0,))]
-    skyline={}
-    best=INF
-    best_path=()
-    visited=pruned=0
-    while stack and visited<visit_cap:
-        depth,origin,cost,used,path=stack.pop()
-        visited+=1
-        if used>job.capacity or (bound and (used+minimum[depth][origin]>job.capacity
-                                            or cost+lower[depth][origin]>=best)):
-            pruned+=1
-            continue
-        if any(cost+p[depth][origin]-weight*(job.capacity-used)>=best for weight,p in relaxations):
-            pruned+=1
-            continue
-        if dominance:
-            past=skyline.setdefault((depth,origin),[])
-            if any(resources<=used and expense<=cost for resources,expense in past):
-                pruned+=1
+class Search:
+    """Resumable depth-first branch and bound with a checkable incumbent."""
+    def __init__(self,job,price=0,bound=True,dominance=True,dual=False):
+        self.job=job
+        self.price=price
+        self.bound=bound
+        self.dominance=dominance
+        self.lower=potential(job)
+        self.weighted=potential(job,price)
+        self.minimum=resource_minima(job)
+        self.relaxations=[(p,potential(job,p)) for p in (1,2,4,8)] if dual else []
+        self.stack=[(0,0,0,0,(0,))]
+        self.skyline={}
+        self.best=INF
+        self.path=()
+        self.visited=0
+        self.pruned=0
+
+    def lower_bound(self,depth,origin,cost,used):
+        return max([cost+self.lower[depth][origin]]+[
+            cost+p[depth][origin]-weight*(self.job.capacity-used)
+            for weight,p in self.relaxations])
+
+    def step(self,delta):
+        stop=self.visited+delta
+        while self.stack and self.visited<stop:
+            depth,origin,cost,used,path=self.stack.pop()
+            self.visited+=1
+            if (used>self.job.capacity or self.bound and (
+                used+self.minimum[depth][origin]>self.job.capacity or self.lower_bound(depth,origin,cost,used)>=self.best
+            )):
+                self.pruned+=1
                 continue
-            past[:]=[(resources,expense) for resources,expense in past
-                     if resources<used or expense<cost]
-            past.append((used,cost))
-        if depth==len(job.layers):
-            value=cost+job.exit_fees[origin]
-            if value<best:
-                best,best_path=value,path
-        else:
-            edges=sorted(job.layers[depth][origin],
-                         key=lambda e:(e[1]+price*e[2]+weighted[depth+1][e[0]],e[0]),reverse=True)
-            stack.extend((depth+1,to,cost+fee,used+r,path+(to,)) for to,fee,r in edges)
-    if best_path and witness(job,best_path)!=best:
-        raise ValueError("Search emitted an invalid witness")
-    return dict(cost=best if best<INF else None,path=list(best_path),visited=visited,pruned=pruned,
-                exhaustive=not stack)
+            if self.dominance:
+                past=self.skyline.setdefault((depth,origin),[])
+                if any(resources<=used and expense<=cost for resources,expense in past):
+                    self.pruned+=1
+                    continue
+                past[:]=[(resources,expense) for resources,expense in past
+                         if resources<used or expense<cost]
+                past.append((used,cost))
+            if depth==len(self.job.layers):
+                value=cost+self.job.exit_fees[origin]
+                if value<self.best:
+                    self.best,self.path=value,path
+            else:
+                edges=sorted(self.job.layers[depth][origin],
+                             key=lambda e:(e[1]+self.price*e[2]+self.weighted[depth+1][e[0]],e[0]),reverse=True)
+                self.stack.extend((depth+1,to,cost+fee,used+r,path+(to,)) for to,fee,r in edges)
+
+    def result(self):
+        if self.path and witness(self.job,self.path)!=self.best:
+            raise ValueError("Search emitted an invalid witness")
+        return dict(cost=self.best if self.best<INF else None,path=list(self.path),
+                    visited=self.visited,pruned=self.pruned,exhaustive=not self.stack)
+
+
+def search(job,visit_cap,price=0,bound=True,dominance=True,dual=False):
+    worker=Search(job,price,bound,dominance,dual)
+    worker.step(visit_cap)
+    return worker.result()

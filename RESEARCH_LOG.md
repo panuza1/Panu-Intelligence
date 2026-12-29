@@ -129,3 +129,5 @@ Chronological scientific record of hypotheses, experiments, ablations, negative 
 
 - Re-scored all four MathArena GPT-5.2 trials on each current AIME item, 32/32 correct across eight questions. Frozen model comparisons exclude all frontier trace material from prompts.
 - Added a finite-domain compiler and separate held-out constrained-search study. The DSL exposes domains, integer constraints and aggregates. Prefix interval pruning preserves exact solutions. Compare with single-pass Qwen at the same 512-token cap.
+
+- Replayed the original resource search after converting it to a resumable state. On 72 additional fresh planning graphs, the fixed and round-robin policies both solved 58/72 and certified 49/72 using exactly 6,761 total visits. Prioritizing small unresolved frontiers solved and certified 61/72 at the same actual node count (exact p=.549 for the accuracy change). The method shifted work toward certification and left some harder items with less compute.

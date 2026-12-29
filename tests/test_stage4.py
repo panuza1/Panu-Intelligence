@@ -4,6 +4,7 @@ import unittest
 from stage4.graph import Graph,Plan,joined,output,parse_plan
 from stage4.resources import dense,generated,search,witness
 from stage4.finite import solve
+from stage4.refined import normalize_plan
 
 
 class Scripted:
@@ -26,6 +27,12 @@ class Decomposition(unittest.TestCase):
         self.assertFalse(joined(p,"8","0"))
         self.assertFalse(parse_plan("A: What is the numerator?\nB: What is the denominator?\nJOIN: a/a"))
         self.assertFalse(parse_plan("A: What is the numerator?\nB: What is the other number?\nJOIN: a+b; x=10"))
+
+    def test_refined_plan_normalizes_only_display_math(self):
+        text=r"JOIN: $\frac{a}{b}$"
+        p=parse_plan(normalize_plan("A: What is the numerator?\nB [a]: What is the divisor?\n"+text))
+        self.assertTrue(p.dependent)
+        self.assertEqual(joined(p,"9","6"),"3/2")
 
     def test_safe_calc_and_exact_result(self):
         self.assertEqual(output("CALC: 9*8/3"),("24","arithmetic"))

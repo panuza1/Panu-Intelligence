@@ -1,0 +1,15 @@
+{
+  "selected": "generic",
+  "development": {
+    "generic": {
+      "correct": 1,
+      "joins": 2,
+      "output": 2827
+    },
+    "invariants": {
+      "correct": 1,
+      "joins": 2,
+      "output": 2833
+    }
+  }
+}

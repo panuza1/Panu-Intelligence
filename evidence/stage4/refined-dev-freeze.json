@@ -1,0 +1,19 @@
+{
+  "utc": "2026-12-29T09:01:56.423647+00:00",
+  "hashes": {
+    "docs/STAGE4_REFINEMENT.md": "ffe40625823afe8e0783ba76280eee2fb76b172c412498edbe22a47396265ed2",
+    "stage4/graph.py": "a74ccfa9ac1856ddce1d133bde2f1f8ec0a2eec607ca08d9bf72533da8ee8908",
+    "stage4/refined.py": "19b678b0b84e17a7791205bfe62b2b643a7d13634971a5bd5a92af0c315875c7",
+    "stage4/experiment.py": "c5359cfd2e1b680a9b7a24dc6447cc92fd74480e4b5aeefcc319f8867e342f22",
+    "stage4/baseline.py": "92e906c58c5fd56692e9a62d0e8894f85d13f03f2e1b3c51bfa8eae10ce272d0",
+    "stage4/data.py": "fc0f26483331efa7a10d2d7ba2e62bc8e29ffc431a46be2c19cf671331c5636d",
+    "stage3/client.py": "03254b366f73de422956dbb75c86f1940d606b2b53956810476835ef7905ec4a",
+    "semantics/solver.py": "6e2f4e2069fb95a2c5fbcce453917c2cab75f057d56bcbf84b2417401ccd9847",
+    "docs/STAGE4_SEARCH.md": "5ebf2b1ed7caf55fcf93b232eca6acc437e4c6bc6d05caa70726e1d8e4ea2f96",
+    "evidence/stage4/dev-freeze.json": "06f5ce7a0a08fd2daf69a2d4b319c6b7d315e868e6496198c85a6f473b30a0bd",
+    "evidence/stage4/dev.jsonl": "3f332eb67b8660ef2643392c7a98b56222bb1c87066e0b21e5d90183b11de1e9",
+    "data/stage4/public.json": "94a4f9ef1fa4ae095855a98752ff2f0e8befc3f8f9f08a71561a7bf2a7e07337",
+    "data/stage4/key.json": "fdf5bc3ae70b4d727c1dcb1ab384512064aed780cb869d35c9ab382395d3b329",
+    "data/stage4/splits.json": "e600cbaa1f9628d6ae62e41ed837745f91742f029a8150ad16b6267e6f491e71"
+  }
+}

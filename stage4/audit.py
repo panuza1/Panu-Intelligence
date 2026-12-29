@@ -16,6 +16,7 @@ from stage3.archive import compress
 from stage4.baseline import native_run
 from stage4.data import DATA,ROOT
 from stage4.experiment import run,select
+from stage4 import refined
 
 
 def hardware(folder,ledger,native=False):
@@ -91,11 +92,19 @@ def reconstruct(phases):
             native=native_run(offline=True)
             rows=[scored(uid,keys[uid],m,dict(answer=rs[0]["answer"],draws=rs))
                   for uid,arms in native.items() for m,rs in arms.items()]
+        elif phase in ("refined-dev","test"):
+            hw[phase]=hardware(ROOT/f"{phase}-gpu",ROOT/f"{phase}.jsonl")
+            model=refined.run("dev" if phase=="refined-dev" else "test",offline=True)
+            rows=[scored(uid,keys[uid],m,r) for uid,arms in model.items() for m,r in arms.items()]
         else:
             hw[phase]=hardware(ROOT/f"{phase}-gpu",ROOT/f"{phase}.jsonl")
             model=run(phase,offline=True)
             rows=[scored(uid,keys[uid],m,r) for uid,arms in model.items() for m,r in arms.items()]
         row_groups[phase]=rows
+        for r in rows:
+            cap=6144 if r["method"]=="native6144" else 512 if phase=="stress" else 2048
+            if r["generated"]>cap:
+                raise ValueError(f"Exceeded the method's total cap: {r['uid']}")
     rows=[r for rs in row_groups.values() for r in rs]
     primary=row_groups.get("test",[])
     result=dict(hardware=hw,suites={s:summarize(rs) for s,rs in row_groups.items()})
@@ -104,17 +113,18 @@ def reconstruct(phases):
                               for g in sorted({r["group"] for r in primary})}
         audit=sorted(set(splits["audit"]))
         result["paired_audit"]=summarize([r for r in rows if r["uid"] in audit])
-        result["strategy"]=select(offline=True)
+        result["first_strategy"]=select(offline=True)
+        result["strategy"]=refined.select()
     return result,rows
 
 
 if __name__=="__main__":
     p=argparse.ArgumentParser()
-    p.add_argument("--phase",nargs="+",default=["stress","native","dev","test"])
+    p.add_argument("--phase",nargs="+",default=["stress","native","dev","refined-dev","test"])
     p.add_argument("--archive",action="store_true")
     args=p.parse_args()
     data,rows=reconstruct(args.phase)
-    name="analysis" if len(args.phase)==4 else "-".join(args.phase)+"-analysis"
+    name="analysis" if args.phase==["stress","native","dev","refined-dev","test"] else "-".join(args.phase)+"-analysis"
     path=ROOT/f"{name}.json"
     row_path=ROOT/f"{name}-rows.jsonl"
     if path.exists():

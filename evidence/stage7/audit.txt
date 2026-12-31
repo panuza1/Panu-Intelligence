@@ -1,0 +1,31 @@
+{'dev': 4, 'test': 20, 'audit': 6, 'stress': 2}
+Reconstructed 12 unique pinned data files
+=== 1. FREEZE HASHES & PRE-RUN TIMESTAMPS ===
+  4B-2 finite   : checked=6/6 (missing_local_data=0) mismatches=0 freeze_before_run=True
+  4B-1 contest  : checked=7/7 (missing_local_data=0) mismatches=0 freeze_before_run=True
+  5A parc       : checked=6/6 (missing_local_data=0) mismatches=0 freeze_before_run=True
+  5B hybrid     : checked=7/7 (missing_local_data=0) mismatches=0 freeze_before_run=True
+  5B fresh      : checked=6/6 (missing_local_data=0) mismatches=0 freeze_before_run=True
+  5C ood        : checked=6/6 (missing_local_data=0) mismatches=0 freeze_before_run=True
+  5D bt_cas     : checked=4/4 (missing_local_data=0) mismatches=0 freeze_before_run=True
+
+=== 2. RAW SERVER.LOG.GZ & GPU.CSV HARDWARE PARITY (13 SESSIONS) ===
+  4B-2 nt   : ok=True calls= 56 tok= 36213 peak=3461MiB
+  4B-2 th   : ok=True calls= 24 tok= 46963 peak=3451MiB
+  4B-1 nt   : ok=True calls= 99 tok= 61937 peak=3588MiB
+  4B-1 unr  : ok=True calls= 29 tok= 55836 peak=3555MiB
+  4B-1 c1536: ok=True calls=116 tok=211671 peak=3919MiB
+  5A nt     : ok=True calls=398 tok= 79550 peak=3517MiB
+  5A th     : ok=True calls= 60 tok=118261 peak=3605MiB
+  5B nt     : ok=True calls=115 tok= 39309 peak=3790MiB
+  5B th     : ok=True calls= 32 tok= 59044 peak=3850MiB
+  5B fresh  : ok=True calls= 57 tok= 17808 peak=3674MiB
+  5C ood    : ok=True calls=142 tok= 39652 peak=3753MiB
+  5D pot    : ok=True calls=  9 tok=  9265 peak=3665MiB
+  5D btcas  : ok=True calls= 16 tok= 31480 peak=3675MiB
+  TOTAL: 1153 calls, 806989 output tokens, failures=0
+
+=== 4. INDEPENDENT HiGHS MILP CROSS-CHECK (20 LINEAR MILPS) ===
+  PARC B&B == SciPy HiGHS MILP: 20/20 exact matches
+Strict PASS: 42 hash entries, 1090 rescored decisions
+{"items": ["aime25-02", "aime25-07", "aime25-12", "aime25-15", "aime25-18", "aime25-20", "aime25-25", "aime25-27", "aime25-30"], "local_correct": {"bt_cas_1pass": 0, "bt_cas_repair": 0, "ckpt_only_2048": 0, "direct2048": 0, "mem_only_2048": 0, "mem_reserve2048": 0, "native2048": 0, "pot2048": 0, "reserve2048": 0, "sc3_2048": 0}, "reference": "GPT-5.2 (high)", "reference_each_draw": [9, 9, 9, 9]}

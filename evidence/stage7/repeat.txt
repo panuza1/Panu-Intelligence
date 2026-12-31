@@ -1,0 +1,105 @@
+=== 1. FREEZE HASHES & PRE-RUN TIMESTAMPS ===
+  4B-2 finite   : checked=6/6 (missing_local_data=0) mismatches=0 freeze_before_run=True
+  4B-1 contest  : checked=7/7 (missing_local_data=0) mismatches=0 freeze_before_run=True
+  5A parc       : checked=6/6 (missing_local_data=0) mismatches=0 freeze_before_run=True
+  5B hybrid     : checked=7/7 (missing_local_data=0) mismatches=0 freeze_before_run=True
+  5B fresh      : checked=6/6 (missing_local_data=0) mismatches=0 freeze_before_run=True
+  5C ood        : checked=6/6 (missing_local_data=0) mismatches=0 freeze_before_run=True
+  5D bt_cas     : checked=4/4 (missing_local_data=0) mismatches=0 freeze_before_run=True
+
+=== 2. RAW SERVER.LOG.GZ & GPU.CSV HARDWARE PARITY (13 SESSIONS) ===
+  4B-2 nt   : ok=True calls= 56 tok= 36213 peak=3461MiB
+  4B-2 th   : ok=True calls= 24 tok= 46963 peak=3451MiB
+  4B-1 nt   : ok=True calls= 99 tok= 61937 peak=3588MiB
+  4B-1 unr  : ok=True calls= 29 tok= 55836 peak=3555MiB
+  4B-1 c1536: ok=True calls=116 tok=211671 peak=3919MiB
+  5A nt     : ok=True calls=398 tok= 79550 peak=3517MiB
+  5A th     : ok=True calls= 60 tok=118261 peak=3605MiB
+  5B nt     : ok=True calls=115 tok= 39309 peak=3790MiB
+  5B th     : ok=True calls= 32 tok= 59044 peak=3850MiB
+  5B fresh  : ok=True calls= 57 tok= 17808 peak=3674MiB
+  5C ood    : ok=True calls=142 tok= 39652 peak=3753MiB
+  5D pot    : ok=True calls=  9 tok=  9265 peak=3665MiB
+  5D btcas  : ok=True calls= 16 tok= 31480 peak=3675MiB
+  TOTAL: 1153 calls, 806989 output tokens, failures=0
+
+=== 4. INDEPENDENT HiGHS MILP CROSS-CHECK (20 LINEAR MILPS) ===
+  PARC B&B == SciPy HiGHS MILP: 20/20 exact matches
+Strict PASS: 42 hash entries, 1090 rescored decisions
+OR-Library 1/76 SENTO1.DAT
+OR-Library 2/76 SENTO2.DAT
+OR-Library 3/76 WEING1.DAT
+OR-Library 4/76 WEING2.DAT
+OR-Library 5/76 WEING3.DAT
+OR-Library 6/76 WEING4.DAT
+OR-Library 7/76 WEING5.DAT
+OR-Library 8/76 WEING6.DAT
+OR-Library 9/76 WEISH01.DAT
+OR-Library 10/76 WEISH02.DAT
+OR-Library 11/76 WEISH03.DAT
+OR-Library 12/76 WEISH04.DAT
+OR-Library 13/76 WEISH05.DAT
+OR-Library 14/76 WEISH06.DAT
+OR-Library 15/76 WEISH07.DAT
+OR-Library 16/76 WEISH08.DAT
+OR-Library 17/76 WEISH09.DAT
+OR-Library 18/76 WEISH10.DAT
+OR-Library 19/76 WEISH11.DAT
+OR-Library 20/76 WEISH12.DAT
+OR-Library 21/76 WEISH13.DAT
+OR-Library 22/76 WEISH14.DAT
+OR-Library 23/76 WEISH15.DAT
+OR-Library 24/76 WEISH16.DAT
+OR-Library 25/76 WEISH17.DAT
+OR-Library 26/76 WEISH18.DAT
+OR-Library 27/76 WEISH19.DAT
+OR-Library 28/76 WEISH20.DAT
+OR-Library 29/76 WEISH21.DAT
+OR-Library 30/76 WEISH22.DAT
+OR-Library 31/76 WEISH23.DAT
+OR-Library 32/76 WEISH24.DAT
+OR-Library 33/76 WEISH25.DAT
+OR-Library 34/76 WEISH26.DAT
+OR-Library 35/76 WEISH27.DAT
+OR-Library 36/76 WEISH28.DAT
+OR-Library 37/76 WEISH29.DAT
+OR-Library 38/76 WEISH30.DAT
+OR-Library 39/76 PB1.DAT
+OR-Library 40/76 PB2.DAT
+OR-Library 41/76 PB4.DAT
+OR-Library 42/76 PB5.DAT
+OR-Library 43/76 PB6.DAT
+OR-Library 44/76 PB7.DAT
+OR-Library 45/76 HP1.DAT
+OR-Library 46/76 HP2.DAT
+OR-Library 47/76 5.100-00
+OR-Library 48/76 5.100-01
+OR-Library 49/76 5.100-02
+OR-Library 50/76 5.100-03
+OR-Library 51/76 5.100-04
+OR-Library 52/76 5.100-05
+OR-Library 53/76 5.100-06
+OR-Library 54/76 5.100-07
+OR-Library 55/76 5.100-08
+OR-Library 56/76 5.100-09
+OR-Library 57/76 5.100-10
+OR-Library 58/76 5.100-11
+OR-Library 59/76 5.100-12
+OR-Library 60/76 5.100-13
+OR-Library 61/76 5.100-14
+OR-Library 62/76 5.100-15
+OR-Library 63/76 5.100-16
+OR-Library 64/76 5.100-17
+OR-Library 65/76 5.100-18
+OR-Library 66/76 5.100-19
+OR-Library 67/76 5.100-20
+OR-Library 68/76 5.100-21
+OR-Library 69/76 5.100-22
+OR-Library 70/76 5.100-23
+OR-Library 71/76 5.100-24
+OR-Library 72/76 5.100-25
+OR-Library 73/76 5.100-26
+OR-Library 74/76 5.100-27
+OR-Library 75/76 5.100-28
+OR-Library 76/76 5.100-29
+runs/stage7/results.json

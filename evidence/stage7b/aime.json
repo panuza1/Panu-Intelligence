@@ -1,0 +1,174 @@
+{
+  "code_commit": "692b64f90a442de0252857d240f03064e91abf77",
+  "design": "post-hoc, timeout fallback on archived pot2048",
+  "model_calls": 0,
+  "original": 0,
+  "after": 1,
+  "rows": {
+    "aime25-15": {
+      "draw": "6158cbafc4669c9e6daf6fec8c57876c7b47bdfef1aaf689457ec43fdbb60b69",
+      "generated": 117,
+      "result": {
+        "ir": {
+          "lo": 1,
+          "stop": 730,
+          "powers": [
+            3,
+            3,
+            3
+          ],
+          "modulus": 2187,
+          "target": 0,
+          "output": 1000
+        },
+        "count": 885735,
+        "answer": 735,
+        "tuples": 387420489,
+        "updates": 873561
+      },
+      "original": "",
+      "timeout": true,
+      "answer": "735",
+      "gold": "735",
+      "correct": true
+    },
+    "aime25-02": {
+      "draw": "e7f09f05a9f456580dd1c865eeeef096d02b82a9ba326faa404a584b832dba91",
+      "generated": 2048,
+      "result": null,
+      "original": "",
+      "timeout": false,
+      "answer": "",
+      "gold": "588",
+      "correct": false
+    },
+    "aime25-20": {
+      "draw": "6e3e6e113e386ce3ad60475823b1ba695fee098b52c435837ce04e1a2a2b6ede",
+      "generated": 851,
+      "result": null,
+      "original": "312",
+      "timeout": false,
+      "answer": "312",
+      "gold": "336",
+      "correct": false
+    },
+    "aime25-30": {
+      "draw": "9f25f326de9719eb551742a98662d46e8bdc266f073d670030e19d8fb4cbaa13",
+      "generated": 2048,
+      "result": null,
+      "original": "",
+      "timeout": false,
+      "answer": "",
+      "gold": "240",
+      "correct": false
+    },
+    "aime25-07": {
+      "draw": "55a3b762475e88aebb922dde60e4ec4ab4a410d2c6b454773b23f350b35652be",
+      "generated": 329,
+      "result": null,
+      "original": "",
+      "timeout": true,
+      "answer": "",
+      "gold": "821",
+      "correct": false
+    },
+    "aime25-27": {
+      "draw": "9d4c2a9778551964cfbb89287db9f84cb29d29d1d7205cdb641a6839320db9a0",
+      "generated": 1027,
+      "result": null,
+      "original": "",
+      "timeout": false,
+      "answer": "",
+      "gold": "19",
+      "correct": false
+    },
+    "aime25-18": {
+      "draw": "b0d7f0478af4a3c0a3df409a6a797cf191162484af3a8a53b73bab9b3e7497be",
+      "generated": 2048,
+      "result": null,
+      "original": "",
+      "timeout": false,
+      "answer": "",
+      "gold": "82",
+      "correct": false
+    },
+    "aime25-12": {
+      "draw": "0a6ac4a458608d8c6770a627c5e8b092dc3cb78b80eb9ff235d9dd4327482b0d",
+      "generated": 656,
+      "result": null,
+      "original": "",
+      "timeout": false,
+      "answer": "",
+      "gold": "510",
+      "correct": false
+    },
+    "aime25-25": {
+      "draw": "14e899bf70caf7e71b6570581c93eb74cec60102297141dece5014740582efbd",
+      "generated": 141,
+      "result": null,
+      "original": "",
+      "timeout": false,
+      "answer": "",
+      "gold": "907",
+      "correct": false
+    }
+  },
+  "matched_reference": {
+    "items": [
+      "aime25-02",
+      "aime25-07",
+      "aime25-12",
+      "aime25-15",
+      "aime25-18",
+      "aime25-20",
+      "aime25-25",
+      "aime25-27",
+      "aime25-30"
+    ],
+    "reference": "GPT-5.2 (high)",
+    "reference_each_draw": [
+      9,
+      9,
+      9,
+      9
+    ],
+    "local_correct": {
+      "direct2048": 0,
+      "sc3_2048": 0,
+      "native2048": 0,
+      "reserve2048": 0,
+      "mem_only_2048": 0,
+      "ckpt_only_2048": 0,
+      "mem_reserve2048": 0,
+      "pot2048": 0,
+      "bt_cas_1pass": 0,
+      "bt_cas_repair": 0
+    }
+  },
+  "legacy": {
+    "decisions": 27,
+    "requests": 25,
+    "path_differences": [
+      [
+        "aime25-12",
+        "parc_pot2048"
+      ],
+      [
+        "aime25-25",
+        "parc_pot2048"
+      ],
+      [
+        "aime25-30",
+        "parc_btcas_1"
+      ],
+      [
+        "aime25-30",
+        "parc_btcas_2"
+      ],
+      [
+        "aime25-25",
+        "parc_btcas_1"
+      ]
+    ]
+  }
+}

@@ -34,8 +34,13 @@ def frozen():
     clean()
     commits = git("log", "--diff-filter=A", "--format=%H", "--", "stage7/FREEZE.md").splitlines()
     if len(commits) != 1 or git("diff", "--name-only", commits[0], "--",
-                                ".", ":(exclude)evidence/stage7/**", ":(exclude)docs/STAGE7*.md"):
+                                ".", ":(exclude)evidence/stage7/**", ":(exclude)evidence/stage7b/**",
+                                ":(exclude)docs/STAGE7*.md", ":(exclude)stage7/verify.py"):
         raise ValueError("Missing or changed pre-run Stage 7 commit")
+    # The release adds the second evidence directory. Pin this verifier at that amendment.
+    release = git("log", "--diff-filter=A", "--format=%H", "--", "docs/STAGE7_RELEASE.md").splitlines()
+    if len(release) != 1 or git("diff", "--name-only", release[0], "--", "stage7/verify.py"):
+        raise ValueError("Missing or changed release verifier")
     return commits[0]
 
 

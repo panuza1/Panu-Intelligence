@@ -1,0 +1,5 @@
+76 original witnesses, 76 first-row DP values, 75 separating witnesses, 25 objective ties
+repeat 67 completed within budget
+results 68 completed within budget
+WEISH17.DAT row 3 multiplier 4/7 gives bound 13548/7 below 2091
+Verified 75 strict counterexamples and 1 redundant rows using integers and fractions

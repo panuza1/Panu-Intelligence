@@ -1,0 +1,97 @@
+test_adaptive_feedback_and_early_stop (test_core.CoreTests.test_adaptive_feedback_and_early_stop) ... ok
+test_all_caps (test_core.CoreTests.test_all_caps) ... ok
+test_evolution_resume (test_core.CoreTests.test_evolution_resume) ... dev: 2/2 tasks
+validation: 2/2 tasks
+dev: 2/2 tasks
+Evolution 1/1: retained incumbent
+dev: 2/2 tasks
+Evolution 2/2: retained incumbent
+ok
+test_final_format (test_core.CoreTests.test_final_format) ... ok
+test_fixed_strategies (test_core.CoreTests.test_fixed_strategies) ... ok
+test_frontier_import_no_gold_and_refuse_fixture_comparison (test_core.CoreTests.test_frontier_import_no_gold_and_refuse_fixture_comparison) ... fixture: 12/12 tasks
+ok
+test_generation_and_classical (test_core.CoreTests.test_generation_and_classical) ... ok
+test_import_gsm8k (test_core.CoreTests.test_import_gsm8k) ... ok
+test_interrupted_run_reuses_completed_rows (test_core.CoreTests.test_interrupted_run_reuses_completed_rows) ... run: 3/3 tasks
+ok
+test_no_gold_or_verifier_in_ablation (test_core.CoreTests.test_no_gold_or_verifier_in_ablation) ... ok
+test_resume_and_compare (test_core.CoreTests.test_resume_and_compare) ... run: 3/3 tasks
+run: 3/3 tasks
+ok
+test_verification (test_core.CoreTests.test_verification) ... ok
+test_local_api_contract (test_http.HTTPTests.test_local_api_contract) ... ok
+test_algebraic_extensions_and_normalization (test_semantic.Arithmetic.test_algebraic_extensions_and_normalization) ... ok
+test_exact_arithmetic_and_names (test_semantic.Arithmetic.test_exact_arithmetic_and_names) ... ok
+test_fresh_generators_against_independent_formulas (test_semantic.Arithmetic.test_fresh_generators_against_independent_formulas) ... ok
+test_integer_optimization (test_semantic.Arithmetic.test_integer_optimization) ... ok
+test_private_variations (test_semantic.Arithmetic.test_private_variations) ... ok
+test_rational_gaussian_elimination_and_checks (test_semantic.Arithmetic.test_rational_gaussian_elimination_and_checks) ... ok
+test_safety_and_invalid_arithmetic (test_semantic.Arithmetic.test_safety_and_invalid_arithmetic) ... ok
+test_checks_and_domain_rounding (test_semantic.Checks.test_checks_and_domain_rounding) ... ok
+test_correction_is_conditional_and_coupled (test_semantic.Checks.test_correction_is_conditional_and_coupled) ... ok
+test_explicit_markers (test_semantic.Checks.test_explicit_markers) ... ok
+test_offline_ledger_reuses_only_recorded_prompt (test_semantic.Checks.test_offline_ledger_reuses_only_recorded_prompt) ... ok
+test_cm_nsv_early_stop_and_escalation (test_stage2.ControllerTests.test_cm_nsv_early_stop_and_escalation) ... ok
+test_pot_cm_nsv_consensus_and_repair (test_stage2.ControllerTests.test_pot_cm_nsv_consensus_and_repair) ... ok
+test_canonical_math_answers (test_stage2.SandboxTests.test_canonical_math_answers) ... ok
+test_extract_python_code (test_stage2.SandboxTests.test_extract_python_code) ... ok
+test_read_math_response (test_stage2.SandboxTests.test_read_math_response) ... ok
+test_sandbox_exact_math_and_security (test_stage2.SandboxTests.test_sandbox_exact_math_and_security) ... ok
+test_arithmetic_and_exact_roots (test_stage3.MathToolTests.test_arithmetic_and_exact_roots) ... ok
+test_incomplete_step_does_not_execute (test_stage3.MathToolTests.test_incomplete_step_does_not_execute) ... ok
+test_interleaving_charges_shared_draws_and_delivers_tool_result (test_stage3.MathToolTests.test_interleaving_charges_shared_draws_and_delivers_tool_result) ... ok
+test_rare_group_shrinks_toward_global_rate (test_stage3.RouterTests.test_rare_group_shrinks_toward_global_rate) ... ok
+test_text_and_output_features (test_stage3.RouterTests.test_text_and_output_features) ... ok
+test_backtrack_after_invalid_join (test_stage4.Decomposition.test_backtrack_after_invalid_join) ... ok
+test_cycle_stops (test_stage4.Decomposition.test_cycle_stops) ... ok
+test_one_recursive_split_and_numeric_evidence (test_stage4.Decomposition.test_one_recursive_split_and_numeric_evidence) ... ok
+test_parse_and_compose (test_stage4.Decomposition.test_parse_and_compose) ... ok
+test_refined_plan_normalizes_only_display_math (test_stage4.Decomposition.test_refined_plan_normalizes_only_display_math) ... ok
+test_safe_calc_and_exact_result (test_stage4.Decomposition.test_safe_calc_and_exact_result) ... ok
+test_bounded_aggregate_and_invalid_operator (test_stage4.FiniteModel.test_bounded_aggregate_and_invalid_operator) ... ok
+test_counts_and_pruning_agree (test_stage4.FiniteModel.test_counts_and_pruning_agree) ... ok
+test_certificates_match_dense_reference (test_stage4.ResourceBounds.test_certificates_match_dense_reference) ... ok
+test_closed_loops_and_number_theory (test_stage4b.ExactEngineTests.test_closed_loops_and_number_theory) ... ok
+test_degenerate_domain_guard_and_extraction (test_stage4b.ExactEngineTests.test_degenerate_domain_guard_and_extraction) ... ok
+test_experience_memory_tags (test_stage4b.ExactEngineTests.test_experience_memory_tags) ... ok
+test_finite_domain_extensions_and_pruning (test_stage4b.ExactEngineTests.test_finite_domain_extensions_and_pruning) ... ok
+test_alldiff_and_pruning (test_stage5.PARCTests.test_alldiff_and_pruning) ... ok
+test_automatic_grammar_selection (test_stage5.PARCTests.test_automatic_grammar_selection) ... ok
+test_gbnf_rules_use_hyphens_not_underscores (test_stage5.PARCTests.test_gbnf_rules_use_hyphens_not_underscores) ... ok
+test_hybrid_gbnf_rules (test_stage5.PARCTests.test_hybrid_gbnf_rules) ... ok
+test_nt_crt_and_recurrence_cycle_detection (test_stage5.PARCTests.test_nt_crt_and_recurrence_cycle_detection) ... ok
+test_pow_alias_and_intent_cegar (test_stage5.PARCTests.test_pow_alias_and_intent_cegar) ... ok
+test_unsat_core_extracts_exact_conflict (test_stage5.PARCTests.test_unsat_core_extracts_exact_conflict) ... ok
+test_equal_optimum_different_feasible_set (test_stage7.Backend.test_equal_optimum_different_feasible_set) ... ok
+test_lcs_oracle (test_stage7.Backend.test_lcs_oracle) ... ok
+test_limits (test_stage7.Backend.test_limits) ... ok
+test_random_differential (test_stage7.Backend.test_random_differential) ... ok
+test_unresolved_and_bad_certificates (test_stage7.Backend.test_unresolved_and_bad_certificates) ... ok
+test_missing_and_changed_freeze (test_stage7.Protocol.test_missing_and_changed_freeze) ... ok
+test_missing_and_mutated (test_stage7.Protocol.test_missing_and_mutated) ... ok
+test_budget (test_stage7.Semantics.test_budget) ... ok
+test_equal_minimum_is_insufficient (test_stage7.Semantics.test_equal_minimum_is_insufficient) ... ok
+test_local_projection (test_stage7.Semantics.test_local_projection) ... ok
+test_raw_limits_and_duplicate_policy (test_stage7.Semantics.test_raw_limits_and_duplicate_policy) ... ok
+test_repair_only_on_full_agreement (test_stage7.Semantics.test_repair_only_on_full_agreement) ... ok
+test_duplicate_leaves_fractional_witness_and_unsat (test_study.GroupSearch.test_duplicate_leaves_fractional_witness_and_unsat) ... ok
+test_every_shape_round_trips (test_study.GroupSearch.test_every_shape_round_trips) ... ok
+test_recursive_coverage_and_fallback (test_study.GroupSearch.test_recursive_coverage_and_fallback) ... ok
+test_no_oversized_context_or_truncation_reuse (test_study.Sharing.test_no_oversized_context_or_truncation_reuse) ... ok
+test_reuse_is_strict_and_resumable (test_study.Sharing.test_reuse_is_strict_and_resumable) ... ok
+test_bootstrap_clusters_seeds (test_study.Statistics.test_bootstrap_clusters_seeds) ... ok
+test_compact_prompts_use_public_text (test_study.Transfer.test_compact_prompts_use_public_text) ... ok
+test_whitelisted_calculator_and_independent_sides (test_study.Transfer.test_whitelisted_calculator_and_independent_sides) ... ok
+
+----------------------------------------------------------------------
+Ran 75 tests in 3.485s
+
+OK
+test_independent_small_enumeration (stage7b.test_counting.Counting.test_independent_small_enumeration) ... ok
+test_parse (stage7b.test_counting.Counting.test_parse) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.032s
+
+OK
